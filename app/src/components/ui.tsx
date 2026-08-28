@@ -152,6 +152,7 @@ export function Picker<T extends string>({
   const box = React.useRef<HTMLDivElement>(null)
   const menu = React.useRef<HTMLDivElement>(null)
   const [pos, setPos] = useState<{ left: number; top: number; width: number; maxH: number } | null>(null)
+  const [flyout, setFlyout] = useState<{ left: number; top: number; width: number; side: 'right' | 'left' } | null>(null)
 
   const place = React.useCallback(() => {
     const el = box.current
@@ -165,16 +166,24 @@ export function Picker<T extends string>({
     const maxH = Math.max(150, Math.min(wanted, openUp ? above : below))
     // le menu peut déborder du bouton vers la droite pour ne pas tronquer les libellés
     const width = Math.min(Math.max(r.width, 268), window.innerWidth - 16)
-    setPos({
-      left: Math.max(8, Math.min(r.left, window.innerWidth - width - 8)),
-      top: openUp ? r.top - 6 - maxH : r.bottom + 6,
-      width,
-      maxH,
+    const left = Math.max(8, Math.min(r.left, window.innerWidth - width - 8))
+    const top = openUp ? r.top - 6 - maxH : r.bottom + 6
+    setPos({ left, top, width, maxH })
+    // la description de l'option survolée s'affiche à côté du menu, jamais dedans : plus
+    // visible qu'un texte tassé sous la liste (retour terrain : pas assez lisible en place).
+    const flyoutW = 240
+    const roomRight = window.innerWidth - (left + width) - 16
+    const side: 'right' | 'left' = roomRight >= flyoutW ? 'right' : 'left'
+    setFlyout({
+      left: side === 'right' ? left + width + 8 : Math.max(8, left - flyoutW - 8),
+      top: Math.max(8, Math.min(top, window.innerHeight - 16)),
+      width: flyoutW,
+      side,
     })
   }, [])
 
   React.useLayoutEffect(() => {
-    if (!open) { setPos(null); return }
+    if (!open) { setPos(null); setFlyout(null); return }
     place()
   }, [open, place])
 
@@ -220,9 +229,9 @@ export function Picker<T extends string>({
 
       {open && pos && createPortal(
         <div className="picker-menu" ref={menu} role="listbox"
-          style={{ left: pos.left, top: pos.top, width: pos.width }}
+          style={{ left: pos.left, top: pos.top, width: pos.width, maxHeight: pos.maxH }}
           onMouseLeave={() => setHovered(null)}>
-          <div className="picker-list" style={{ maxHeight: pos.maxH - 74 }}>
+          <div className="picker-list" style={{ maxHeight: pos.maxH }}>
             {groups.map((g, gi) => (
               <React.Fragment key={gi}>
                 {g.name && <div className="picker-group">{g.name}</div>}
@@ -238,12 +247,15 @@ export function Picker<T extends string>({
               </React.Fragment>
             ))}
           </div>
-          {shown?.hint && (
-            <div className="picker-help">
-              <b>{shown.l}</b>
-              {shown.hint}
-            </div>
-          )}
+        </div>,
+        document.body,
+      )}
+
+      {open && flyout && shown?.hint && createPortal(
+        <div className={`picker-help-flyout side-${flyout.side}`}
+          style={{ left: flyout.left, top: flyout.top, width: flyout.width }}>
+          <b>{shown.l}</b>
+          {shown.hint}
         </div>,
         document.body,
       )}
