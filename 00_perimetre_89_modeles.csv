@@ -1,0 +1,90 @@
+﻿name,slug,release_date,creator_name,eval_artificial_analysis_intelligence_index,eval_artificial_analysis_coding_index,eval_artificial_analysis_agentic_index,price_price_1m_input_tokens,price_price_1m_output_tokens,price_price_1m_blended_3_to_1,perf_median_output_tokens_per_second
+G9v3-3B,g9v3-3b,2026-07-23,AI9Stars,16.5,9.9,,0,0,0,
+G9v3-39A5B,g9v3-39a5b,2026-08-03,AI9Stars,31.4,31.7,,0,0,0,
+Qwen3 Max Thinking,qwen3-max-thinking,2026-01-26,Alibaba,32.5,,,0,0,0,
+Qwen3 Coder Next,qwen3-coder-next,2026-02-03,Alibaba,21.3,36.2,8.9,0.35,1.2,0.563,141.53
+Qwen3.5 397B A17B (Non-reasoning),qwen3-5-397b-a17b-non-reasoning,2026-02-16,Alibaba,32.7,,,0.6,3.6,1.35,78.12
+Qwen3.5 397B A17B (Reasoning),qwen3-5-397b-a17b,2026-02-16,Alibaba,34.3,48.2,19.8,0.6,3.6,1.35,78.29
+Qwen3.5 122B A10B (Non-reasoning),qwen3-5-122b-a10b-non-reasoning,2026-02-24,Alibaba,28.2,43.3,16.2,0.4,3.2,1.1,130.42
+Qwen3.5 122B A10B (Reasoning),qwen3-5-122b-a10b,2026-02-24,Alibaba,32.8,45.7,21.3,0.4,3.2,1.1,112.55
+Qwen3.5 27B (Non-reasoning),qwen3-5-27b-non-reasoning,2026-02-24,Alibaba,30,,,0.3,2.4,0.825,80.51
+Qwen3.5 27B (Reasoning),qwen3-5-27b,2026-02-24,Alibaba,34.6,,,0.3,2.4,0.825,77.42
+Qwen3.5 35B A3B (Non-reasoning),qwen3-5-35b-a3b-non-reasoning,2026-02-24,Alibaba,24.3,37,11.8,0.25,2,0.688,170.25
+Qwen3.5 35B A3B (Reasoning),qwen3-5-35b-a3b,2026-02-24,Alibaba,29.9,,,0.25,2,0.688,156.08
+Qwen3.5 0.8B (Non-reasoning),qwen3-5-0-8b-non-reasoning,2026-03-02,Alibaba,3.5,1.2,,0,0,0,
+Qwen3.5 0.8B (Reasoning),qwen3-5-0-8b,2026-03-02,Alibaba,5,0,,0,0,0,
+Qwen3.5 2B (Non-reasoning),qwen3-5-2b-non-reasoning,2026-03-02,Alibaba,5.7,2.4,,0,0,0,
+Qwen3.5 2B (Reasoning),qwen3-5-2b,2026-03-02,Alibaba,7.5,2.9,,0,0,0,
+Qwen3.5 4B (Non-reasoning),qwen3-5-4b-non-reasoning,2026-03-02,Alibaba,16.1,20.3,,0.03,0.15,0.06,28.91
+Qwen3.5 4B (Reasoning),qwen3-5-4b,2026-03-02,Alibaba,20.4,22.6,,0.03,0.15,0.06,37.79
+Qwen3.5 9B (Non-reasoning),qwen3-5-9b-non-reasoning,2026-03-02,Alibaba,20.6,23.5,,0,0,0,
+Qwen3.5 9B (Reasoning),qwen3-5-9b,2026-03-02,Alibaba,21.8,28.7,7,0.135,0.2,0.151,66.76
+Qwen3.5 Omni Flash,qwen3-5-omni-flash,2026-03-30,Alibaba,19.2,,,0.1,0.8,0.275,241.64
+Qwen3.5 Omni Plus,qwen3-5-omni-plus,2026-03-30,Alibaba,31.3,,,0.4,4.8,1.5,51.97
+Qwen3.6 Plus,qwen3-6-plus,2026-04-02,Alibaba,40.5,54.5,29,0.5,3,1.125,56.5
+Qwen3.6 35B A3B (Non-reasoning),qwen3-6-35b-a3b-non-reasoning,2026-04-16,Alibaba,24.5,28.1,,0.375,2.25,0.844,158.36
+Qwen3.6 35B A3B (Reasoning),qwen3-6-35b-a3b,2026-04-16,Alibaba,32.1,41.9,21.6,0.248,1.485,0.557,118.65
+Qwen3.6 Max Preview,qwen3-6-max,2026-04-20,Alibaba,41.1,,,1.3,7.8,2.925,50.21
+Qwen3.6 27B (Non-reasoning),qwen3-6-27b-non-reasoning,2026-04-22,Alibaba,31.3,46.6,23.6,0.6,3.6,1.35,55.2
+Qwen3.6 27B (Reasoning),qwen3-6-27b,2026-04-22,Alibaba,37.7,53.7,27.5,0.6,3.6,1.35,58.92
+Qwen3.7 Max,qwen3-7-max,2026-05-19,Alibaba,46.7,66,30.9,2.5,7.5,3.75,202.06
+Qwen3.7 Plus,qwen3-7-plus,2026-06-01,Alibaba,39.4,55.9,20.7,0.4,1.6,0.7,56.68
+Qwen3.8 Max,qwen3-8-max,2026-08-03,Alibaba,58.1,71.8,58.4,2,6,3,67.84
+Celeris-1,celeris-1,2026-07-24,Celeris,12.5,14.4,2.4,0.2,0.7,0.325,1897.68
+JT-MINI,jt-mini,2026-04-15,China Mobile,18.8,,,0,0,0,
+JT-35B-Flash,jt-35b-flash,2026-05-14,China Mobile,29,,,0,0,0,
+JT-4.1 Flash 236B A21B,jt-4-1-flash-236b-a21b,2026-07-09,China Mobile,39.8,52.4,,0,0,0,
+DeepSeek V4 Flash (Non-reasoning),deepseek-v4-flash-non-reasoning,2026-04-24,DeepSeek,29.3,,,0.14,0.28,0.175,104.84
+"DeepSeek V4 Flash (Reasoning, High Effort)",deepseek-v4-flash-0420-high,2026-04-24,DeepSeek,39,52,30.3,0.14,0.28,0.175,
+"DeepSeek V4 Flash (Reasoning, Max Effort)",deepseek-v4-flash-0420,2026-04-24,DeepSeek,42.1,56.2,33.7,0.13,0.28,0.168,
+DeepSeek V4 Pro (Non-reasoning),deepseek-v4-pro-non-reasoning,2026-04-24,DeepSeek,31.9,,,0.435,0.87,0.544,53.12
+"DeepSeek V4 Pro (Reasoning, High Effort)",deepseek-v4-pro-high,2026-04-24,DeepSeek,43.7,58.7,35.3,0.435,0.87,0.544,56.69
+"DeepSeek V4 Pro (Reasoning, Max Effort)",deepseek-v4-pro,2026-04-24,DeepSeek,45.3,59.4,37.8,0.435,0.87,0.544,63
+"DeepSeek V4 Flash 0731 (Reasoning, Max Effort)",deepseek-v4-flash,2026-07-31,DeepSeek,51.8,69.1,48.4,0.14,0.28,0.175,105.93
+Ling 2.6 Flash,ling-2-6-flash,2026-04-21,InclusionAI,14.2,25.3,2.3,0.1,0.3,0.15,98.34
+Ling-2.6-1T,ling-2-6-1t,2026-04-23,InclusionAI,26.6,,,0.3,2.5,0.85,
+Ring-2.6-1T,ring-2-6-1t,2026-05-08,InclusionAI,31.1,42.8,,0.3,2.5,0.85,
+Ling-3.0-flash,ling-3-0-flash,2026-08-04,InclusionAI,37.8,50.6,29.3,0.075,0.22,0.111,333.12
+Ling 3.0 Tiny,ling-3-0-tiny-rc2,2026-08-06,InclusionAI,24.3,26.5,,0,0,0,
+Kimi K2.5 (Non-reasoning),kimi-k2-5-non-reasoning,2026-01-27,Kimi,30.1,,,0.6,3,1.2,47.93
+Kimi K2.5 (Reasoning),kimi-k2-5,2026-01-27,Kimi,36,46.8,21.7,0.6,3,1.2,49.52
+Kimi K2.6,kimi-k2-6,2026-04-20,Kimi,45.1,61.8,31.2,0.95,4,1.712,43.93
+Kimi K2.6 (Non-reasoning),kimi-k2-6-non-reasoning,2026-04-20,Kimi,35.4,,,0.95,4,1.712,40.16
+Kimi K2.7 Code,kimi-k2-7-code,2026-06-12,Kimi,43,60.8,30.3,0.95,4,1.712,43.12
+Kimi K3 (low),kimi-k3-low,2026-07-16,Kimi,48.3,72,39.6,3,15,6,39.85
+Kimi K3 (max),kimi-k3,2026-07-16,Kimi,59.7,76.2,54.3,3,15,6,38.5
+KAT Coder Pro V2,kat-coder-pro-v2,2026-03-27,KwaiKAT,33.9,59.5,,0.3,1.2,0.525,107.95
+LongCat Flash Lite,longcat-flash-lite,2026-01-28,LongCat,17.4,,,0,0,0,
+LongCat 2.0,longcat-2-0,2026-06-29,LongCat,33.9,45.3,,0.75,2.95,1.3,40.74
+MiniMax-M2.5,minimax-m2-5,2026-02-12,MiniMax,34.5,,,0.3,1.2,0.525,93.96
+MiniMax-M2.7,minimax-m2-7,2026-03-18,MiniMax,38.9,52.6,25.9,0.3,1.2,0.525,60.89
+MiniMax-M3,minimax-m3,2026-06-01,MiniMax,45.4,58.6,36.1,0.3,1.2,0.525,96.82
+Nanbeige4.1-3B,nanbeige4-1-3b,2026-02-11,Nanbeige,11.2,9.6,,0,0,0,
+Nex-N2-Pro,nex-n2-pro,2026-06-02,Nex AGI,41.7,59.1,,0.5,2.5,1,128.7
+MiniCPM-V 4.6 1.3B,minicpm-v4-6-1-3b,2026-05-11,OpenBMB,4.3,0.7,,0,0,0,
+MiniCPM5-1B (Non-reasoning),minicpm5-1b-non-reasoning,2026-05-25,OpenBMB,11.7,,,0,0,0,
+MiniCPM5-1B (Reasoning),minicpm5-1b,2026-05-25,OpenBMB,11.9,,,0,0,0,
+Agnes 2.5 Pro Alpha,agnes-2-5-pro-alpha,2026-07-24,Sapiens AI,39.7,58.8,25.4,0.45,0.9,0.563,130.84
+Step3 VL 10B,step-3-vl-10b,2026-01-20,StepFun,9.3,,,0,0,0,
+Step 3.5 Flash,step-3-5-flash-0202,2026-02-02,StepFun,26,,,0.1,0.3,0.15,145.47
+Step 3.5 Flash 2603,step-3-5-flash,2026-04-02,StepFun,26.5,,,0.1,0.3,0.15,134.83
+Step 3.7 Flash,step-3-7-flash,2026-05-29,StepFun,30.9,39.6,21.7,0.2,1.15,0.438,363.98
+Hy3-preview (Non-reasoning),hy3-non-reasoning,2026-04-23,Tencent,26.6,,,0.063,0.21,0.1,
+Hy3-preview (Reasoning),hy3-preview,2026-04-23,Tencent,34.4,,,0.063,0.21,0.1,
+Hy3,hy3,2026-07-06,Tencent,42.2,58.8,31.4,0.136,0.557,0.241,66.66
+MiMo-V2-Pro,mimo-v2-pro,2026-03-18,Xiaomi,41.4,,,0,0,0,
+MiMo-V2-Omni,mimo-v2-omni,2026-03-19,Xiaomi,35.9,,,0,0,0,
+MiMo-V2-Omni-0327,mimo-v2-omni-0327,2026-03-27,Xiaomi,37.3,,,0,0,0,
+MiMo-V2.5,mimo-v2-5-0424,2026-04-22,Xiaomi,38,56.8,24.4,0.14,0.28,0.175,97.45
+MiMo-V2.5-Pro,mimo-v2-5-pro,2026-04-22,Xiaomi,42.9,60.2,29.5,0.435,0.87,0.544,70.67
+MiMo-V2.5-Pro (Non-reasoning),mimo-v2-5-pro-non-reasoning,2026-04-22,Xiaomi,28.4,,,0.435,0.87,0.544,66.1
+GLM-4.7-Flash (Non-reasoning),glm-4-7-flash-non-reasoning,2026-01-19,Z AI,15.6,,,0.07,0.4,0.153,108.88
+GLM-4.7-Flash (Reasoning),glm-4-7-flash,2026-01-19,Z AI,23.3,,,0.07,0.4,0.153,92.77
+GLM-5 (Non-reasoning),glm-5-non-reasoning,2026-02-11,Z AI,33.2,,,1,3.2,1.55,38.32
+GLM-5 (Reasoning),glm-5,2026-02-11,Z AI,40.6,,,1,3.2,1.55,39.51
+GLM-5-Turbo,glm-5-turbo,2026-03-15,Z AI,39.1,,,0,0,0,
+GLM 5V Turbo (Reasoning),glm-5v-turbo,2026-04-01,Z AI,35.3,,,0,0,0,
+GLM-5.1 (Non-reasoning),glm-5-1-non-reasoning,2026-04-07,Z AI,36.3,,,1.38,4.4,2.135,62.39
+GLM-5.1 (Reasoning),glm-5-1,2026-04-07,Z AI,41,55.8,30.6,1.38,4.4,2.135,75.27
+GLM-5.2 (Non-reasoning),glm-5-2-non-reasoning,2026-06-16,Z AI,34.8,46.5,35.1,1.351,4.25,2.076,85.09
+GLM-5.2 (max),glm-5-2,2026-06-16,Z AI,52.6,68.8,45.7,1.351,4.29,2.086,109.47

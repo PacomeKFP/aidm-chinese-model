@@ -1,0 +1,16 @@
+# dépendances / build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# déploiement Vercel
+.vercel/
+
+# Python
+__pycache__/
+*.pyc
+
+# résidus de la capture HAR OpenRouter (pings d'auth Clerk / balises analytics, pas de
+# données utiles) : noms trop longs pour l'index git sous Windows, et sans intérêt.
+aidm/raw/https___clerk*
+aidm/raw/https___openrouter.ai_ingest*

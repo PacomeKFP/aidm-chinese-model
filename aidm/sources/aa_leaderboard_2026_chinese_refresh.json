@@ -1,0 +1,736 @@
+{
+  "source": "Artificial Analysis LLM Leaderboard (page HTML fournie par l’utilisateur)",
+  "note": "Colonnes disponibles dans cet export : uniquement Intelligence Index (défaut, pas de détail coding/agentic) et Cost per Task USD (blended, pas de prix input/output séparés). Ces champs ne sont pas dans ce snapshot du tableau.",
+  "models": [
+    {
+      "model": "Kimi K3 (max)",
+      "context_window": "1.05M",
+      "creator": "Kimi",
+      "intelligence_index": 60,
+      "cost_per_task_usd_blended": 0.84,
+      "median_tokens_per_s": 34,
+      "latency_first_chunk_s": 3.76,
+      "total_response_s": 76.62
+    },
+    {
+      "model": "GLM-5.3 (max)",
+      "context_window": "1M",
+      "creator": "Z AI",
+      "intelligence_index": 60,
+      "cost_per_task_usd_blended": 0.68,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Qwen3.8 Max",
+      "context_window": "1M",
+      "creator": "Alibaba",
+      "intelligence_index": 58,
+      "cost_per_task_usd_blended": 1.13,
+      "median_tokens_per_s": 69,
+      "latency_first_chunk_s": 2.28,
+      "total_response_s": 38.55
+    },
+    {
+      "model": "Qwen3.8 2.4T A95B",
+      "context_window": "984k",
+      "creator": "Alibaba",
+      "intelligence_index": 58,
+      "cost_per_task_usd_blended": 1.09,
+      "median_tokens_per_s": 62,
+      "latency_first_chunk_s": 2.53,
+      "total_response_s": 42.95
+    },
+    {
+      "model": "DeepSeek V4 Pro 0813 (max)",
+      "context_window": "1M",
+      "creator": "DeepSeek",
+      "intelligence_index": 53,
+      "cost_per_task_usd_blended": 0.25,
+      "median_tokens_per_s": 70,
+      "latency_first_chunk_s": 1.81,
+      "total_response_s": 37.63
+    },
+    {
+      "model": "GLM-5.2 (max)",
+      "context_window": "1M",
+      "creator": "Z AI",
+      "intelligence_index": 53,
+      "cost_per_task_usd_blended": 0.44,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Qwen3.8 27B (xhigh)",
+      "context_window": "256k",
+      "creator": "Alibaba",
+      "intelligence_index": 52,
+      "cost_per_task_usd_blended": 0.25,
+      "median_tokens_per_s": 53,
+      "latency_first_chunk_s": 3.0,
+      "total_response_s": 50.24
+    },
+    {
+      "model": "DeepSeek V4 Flash 0731 (max)",
+      "context_window": "1M",
+      "creator": "DeepSeek",
+      "intelligence_index": 52,
+      "cost_per_task_usd_blended": 0.11,
+      "median_tokens_per_s": 122,
+      "latency_first_chunk_s": 1.05,
+      "total_response_s": 21.6
+    },
+    {
+      "model": "Kimi K3 (low)",
+      "context_window": "1.05M",
+      "creator": "Kimi",
+      "intelligence_index": 48,
+      "cost_per_task_usd_blended": 0.24,
+      "median_tokens_per_s": 35,
+      "latency_first_chunk_s": 3.9,
+      "total_response_s": 75.61
+    },
+    {
+      "model": "MiniMax-M3",
+      "context_window": "1M",
+      "creator": "MiniMax",
+      "intelligence_index": 45,
+      "cost_per_task_usd_blended": 0.14,
+      "median_tokens_per_s": 103,
+      "latency_first_chunk_s": 1.33,
+      "total_response_s": 25.6
+    },
+    {
+      "model": "DeepSeek V4 Pro (max)",
+      "context_window": "1M",
+      "creator": "DeepSeek",
+      "intelligence_index": 45,
+      "cost_per_task_usd_blended": 0.05,
+      "median_tokens_per_s": 75,
+      "latency_first_chunk_s": 1.72,
+      "total_response_s": 66.86
+    },
+    {
+      "model": "Qwen3.8 27B (medium)",
+      "context_window": "256k",
+      "creator": "Alibaba",
+      "intelligence_index": 44,
+      "cost_per_task_usd_blended": 0.19,
+      "median_tokens_per_s": 61,
+      "latency_first_chunk_s": 3.05,
+      "total_response_s": 43.84
+    },
+    {
+      "model": "DeepSeek V4 Pro (high)",
+      "context_window": "1M",
+      "creator": "DeepSeek",
+      "intelligence_index": 44,
+      "cost_per_task_usd_blended": 0.04,
+      "median_tokens_per_s": 72,
+      "latency_first_chunk_s": 1.68,
+      "total_response_s": 36.33
+    },
+    {
+      "model": "Kimi K2.7 Code",
+      "context_window": "256k",
+      "creator": "Kimi",
+      "intelligence_index": 43,
+      "cost_per_task_usd_blended": 0.22,
+      "median_tokens_per_s": 49,
+      "latency_first_chunk_s": 2.9,
+      "total_response_s": 58.26
+    },
+    {
+      "model": "MiMo-V2.5-Pro",
+      "context_window": "1M",
+      "creator": "Xiaomi",
+      "intelligence_index": 43,
+      "cost_per_task_usd_blended": 0.03,
+      "median_tokens_per_s": 52,
+      "latency_first_chunk_s": 3.12,
+      "total_response_s": 50.99
+    },
+    {
+      "model": "Qwen3.8 27B (low)",
+      "context_window": "256k",
+      "creator": "Alibaba",
+      "intelligence_index": 43,
+      "cost_per_task_usd_blended": 0.17,
+      "median_tokens_per_s": 64,
+      "latency_first_chunk_s": 2.99,
+      "total_response_s": 42.32
+    },
+    {
+      "model": "Hy3",
+      "context_window": "256k",
+      "creator": "Tencent",
+      "intelligence_index": 42,
+      "cost_per_task_usd_blended": 0.04,
+      "median_tokens_per_s": 78,
+      "latency_first_chunk_s": 2.9,
+      "total_response_s": 34.96
+    },
+    {
+      "model": "Nex-N2-Pro",
+      "context_window": "262k",
+      "creator": "Nex AGI",
+      "intelligence_index": 42,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 134,
+      "latency_first_chunk_s": 1.6,
+      "total_response_s": 20.23
+    },
+    {
+      "model": "JT-4.1 Flash 236B A21B",
+      "context_window": "256k",
+      "creator": "China Mobile",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Agnes 2.5 Pro Alpha",
+      "context_window": "1M",
+      "creator": "Sapiens AI",
+      "intelligence_index": 40,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 130,
+      "latency_first_chunk_s": 2.03,
+      "total_response_s": 21.32
+    },
+    {
+      "model": "Qwen3.7 Plus",
+      "context_window": "1M",
+      "creator": "Alibaba",
+      "intelligence_index": 39,
+      "cost_per_task_usd_blended": 0.24,
+      "median_tokens_per_s": 56,
+      "latency_first_chunk_s": 2.12,
+      "total_response_s": 47.14
+    },
+    {
+      "model": "MiMo-V2.5",
+      "context_window": "1M",
+      "creator": "Xiaomi",
+      "intelligence_index": 38,
+      "cost_per_task_usd_blended": 0.01,
+      "median_tokens_per_s": 67,
+      "latency_first_chunk_s": 4.25,
+      "total_response_s": 41.3
+    },
+    {
+      "model": "Ling 3.0 Flash",
+      "context_window": "262k",
+      "creator": "InclusionAI",
+      "intelligence_index": 38,
+      "cost_per_task_usd_blended": 0.04,
+      "median_tokens_per_s": 394,
+      "latency_first_chunk_s": 2.45,
+      "total_response_s": 8.8
+    },
+    {
+      "model": "Qwen3.6 27B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": 38,
+      "cost_per_task_usd_blended": 0.29,
+      "median_tokens_per_s": 58,
+      "latency_first_chunk_s": 3.72,
+      "total_response_s": 110.59
+    },
+    {
+      "model": "MiMo-V2-Omni-0327",
+      "context_window": "256k",
+      "creator": "Xiaomi",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "MiMo-V2-Omni",
+      "context_window": "256k",
+      "creator": "Xiaomi",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "GLM-5.2",
+      "context_window": "1M",
+      "creator": "Z AI",
+      "intelligence_index": 35,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 120,
+      "latency_first_chunk_s": 1.9,
+      "total_response_s": 6.05
+    },
+    {
+      "model": "Qwen3.5 397B A17B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": 34,
+      "cost_per_task_usd_blended": 0.36,
+      "median_tokens_per_s": 79,
+      "latency_first_chunk_s": 2.14,
+      "total_response_s": 48.85
+    },
+    {
+      "model": "MiMo-V2-Flash (Feb 2026)",
+      "context_window": "256k",
+      "creator": "Xiaomi",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "G9v3-39A5B",
+      "context_window": "131k",
+      "creator": "AI9Stars",
+      "intelligence_index": 34,
+      "cost_per_task_usd_blended": 0.0,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "LongCat 2.0",
+      "context_window": "1M",
+      "creator": "LongCat",
+      "intelligence_index": 34,
+      "cost_per_task_usd_blended": 0.12,
+      "median_tokens_per_s": 44,
+      "latency_first_chunk_s": 2.8,
+      "total_response_s": 59.31
+    },
+    {
+      "model": "KAT-Coder-Pro V2",
+      "context_window": "256k",
+      "creator": "KwaiKAT",
+      "intelligence_index": 34,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 104,
+      "latency_first_chunk_s": 1.4,
+      "total_response_s": 6.21
+    },
+    {
+      "model": "Qwen3.5 122B A10B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": 33,
+      "cost_per_task_usd_blended": 0.25,
+      "median_tokens_per_s": 129,
+      "latency_first_chunk_s": 2.33,
+      "total_response_s": 21.75
+    },
+    {
+      "model": "Qwen3.5 397B A17B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 77,
+      "latency_first_chunk_s": 2.1,
+      "total_response_s": 8.58
+    },
+    {
+      "model": "Qwen3.6 35B A3B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": 32,
+      "cost_per_task_usd_blended": 0.29,
+      "median_tokens_per_s": 121,
+      "latency_first_chunk_s": 2.06,
+      "total_response_s": 50.97
+    },
+    {
+      "model": "DeepSeek V4 Pro",
+      "context_window": "1M",
+      "creator": "DeepSeek",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 73,
+      "latency_first_chunk_s": 1.86,
+      "total_response_s": 8.72
+    },
+    {
+      "model": "Ring-2.6-1T",
+      "context_window": "262k",
+      "creator": "InclusionAI",
+      "intelligence_index": 32,
+      "cost_per_task_usd_blended": 0.36,
+      "median_tokens_per_s": 130,
+      "latency_first_chunk_s": 4.14,
+      "total_response_s": 23.39
+    },
+    {
+      "model": "Qwen3.5 Omni Plus",
+      "context_window": "256k",
+      "creator": "Alibaba",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 46,
+      "latency_first_chunk_s": 2.39,
+      "total_response_s": 13.36
+    },
+    {
+      "model": "Qwen3.6 27B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": 31,
+      "cost_per_task_usd_blended": 0.4,
+      "median_tokens_per_s": 57,
+      "latency_first_chunk_s": 3.82,
+      "total_response_s": 12.64
+    },
+    {
+      "model": "Step 3.7 Flash",
+      "context_window": "262k",
+      "creator": "StepFun",
+      "intelligence_index": 31,
+      "cost_per_task_usd_blended": 0.09,
+      "median_tokens_per_s": 131,
+      "latency_first_chunk_s": 2.71,
+      "total_response_s": 21.74
+    },
+    {
+      "model": "DeepSeek V4 Flash",
+      "context_window": "1M",
+      "creator": "DeepSeek",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "JT-35B-Flash",
+      "context_window": "256k",
+      "creator": "China Mobile",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "MiMo-V2.5-Pro",
+      "context_window": "1M",
+      "creator": "Xiaomi",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 47,
+      "latency_first_chunk_s": 3.97,
+      "total_response_s": 14.69
+    },
+    {
+      "model": "Qwen3.5 122B A10B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": 28,
+      "cost_per_task_usd_blended": 0.2,
+      "median_tokens_per_s": 149,
+      "latency_first_chunk_s": 2.35,
+      "total_response_s": 5.71
+    },
+    {
+      "model": "MiMo-V2-Flash",
+      "context_window": "256k",
+      "creator": "Xiaomi",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Qwen3.6 35B A3B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": 25,
+      "cost_per_task_usd_blended": 0.63,
+      "median_tokens_per_s": 144,
+      "latency_first_chunk_s": 1.99,
+      "total_response_s": 5.45
+    },
+    {
+      "model": "Ling 3.0 Tiny",
+      "context_window": "262k",
+      "creator": "InclusionAI",
+      "intelligence_index": 25,
+      "cost_per_task_usd_blended": 0.0,
+      "median_tokens_per_s": 162,
+      "latency_first_chunk_s": 2.73,
+      "total_response_s": 18.15
+    },
+    {
+      "model": "Qwen3.5 35B A3B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": 24,
+      "cost_per_task_usd_blended": 0.24,
+      "median_tokens_per_s": 170,
+      "latency_first_chunk_s": 2.03,
+      "total_response_s": 4.97
+    },
+    {
+      "model": "Qwen3.5 9B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": 22,
+      "cost_per_task_usd_blended": 0.24,
+      "median_tokens_per_s": 78,
+      "latency_first_chunk_s": 1.82,
+      "total_response_s": 34.04
+    },
+    {
+      "model": "Qwen3 Coder Next",
+      "context_window": "256k",
+      "creator": "Alibaba",
+      "intelligence_index": 21,
+      "cost_per_task_usd_blended": 0.34,
+      "median_tokens_per_s": 146,
+      "latency_first_chunk_s": 0.99,
+      "total_response_s": 4.42
+    },
+    {
+      "model": "Qwen3.5 9B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 90,
+      "latency_first_chunk_s": 0.77,
+      "total_response_s": 6.33
+    },
+    {
+      "model": "Qwen3.5 4B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 21,
+      "latency_first_chunk_s": 0.81,
+      "total_response_s": 117.65
+    },
+    {
+      "model": "Qwen3.5 Omni Flash",
+      "context_window": "256k",
+      "creator": "Alibaba",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 246,
+      "latency_first_chunk_s": 1.81,
+      "total_response_s": 3.84
+    },
+    {
+      "model": "JT-MINI",
+      "context_window": "128k",
+      "creator": "China Mobile",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "LongCat Flash Lite",
+      "context_window": "256k",
+      "creator": "LongCat",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Qwen3 Next 80B A3B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": 17,
+      "cost_per_task_usd_blended": 0.04,
+      "median_tokens_per_s": 203,
+      "latency_first_chunk_s": 2.24,
+      "total_response_s": 14.57
+    },
+    {
+      "model": "G9v3-3B",
+      "context_window": "131k",
+      "creator": "AI9Stars",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Qwen3.5 4B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 17,
+      "latency_first_chunk_s": 0.88,
+      "total_response_s": 30.88
+    },
+    {
+      "model": "Qwen3 Next 80B A3B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 189,
+      "latency_first_chunk_s": 2.13,
+      "total_response_s": 4.77
+    },
+    {
+      "model": "Celeris-1",
+      "context_window": "131k",
+      "creator": "Celeris",
+      "intelligence_index": 12,
+      "cost_per_task_usd_blended": 0.26,
+      "median_tokens_per_s": 1541,
+      "latency_first_chunk_s": 0.57,
+      "total_response_s": 0.89
+    },
+    {
+      "model": "MiniCPM5-1B",
+      "context_window": "128k",
+      "creator": "OpenBMB",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "MiniCPM5-1B",
+      "context_window": "128k",
+      "creator": "OpenBMB",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Nanbeige4.1-3B",
+      "context_window": "256k",
+      "creator": "Nanbeige",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Qwen3 Omni 30B A3B",
+      "context_window": "65.5k",
+      "creator": "Alibaba",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 101,
+      "latency_first_chunk_s": 1.9,
+      "total_response_s": 26.73
+    },
+    {
+      "model": "Step3 VL 10B",
+      "context_window": "65.5k",
+      "creator": "StepFun",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Kimi Linear 48B A3B Instruct",
+      "context_window": "1M",
+      "creator": "Kimi",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Ring-flash-2.0",
+      "context_window": "128k",
+      "creator": "InclusionAI",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Qwen3.5 2B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Qwen3.5 2B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Qwen3.5 0.8B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Qwen3 Omni 30B A3B",
+      "context_window": "65.5k",
+      "creator": "Alibaba",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": 95,
+      "latency_first_chunk_s": 1.86,
+      "total_response_s": 7.13
+    },
+    {
+      "model": "MiniCPM-V 4.6 1.3B",
+      "context_window": "262k",
+      "creator": "OpenBMB",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    },
+    {
+      "model": "Qwen3.5 0.8B",
+      "context_window": "262k",
+      "creator": "Alibaba",
+      "intelligence_index": null,
+      "cost_per_task_usd_blended": null,
+      "median_tokens_per_s": null,
+      "latency_first_chunk_s": null,
+      "total_response_s": null
+    }
+  ]
+}
