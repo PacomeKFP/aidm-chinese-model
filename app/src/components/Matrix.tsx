@@ -38,6 +38,9 @@ interface Props {
   perfLabel: string
   title: string
   subtitle: string
+  /** Signale le centre horizontal réel (coordonnées écran) de la matrice à chaque mesure —
+   * App.tsx aligne dessus la bascule AIDM adoption/prix, dans l'en-tête. */
+  onCenterChange?: (x: number) => void
 }
 
 interface Rect { x: number; y: number; w: number; h: number }
@@ -95,6 +98,7 @@ function labelCandidate(
 
 export default function Matrix({
   models, allModels, legend, tPerf, tAdopt, cfg, selected, onSelect, onOpen, perfLabel, title, subtitle,
+  onCenterChange,
 }: Props) {
   const wrap = useRef<HTMLDivElement>(null)
   const svgRef = useRef<SVGSVGElement>(null)
@@ -114,6 +118,13 @@ export default function Matrix({
     const ro = new ResizeObserver(([e]) => {
       const { width, height } = e.contentRect
       setSize({ w: Math.max(420, width), h: Math.max(360, height) })
+      // le centre horizontal réel de la matrice (pas de .main : les tuiles, à côté, décalent
+      // .matrix-wrap vers la gauche du centre de .main) — remonté pour aligner la bascule
+      // AIDM adoption/prix dans l'en-tête dessus.
+      if (onCenterChange && wrap.current) {
+        const r = wrap.current.getBoundingClientRect()
+        onCenterChange(r.left + r.width / 2)
+      }
     })
     ro.observe(wrap.current)
     return () => ro.disconnect()

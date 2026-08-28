@@ -118,14 +118,23 @@ button { cursor: pointer; border: none; background: none; }
    coïncident pas dès que la colonne de réglages est visible, elle pèse plus lourd à gauche que
    les contrôles à droite. Les deux boutons restent nettement séparés (pas un seul groupe en
    pilule) pour occuper plus de place et se voir davantage. */
+/* largeur totale fixe, boutons à largeur strictement égale (flex: 1 sur les deux, pas
+   dimensionnés par leur propre texte) : sinon "AIDM performance / adoption" (plus long que
+   "... / prix") élargit le premier bouton, et le CENTRE DU GROUPE (ce qu'on aligne sur le
+   milieu de la matrice) n'est alors plus au même endroit que la séparation entre les deux
+   boutons — c'est cette séparation-là qui doit tomber sur le liseré entre quadrants, pas le
+   centre de la boîte englobante des deux boutons. */
 .xaxis-toggle {
   position: absolute; top: 50%; transform: translate(-50%, -50%);
   display: flex; gap: 10px;
+  width: 460px;
 }
 .xaxis-btn {
+  flex: 1 1 0;
   padding: 10px 22px;
   border-radius: 12px;
   font-size: 13px; font-weight: 640;
+  text-align: center;
   color: var(--ink-2);
   background: var(--surface-2);
   border: 1px solid var(--stroke);
@@ -621,14 +630,14 @@ tbody tr[data-sel='true'] { background: rgba(0, 78, 152, 0.08); }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 10px; }
 .legend span { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; color: var(--ink-2); }
 .legend i { width: 11px; height: 3px; border-radius: 99px; }
-/* hauteur fixe (2 lignes) que le contenu remplisse ou non — 0 ligne en couleur uniforme, 1
-   pour un mode à peu de valeurs, 2 pour beaucoup d'éditeurs — pour que le nombre de lignes ne
-   change jamais la place restante pour la matrice juste en dessous, ni donc sa taille. Bornée
-   à la largeur de la matrice (comme le titre juste en dessous), pas de toute la colonne
-   principale : une légende pleine largeur détonnait au-dessus des tuiles, à côté. `overflow-y:
-   auto` en filet de sécurité si le contenu dépasse malgré tout 2 lignes. */
+/* hauteur fixe (3 lignes) que le contenu remplisse ou non — 0 ligne en couleur uniforme, 1-2
+   pour un mode à peu de valeurs, jusqu'à 3 pour beaucoup d'éditeurs — pour que le nombre de
+   lignes ne change jamais la place restante pour la matrice juste en dessous, ni donc sa
+   taille. Bornée à la largeur de la matrice (comme le titre juste en dessous), pas de toute la
+   colonne principale : une légende pleine largeur détonnait au-dessus des tuiles, à côté.
+   `overflow-y: auto` en filet de sécurité si le contenu dépasse malgré tout 3 lignes. */
 .legend.dots {
-  margin: 0 auto 14px; width: 100%; max-width: 640px; justify-content: center; height: 40px;
+  margin: 0 auto 14px; width: 100%; max-width: 640px; justify-content: center; height: 62px;
   overflow-y: auto;
 }
 .legend.dots i { width: 8px; height: 8px; border-radius: 50%; }

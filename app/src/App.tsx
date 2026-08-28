@@ -30,12 +30,12 @@ function defaultConfig(): Config {
     effort: 'best',
     perfMetric: 'intelligence',
     missing: 'renormalize',
-    perfScale: 'minmax',
+    perfScale: 'percentile',
     xAxis: 'adoption',
     adoptionWeights: { orVolume: 50 },
-    adoptionScale: 'log',
+    adoptionScale: 'percentile',
     priceMetric: 'blended',
-    priceScale: 'log',
+    priceScale: 'percentile',
     customPrice: { pctIn: 40, pctOut: 40, pctCache: 20, cacheHitRate: 0.5 },
     creators: [],
     geoFilter: 'all',
@@ -54,29 +54,10 @@ export default function App() {
   const [selected, setSelected] = useState<Set<string>>(new Set())
   const [openId, setOpenId] = useState<string | null>(null)
   const [showSide, setShowSide] = useState(true)
-  // ref en callback plutôt que useRef : .main n'existe pas encore dans le DOM tant que le
-  // dataset charge (l'app rend juste "Chargement..."), un useRef+useEffect classique mesurerait
-  // donc dans le vide au premier montage et ne se redéclencherait jamais une fois .main apparu.
-  const [mainEl, setMainEl] = useState<HTMLDivElement | null>(null)
+  // aligné sur le centre réel de la matrice (rapporté par Matrix via onCenterChange, plus bas)
+  // — pas le centre de .main : les tuiles, juste à côté de la matrice, décalent son centre à
+  // elle vers la gauche du centre de .main.
   const [toggleCenter, setToggleCenter] = useState<number | null>(null)
-
-  // la bascule AIDM adoption/prix, dans l'en-tête, doit rester alignée avec le centre visuel
-  // de la matrice juste en dessous (c'est lui que l'œil perçoit comme "le centre" de l'appli),
-  // pas avec le centre géométrique de toute la barre — qui n'est pas le même dès que la
-  // colonne de réglages est visible. Mesuré plutôt que calculé en CSS : la largeur de cette
-  // colonne peut changer (masquée/affichée), un calcul figé se désynchroniserait.
-  useEffect(() => {
-    if (!mainEl) return
-    const update = () => {
-      const r = mainEl.getBoundingClientRect()
-      setToggleCenter(r.left + r.width / 2)
-    }
-    update()
-    const ro = new ResizeObserver(update)
-    ro.observe(mainEl)
-    window.addEventListener('resize', update)
-    return () => { ro.disconnect(); window.removeEventListener('resize', update) }
-  }, [mainEl, showSide])
 
   useEffect(() => {
     const base = import.meta.env.BASE_URL || '/'
@@ -181,10 +162,11 @@ export default function App() {
             reset={() => { setCfg(defaultConfig()); setSelected(new Set()) }} />
         )}
 
-        <div className="main" ref={setMainEl}>
+        <div className="main">
           <div className="scroll" style={{ display: 'flex', gap: 14, paddingRight: 2 }}>
             <Matrix models={computed.visible} allModels={computed.plotted} tPerf={computed.tPerf} tAdopt={computed.tAdopt} cfg={cfg}
               legend={legend} selected={selected} onSelect={toggleSelect} onOpen={setOpenId} perfLabel={perfLabel}
+              onCenterChange={setToggleCenter}
               title="AI Decision Matrix des modèles chinois" subtitle={`${perfLabel} vs ${X_SHORT_LABEL[cfg.xAxis]}`} />
 
             <div className="tiles quad-tiles">
