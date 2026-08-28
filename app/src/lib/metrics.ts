@@ -406,7 +406,12 @@ export function paretoFront(models: ScoredModel[]): ScoredModel[] {
 
 export interface Computed {
   models: ScoredModel[]
+  /** Tous les modèles éligibles de la période — leurs positions (perf, adopt, quadrant) sont
+   * figées ici et ne varient plus ensuite, quels que soient les filtres/l'affichage. */
   plotted: ScoredModel[]
+  /** Sous-ensemble de `plotted` réellement affiché, une fois les filtres (éditeurs, zone,
+   * recherche) appliqués — un simple montrer/cacher, jamais un recalcul de position. */
+  visible: ScoredModel[]
   excluded: ScoredModel[]
   tPerf: number
   tAdopt: number
@@ -414,6 +419,7 @@ export interface Computed {
   counts: {
     inWindow: number
     plotted: number
+    visible: number
     noPerf: number
     noAdopt: number
     noAgentic: number
@@ -421,27 +427,18 @@ export interface Computed {
   }
 }
 
-export function computeAll(
-  ds: Dataset, cfg: Config, estimators: Estimators, hidden: Set<string> = new Set(),
-): Computed {
+export function computeAll(ds: Dataset, cfg: Config, estimators: Estimators): Computed {
   const isPriceAxis = cfg.xAxis === 'price'
 
-  // filtres d'abord : un filtre (dates, éditeurs, zone géographique, recherche, adoption
-  // minimum) ou un masquage manuel change le panel sur lequel tout le reste (scores,
-  // échelles, seuils de quadrant, répulsion anti-chevauchement) est recalculé — voulu ainsi,
-  // pour comparer les modèles restants entre eux plutôt qu'au dataset complet.
+  // seule la période d'analyse (date de sortie) borne le panel sur lequel scores et échelles
+  // sont calculés : c'est elle, avec les réglages d'abscisse et d'ordonnée, qui détermine la
+  // position d'un modèle. Les filtres d'affichage (éditeurs, zone, recherche) sont appliqués
+  // séparément plus bas, sur des positions déjà figées — jamais un recalcul (memory/DECISIONS.md).
   const from = cfg.releaseFrom
   const to = cfg.releaseTo
-  const q = cfg.search.trim().toLowerCase()
   const inWindow = ds.models.filter((m) => {
-    if (hidden.has(m.id)) return false
     const rd = m.release_date ?? ''
-    if (!rd || rd < from || rd > to) return false
-    if (cfg.creators.length && !cfg.creators.includes(m.creator ?? 'Inconnu')) return false
-    if (cfg.geoFilter === 'china' && m.country_code !== 'CN') return false
-    if (cfg.geoFilter === 'world' && m.country_code === 'CN') return false
-    if (q && !(m.name.toLowerCase().includes(q) || (m.creator ?? '').toLowerCase().includes(q))) return false
-    return true
+    return !!rd && rd >= from && rd <= to
   })
 
   const staged = inWindow.map((m) => {
@@ -468,22 +465,19 @@ export function computeAll(
     return { m, variant, exact, p, s, parts, a, exclusions }
   })
 
-  const afterMin = staged.filter((x) =>
-    isPriceAxis || cfg.minAdoption === 0 || Object.values(x.parts!).some((v) => v != null))
-
-  const perfScaled = scaleValues(afterMin.map((x) => x.p.value), cfg.perfScale)
+  const perfScaled = scaleValues(staged.map((x) => x.p.value), cfg.perfScale)
   // adoption : chaque composante est déjà mise à l'échelle (log) et pondérée dans
   // combineComposite ; le blend qui en sort passe ensuite par la même mise à l'échelle d'axe
   // que le prix (percentile/minmax/log/brut), au choix, pour la position finale sur le graphe.
-  const adoptBlend = isPriceAxis ? null : combineComposite(afterMin.map((x) => x.parts!), cfg.adoptionWeights)
+  const adoptBlend = isPriceAxis ? null : combineComposite(staged.map((x) => x.parts!), cfg.adoptionWeights)
   const adoptScaled = isPriceAxis
     // le prix s'échelonne normalement (cher -> valeur haute), puis s'inverse : le moins cher
     // doit se retrouver à droite, pour que BEST IN CLASS désigne vraiment les modèles à la fois
     // performants et bon marché, pas les plus chers.
-    ? scaleValues(afterMin.map((x) => x.a.value), cfg.priceScale).map((v) => (v == null ? null : 100 - v))
+    ? scaleValues(staged.map((x) => x.a.value), cfg.priceScale).map((v) => (v == null ? null : 100 - v))
     : scaleValues(adoptBlend!, cfg.adoptionScale)
 
-  const models: ScoredModel[] = afterMin.map((x, i) => ({
+  const models: ScoredModel[] = staged.map((x, i) => ({
     raw: x.m,
     variant: x.variant,
     variantExact: x.exact,
@@ -515,9 +509,21 @@ export function computeAll(
 
   for (const m of plotted) m.quadrant = quadrantOf(m.perf as number, m.adopt as number, tPerf, tAdopt)
 
+  // filtres d'affichage : montrent/cachent parmi les positions déjà figées ci-dessus, sans
+  // jamais les recalculer.
+  const q = cfg.search.trim().toLowerCase()
+  const visible = plotted.filter((m) => {
+    if (cfg.creators.length && !cfg.creators.includes(m.raw.creator ?? 'Inconnu')) return false
+    if (cfg.geoFilter === 'china' && m.raw.country_code !== 'CN') return false
+    if (cfg.geoFilter === 'world' && m.raw.country_code === 'CN') return false
+    if (q && !(m.raw.name.toLowerCase().includes(q) || (m.raw.creator ?? '').toLowerCase().includes(q))) return false
+    return true
+  })
+
   return {
     models,
     plotted,
+    visible,
     excluded,
     tPerf,
     tAdopt,
@@ -525,6 +531,7 @@ export function computeAll(
     counts: {
       inWindow: models.length,
       plotted: plotted.length,
+      visible: visible.length,
       noPerf: models.filter((m) => m.perfRaw == null).length,
       noAdopt: models.filter((m) => m.adoptRaw == null).length,
       noAgentic: models.filter((m) => m.variant.agentic == null).length,

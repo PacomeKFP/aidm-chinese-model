@@ -155,7 +155,6 @@ export interface Config {
   /* filtres */
   creators: string[]
   geoFilter: 'all' | 'china' | 'world'
-  minAdoption: number
   search: string
   /* affichage */
   bubbleSize: 'none' | 'tokens' | 'price'

@@ -36,7 +36,6 @@ function defaultConfig(): Config {
     customPrice: { pctIn: 40, pctOut: 40, pctCache: 20, cacheHitRate: 0.5 },
     creators: [],
     geoFilter: 'all',
-    minAdoption: 0,
     search: '',
     bubbleSize: 'none',
     colorBy: 'creator',
@@ -50,7 +49,6 @@ export default function App() {
   const [err, setErr] = useState<string | null>(null)
   const [cfg, setCfg] = useState<Config | null>(null)
   const [selected, setSelected] = useState<Set<string>>(new Set())
-  const [hidden, setHidden] = useState<Set<string>>(new Set())
   const [openId, setOpenId] = useState<string | null>(null)
   const [showSide, setShowSide] = useState(true)
 
@@ -71,11 +69,9 @@ export default function App() {
   const estimators = useMemo(() => (ds ? buildEstimators(ds.models) : null), [ds])
 
   const computed = useMemo(
-    () => (ds && cfg && estimators ? computeAll(ds, cfg, estimators, hidden) : null),
-    [ds, cfg, estimators, hidden],
+    () => (ds && cfg && estimators ? computeAll(ds, cfg, estimators) : null),
+    [ds, cfg, estimators],
   )
-
-  const hideModel = (id: string) => setHidden((h) => new Set(h).add(id))
 
   const creators = useMemo(() => {
     if (!ds) return []
@@ -115,7 +111,7 @@ export default function App() {
 
   const quadCounts = (() => {
     const c: Record<string, number> = {}
-    for (const m of computed.plotted) if (m.quadrant) c[m.quadrant] = (c[m.quadrant] ?? 0) + 1
+    for (const m of computed.visible) if (m.quadrant) c[m.quadrant] = (c[m.quadrant] ?? 0) + 1
     return c
   })()
 
@@ -142,11 +138,6 @@ export default function App() {
             <b>{selected.size}</b> épinglé{selected.size > 1 ? 's' : ''}, cliquez pour effacer
           </button>
         )}
-        {hidden.size > 0 && (
-          <button className="pill" onClick={() => setHidden(new Set())} style={{ cursor: 'pointer' }}>
-            <b>{hidden.size}</b> masqué{hidden.size > 1 ? 's' : ''}, cliquez pour réafficher
-          </button>
-        )}
         <button className="icon-btn" onClick={() => setShowSide((s) => !s)}
           title={showSide ? 'Masquer les réglages' : 'Afficher les réglages'}>
           <Icon name="filter" size={14} />
@@ -156,19 +147,19 @@ export default function App() {
       <div className={`body${showSide ? '' : ' no-side'}`}>
         {showSide && (
           <Sidebar cfg={cfg} set={set} creators={creators} counts={computed.counts}
-            reset={() => { setCfg(defaultConfig()); setSelected(new Set()); setHidden(new Set()) }} />
+            reset={() => { setCfg(defaultConfig()); setSelected(new Set()) }} />
         )}
 
         <div className="main">
           <div className="scroll" style={{ display: 'flex', gap: 14, paddingRight: 2 }}>
-            <Matrix models={computed.plotted} tPerf={computed.tPerf} tAdopt={computed.tAdopt} cfg={cfg}
-              selected={selected} onSelect={toggleSelect} onOpen={setOpenId} onHide={hideModel} perfLabel={perfLabel}
+            <Matrix models={computed.visible} allModels={computed.plotted} tPerf={computed.tPerf} tAdopt={computed.tAdopt} cfg={cfg}
+              selected={selected} onSelect={toggleSelect} onOpen={setOpenId} perfLabel={perfLabel}
               title="AI Decision Matrix des modèles chinois" subtitle={`${perfLabel} vs ${X_SHORT_LABEL[cfg.xAxis]}`} />
 
             <div className="tiles quad-tiles">
               {QUADRANT_ORDER.map((q) => {
                 const n = quadCounts[q] ?? 0
-                const pct = computed.plotted.length ? (n / computed.plotted.length) * 100 : 0
+                const pct = computed.visible.length ? (n / computed.visible.length) * 100 : 0
                 return (
                   <div className="tile" key={q}>
                     <div className="k" style={{ color: QUADRANT_META[q].color }}>{q}</div>

@@ -10,7 +10,7 @@ interface Props {
   reset: () => void
   creators: string[]
   counts: {
-    inWindow: number; plotted: number; noPerf: number; noAdopt: number
+    inWindow: number; plotted: number; visible: number; noPerf: number; noAdopt: number
     noAgentic: number; notOnOpenRouter: number
   }
 }
@@ -94,7 +94,7 @@ export default function Sidebar({ cfg, set, reset, creators, counts }: Props) {
           </div>
         )}
         <div className="hint" style={{ marginTop: 9 }}>
-          <b style={{ color: 'var(--ink)' }}>{counts.plotted}</b> modèle{counts.plotted > 1 ? 's' : ''} dans la matrice
+          <b style={{ color: 'var(--ink)' }}>{counts.visible}</b> modèle{counts.visible > 1 ? 's' : ''} dans la matrice
           sur cette période.
         </div>
       </Section>

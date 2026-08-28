@@ -22,14 +22,18 @@ const LABEL_DIRS: { dx: number; dy: number }[] = [
 const LABEL_RINGS = [6, 20, 36, 56, 80, 108]
 
 interface Props {
+  /** Sous-ensemble réellement dessiné, une fois les filtres d'affichage appliqués. */
   models: ScoredModel[]
+  /** Panel complet de la période d'analyse (avant filtres) : sert de base au calcul des
+   * positions (échelle + répulsion anti-chevauchement), pour qu'elles ne bougent jamais quand
+   * on filtre ou change l'affichage — seul `models` change alors, jamais `allModels`. */
+  allModels: ScoredModel[]
   tPerf: number
   tAdopt: number
   cfg: Config
   selected: Set<string>
   onSelect: (id: string, additive: boolean) => void
   onOpen: (id: string) => void
-  onHide: (id: string) => void
   perfLabel: string
   title: string
   subtitle: string
@@ -89,7 +93,7 @@ function labelCandidate(
 }
 
 export default function Matrix({
-  models, tPerf, tAdopt, cfg, selected, onSelect, onOpen, onHide, perfLabel, title, subtitle,
+  models, allModels, tPerf, tAdopt, cfg, selected, onSelect, onOpen, perfLabel, title, subtitle,
 }: Props) {
   const wrap = useRef<HTMLDivElement>(null)
   const svgRef = useRef<SVGSVGElement>(null)
@@ -133,11 +137,12 @@ export default function Matrix({
         default: return null
       }
     }
-    // le rayon maximal se resserre quand la sélection est dense, pour rester lisible
-    const n = Math.max(1, models.length)
+    // basé sur le panel complet de la période (allModels), jamais sur ce qui est filtré/visible :
+    // le rayon d'une bulle ne doit pas changer selon les filtres, comme sa position.
+    const n = Math.max(1, allModels.length)
     const rMax = Math.max(9, Math.min(20, 20 * Math.sqrt(60 / n)))
     const rMin = Math.max(3.5, rMax * 0.3)
-    const vals = models.map(get).filter((v): v is number => v != null && v > 0)
+    const vals = allModels.map(get).filter((v): v is number => v != null && v > 0)
     if (!vals.length || cfg.bubbleSize === 'none') {
       const flat = Math.max(4.5, Math.min(8, rMax * 0.45))
       return () => flat
@@ -150,7 +155,7 @@ export default function Matrix({
       const t = hi === lo ? 0.5 : (Math.log10(v + 1) - lo) / (hi - lo)
       return rMin + t * (rMax - rMin)
     }
-  }, [models, cfg.bubbleSize])
+  }, [allModels, cfg.bubbleSize])
 
   // légende : éditeurs ou pays réellement présents dans la sélection courante, jamais la
   // liste complète du dataset. `legendColors` pointe vers la bonne palette selon le mode.
@@ -203,8 +208,13 @@ export default function Matrix({
   const axisHLen = quadRects['RISING STAR'].w / 2
   const axisVLen = quadRects['RISING STAR'].h / 2
 
-  const nodes = useMemo(() => {
-    const arr = models.map((m) => ({
+  // calculée sur le panel complet de la période (allModels), jamais sur `models` (le sous-
+  // ensemble filtré/visible) : la répulsion anti-chevauchement dépend des voisins présents,
+  // donc filtrer AVANT de la calculer ferait bouger des points qui n'ont pourtant pas changé
+  // de score — exactement ce qu'on veut éviter. `models` ne sert plus qu'à choisir, une fois
+  // ce calcul terminé, lesquels de ces points figés sont effectivement dessinés (juste après).
+  const allNodes = useMemo(() => {
+    const arr = allModels.map((m) => ({
       m,
       x: sx(m.adopt as number),
       y: sy(m.perf as number),
@@ -247,7 +257,12 @@ export default function Matrix({
       }
     }
     return arr
-  }, [models, W, H, cfg.bubbleSize, cfg.colorBy, sizeAccessor, quadRects])
+  }, [allModels, W, H, cfg.bubbleSize, cfg.colorBy, sizeAccessor, quadRects])
+
+  // ce que le filtrage/l'affichage a le droit de changer : seulement quels points, parmi ceux
+  // déjà positionnés ci-dessus, sont effectivement dessinés — jamais leur position.
+  const visibleIds = useMemo(() => new Set(models.map((m) => m.raw.id)), [models])
+  const nodes = useMemo(() => allNodes.filter((n) => visibleIds.has(n.m.raw.id)), [allNodes, visibleIds])
 
   const labels = useMemo(() => {
     if (!cfg.showLabels) return []
@@ -473,8 +488,7 @@ export default function Matrix({
                 onMouseMove={(e) => setHover({ m: n.m, x: e.clientX, y: e.clientY })}
                 onMouseLeave={() => setHover(null)}
                 onClick={(e) => onSelect(n.m.raw.id, e.shiftKey || e.metaKey || e.ctrlKey)}
-                onDoubleClick={() => onOpen(n.m.raw.id)}
-                onContextMenu={(e) => { e.preventDefault(); setHover(null); onHide(n.m.raw.id) }}>
+                onDoubleClick={() => onOpen(n.m.raw.id)}>
                 <circle cx={n.x} cy={n.y} r={n.r} fill={n.c} fillOpacity={isSel ? 0.95 : 0.85}
                   stroke="#fff" strokeWidth={isSel ? 2.5 : 1.5} />
                 {n.m.perfEstimated && (
