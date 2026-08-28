@@ -474,9 +474,10 @@ export default function Matrix({
     <div className="legend dots">
       {legend.map((l, i) => (
         <React.Fragment key={l.name}>
-          {/* démarcation visuelle avant le groupe "hors Chine" : jamais mélangé au tri
-              alphabétique des éditeurs chinois qui précèdent. */}
-          {l.group === 'other' && legend[i - 1]?.group !== 'other' && (
+          {/* démarcation visuelle avant l'entrée "hors Chine" : seulement si un groupe chinois
+              la précède réellement (i > 0) — sinon (zone "Reste du monde" seule, aucun éditeur
+              chinois visible) elle se retrouverait seule avec un trait devant elle sans raison. */}
+          {i > 0 && l.group === 'other' && (
             <span className="legend-sep" aria-hidden="true" />
           )}
           <span><i style={{ background: l.color }} />{l.name}</span>

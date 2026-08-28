@@ -138,7 +138,7 @@ button { cursor: pointer; border: none; background: none; }
      détachés du graphique) — .matrix-wrap est en flex: 1 1 auto juste en dessous, donc chaque
      pixel gagné ici remonte ET agrandit la matrice d'autant, sans toucher à la position ou à
      la taille des boutons eux-mêmes (seule la marge après eux change). */
-  margin: 4px auto 2px; width: 100%; max-width: 460px;
+  margin: 4px auto 1px; width: 100%; max-width: 460px;
 }
 .xaxis-btn {
   flex: 1 1 0;
@@ -488,8 +488,12 @@ input[type='range']::-moz-range-thumb {
 
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 12px; }
 
-/* colonne de tuiles à côté de la matrice (vue Matrice) : largeur fixe, une tuile par ligne */
-.quad-tiles { grid-template-columns: 1fr; flex: 0 0 190px; align-content: start; }
+/* colonne de tuiles à côté de la matrice (vue Matrice) : largeur fixe, une tuile par ligne.
+   `margin-top` aligne la première tuile sur la même horizontale que la bascule adoption/prix
+   (.matrix-toggle) au lieu du haut de .scroll (où démarre la légende, plus haute) — valeur
+   mesurée (hauteur légende + ses marges + marge haute de la bascule), à resynchroniser si l'une
+   de ces trois valeurs change. */
+.quad-tiles { grid-template-columns: 1fr; flex: 0 0 190px; align-content: start; margin-top: 56px; }
 
 .tile {
   padding: 13px 15px;
@@ -648,7 +652,7 @@ tbody tr[data-sel='true'] { background: rgba(0, 78, 152, 0.08); }
    colonne principale : une légende pleine largeur détonnait au-dessus des tuiles, à côté.
    `overflow-y: auto` en filet de sécurité si le contenu dépasse malgré tout 3 lignes. */
 .legend.dots {
-  margin: 0 auto 7px; width: 100%; max-width: 640px; justify-content: center; height: 62px;
+  margin: 0 auto 4px; width: 100%; max-width: 640px; justify-content: center; height: 62px;
   overflow-y: auto;
 }
 .legend.dots i { width: 8px; height: 8px; border-radius: 50%; }

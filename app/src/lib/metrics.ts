@@ -654,17 +654,20 @@ export interface LegendEntry { name: string; color: string; group?: 'china' | 'o
  * (App.tsx) et l'export SVG (Matrix.tsx), pour ne calculer ça qu'à un seul endroit.
  *
  * En mode éditeur, la légende sépare toujours les éditeurs chinois (une couleur chacun, triés
- * alphabétiquement) du reste du monde (une seule entrée grisée, quel que soit le nombre
- * d'éditeurs occidentaux visibles) : jamais de tri alphabétique mélangeant les deux groupes,
- * pour que la démarcation Chine / hors Chine reste immédiate. */
+ * alphabétiquement) du reste du monde (une seule entrée grisée, son nom étant la liste des
+ * éditeurs non chinois réellement visibles séparés par des virgules — jamais un libellé
+ * générique du type « Autres éditeurs (hors Chine) », et jamais de tri alphabétique mélangeant
+ * les deux groupes, pour que la démarcation Chine / hors Chine reste immédiate. Construite à
+ * partir de `models` (déjà filtré par éditeur/zone/recherche), cette liste se réduit donc
+ * d'elle-même si le filtre Éditeurs exclut certains éditeurs occidentaux. */
 export function legendEntries(models: ScoredModel[], cfg: Config): LegendEntry[] {
   if (cfg.colorBy === 'creator') {
     const china = [...new Set(models.filter((m) => m.raw.country_code === 'CN').map((m) => m.raw.creator ?? 'Inconnu'))]
       .sort()
       .map((name) => ({ name, color: CREATOR_COLORS[name] ?? CREATOR_COLORS.Inconnu, group: 'china' as const }))
-    const hasOther = models.some((m) => m.raw.country_code !== 'CN')
-    return hasOther
-      ? [...china, { name: 'Autres éditeurs (hors Chine)', color: NON_CHINA_COLOR, group: 'other' as const }]
+    const otherNames = [...new Set(models.filter((m) => m.raw.country_code !== 'CN').map((m) => m.raw.creator ?? 'Inconnu'))].sort()
+    return otherNames.length
+      ? [...china, { name: otherNames.join(', '), color: NON_CHINA_COLOR, group: 'other' as const }]
       : china
   }
   if (cfg.colorBy === 'country') {
