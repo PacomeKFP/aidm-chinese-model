@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react'
 import type { Config, Dataset } from './lib/types'
-import { ANALYSIS_REFERENCE_DATE, QUADRANT_META, QUADRANT_ORDER, buildEstimators, computeAll, fmtNum } from './lib/metrics'
+import { QUADRANT_META, QUADRANT_ORDER, buildEstimators, computeAll, fmtNum, presetRange } from './lib/metrics'
 import Matrix from './components/Matrix'
 import Sidebar from './components/Sidebar'
 import Drawer from './components/Drawer'
@@ -19,11 +19,12 @@ const X_SHORT_LABEL: Record<Config['xAxis'], string> = {
 }
 
 function defaultConfig(): Config {
+  // identique au préréglage MAX (presetRange(0)) : sinon la config par défaut ne correspond à
+  // aucun préréglage, et le bouton « Période » (personnalisée) paraît actif à tort au chargement.
+  const max = presetRange(0)
   return {
-    // le dataset livré est désormais curaté (aidm/apply_curation.py) : la fenêtre par défaut
-    // doit couvrir tout ce qui a été retenu, pas juste les sorties les plus récentes.
-    releaseFrom: '2025-01-01',
-    releaseTo: ANALYSIS_REFERENCE_DATE,
+    releaseFrom: max.from,
+    releaseTo: max.to,
     effort: 'best',
     perfMetric: 'intelligence',
     missing: 'renormalize',
@@ -131,17 +132,17 @@ export default function App() {
           ))}
         </div>
 
-        <span className="spacer" />
-
-        {selected.size > 0 && (
-          <button className="pill" onClick={() => setSelected(new Set())} style={{ cursor: 'pointer' }}>
-            <b>{selected.size}</b> épinglé{selected.size > 1 ? 's' : ''}, cliquez pour effacer
+        <div className="topbar-right">
+          {selected.size > 0 && (
+            <button className="pill" onClick={() => setSelected(new Set())} style={{ cursor: 'pointer' }}>
+              <b>{selected.size}</b> épinglé{selected.size > 1 ? 's' : ''}, cliquez pour effacer
+            </button>
+          )}
+          <button className="icon-btn" onClick={() => setShowSide((s) => !s)}
+            title={showSide ? 'Masquer les réglages' : 'Afficher les réglages'}>
+            <Icon name="filter" size={14} />
           </button>
-        )}
-        <button className="icon-btn" onClick={() => setShowSide((s) => !s)}
-          title={showSide ? 'Masquer les réglages' : 'Afficher les réglages'}>
-          <Icon name="filter" size={14} />
-        </button>
+        </div>
       </header>
 
       <div className={`body${showSide ? '' : ' no-side'}`}>

@@ -99,25 +99,30 @@ button { cursor: pointer; border: none; background: none; }
   gap: 0;
 }
 
+/* trois zones (logo / bascule AIDM / contrôles), la zone centrale toujours centrée sur toute
+   la largeur de la barre, quelle que soit la largeur des deux autres. Une grille à colonnes
+   symétriques garantit ça ; `auto 1fr auto` ne le ferait pas, la colonne centrale ne serait
+   centrée que dans l'espace restant, pas dans la barre entière (le logo, à gauche, pèse bien
+   plus lourd que les contrôles à droite) — même trou que pour le centrage des quadrants,
+   même remède : une colonne fantôme à droite, de la largeur du logo à gauche. */
 .topbar {
-  display: flex;
+  display: grid;
+  grid-template-columns: 336px 1fr 336px;
   align-items: center;
-  flex-wrap: wrap;
-  row-gap: 8px;
-  gap: 18px;
+  column-gap: 18px;
   padding: 12px 22px 12px 16px;
   background: var(--surface);
   border-bottom: 1px solid var(--stroke);
   z-index: 40;
 }
 
-.brand { display: flex; align-items: center; gap: 14px; flex: 0 1 auto; min-width: 0; }
-.brand-logo { width: 168px; height: auto; display: block; border-radius: 6px; flex: 0 0 auto; }
-.brand-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
-.brand-title { font-size: 13.5px; font-weight: 680; letter-spacing: -0.01em; color: var(--ink); white-space: nowrap; }
-.brand-tagline {
-  font-size: 10.5px; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-}
+.brand { display: flex; align-items: center; flex: 0 0 auto; width: 336px; }
+.brand-logo { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+.xaxis-seg { justify-self: center; padding: 4px; gap: 3px; }
+.xaxis-seg button { padding: 9px 20px; font-size: 13px; font-weight: 620; }
+
+.topbar-right { display: flex; align-items: center; gap: 12px; justify-self: end; }
 
 /* légende, titre et matrice forment un seul bloc : le titre doit coller au bord haut de la
    matrice, la légende (si affichée) reste au-dessus, hors de ce groupe titre + matrice. */
@@ -153,8 +158,6 @@ button { cursor: pointer; border: none; background: none; }
   color: var(--aib-blue);
   box-shadow: 0 1px 3px rgba(2, 64, 89, 0.14);
 }
-
-.spacer { flex: 1 1 auto; }
 
 .pill {
   display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto;
@@ -244,11 +247,23 @@ button { cursor: pointer; border: none; background: none; }
   padding: 2px 7px; border-radius: 99px;
   background: rgba(0, 78, 152, 0.1); color: var(--aib-blue);
 }
+/* le bas de l'en-tête se fond dans le cadre du corps juste en dessous (pas de bordure ni de
+   coin arrondi entre les deux), pour qu'ils se lisent comme un seul bloc — le repère visuel
+   qui manquait pour comprendre que ces champs appartiennent bien à "Abscisse" ou "Ordonnée". */
+.sec-head[data-open='true'] {
+  border-bottom-left-radius: 0; border-bottom-right-radius: 0; border-bottom-color: transparent;
+}
 
 .sec-body {
-  padding: 14px 14px 4px;
+  padding: 14px 14px 12px;
   display: flex; flex-direction: column; gap: 14px;
   animation: fade 0.3s var(--ease);
+  border: 1px solid var(--stroke);
+  border-top: none;
+  border-bottom-left-radius: var(--r-md);
+  border-bottom-right-radius: var(--r-md);
+  background: var(--surface);
+  margin-top: -1px;
 }
 
 @keyframes fade { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
@@ -546,6 +561,23 @@ tbody tr[data-sel='true'] { background: rgba(0, 78, 152, 0.08); }
 }
 .drawer-body { padding: 18px 22px 40px; display: flex; flex-direction: column; gap: 20px; }
 
+/* fenêtre centrée pour la période personnalisée : plus visible qu'un simple dépliant inline
+   dans la colonne de réglages. */
+.period-modal {
+  position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  z-index: 160;
+  width: min(380px, 92vw);
+  padding: 18px 20px 20px;
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  border: 1px solid var(--stroke-strong);
+  box-shadow: var(--shadow-md);
+  display: flex; flex-direction: column; gap: 14px;
+  animation: pop 0.18s var(--ease);
+}
+.period-modal-head { display: flex; align-items: center; justify-content: space-between; }
+.period-modal-head h3 { margin: 0; font-size: 14px; font-weight: 660; color: var(--ink); }
+
 .kv { display: grid; grid-template-columns: 1fr auto; gap: 7px 14px; font-size: 12.5px; }
 .kv dt { color: var(--ink-3); }
 .kv dd { margin: 0; font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
@@ -569,8 +601,12 @@ tbody tr[data-sel='true'] { background: rgba(0, 78, 152, 0.08); }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 10px; }
 .legend span { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; color: var(--ink-2); }
 .legend i { width: 11px; height: 3px; border-radius: 99px; }
+/* hauteur fixe (2 lignes) que le contenu remplisse ou non : sinon le nombre de lignes de
+   légende (0 en couleur uniforme, 1 pour un mode à peu de valeurs, 2 pour beaucoup d'éditeurs)
+   changeait la place restante pour la matrice juste en dessous, et donc sa taille. */
 .legend.dots {
-  margin-top: 0; margin-bottom: 14px; width: 100%; max-width: 640px; margin-inline: auto; justify-content: center;
+  margin-top: 0; margin-bottom: 14px; width: 100%; max-width: 640px; margin-inline: auto;
+  justify-content: center; height: 40px; overflow: hidden;
 }
 .legend.dots i { width: 8px; height: 8px; border-radius: 50%; }
 

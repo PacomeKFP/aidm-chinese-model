@@ -413,13 +413,14 @@ export default function Matrix({
 
   return (
     <div className="matrix-block">
-    {legendCreators.length > 0 && (
-      <div className="legend dots">
-        {legendCreators.map((c) => (
-          <span key={c}><i style={{ background: legendColors[c] ?? CREATOR_COLORS.Inconnu }} />{c}</span>
-        ))}
-      </div>
-    )}
+    {/* toujours montée, même vide (colorBy 'uniforme') ou sur une seule ligne (peu de pays) :
+        une hauteur réservée fixe, pour que le nombre de lignes de légende ne fasse jamais
+        changer la taille de la matrice en dessous. */}
+    <div className="legend dots">
+      {legendCreators.map((c) => (
+        <span key={c}><i style={{ background: legendColors[c] ?? CREATOR_COLORS.Inconnu }} />{c}</span>
+      ))}
+    </div>
     <div className="matrix-title">
       <div className="matrix-title-main">{title}</div>
       <div className="matrix-title-sub">{subtitle}</div>

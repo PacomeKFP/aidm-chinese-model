@@ -1,6 +1,8 @@
 import React, { useState } from 'react'
 import type { Config, EffortPref, PerfMetric, PriceMetric } from '../lib/types'
-import { ADOPTION_LABELS, ANALYSIS_REFERENCE_DATE, CREATOR_COLORS, PRICE_LABELS } from '../lib/metrics'
+import {
+  ADOPTION_LABELS, ANALYSIS_REFERENCE_DATE, CREATOR_COLORS, PERIOD_PRESETS, PRICE_LABELS, presetRange,
+} from '../lib/metrics'
 import { Chips, Field, Icon, Picker, Section, Seg, Slider, Switch } from './ui'
 import type { PickerOption } from './ui'
 
@@ -59,45 +61,67 @@ const BUBBLE_OPTIONS: PickerOption<Config['bubbleSize']>[] = [
 ]
 
 export default function Sidebar({ cfg, set, reset, creators, counts }: Props) {
-  const [customRange, setCustomRange] = useState(false)
+  const [periodModal, setPeriodModal] = useState(false)
+  // le préréglage actif se déduit des dates courantes plutôt que d'un état séparé à
+  // synchroniser : « Période » est toujours exactement celui qui ne correspond à aucun des
+  // trois autres, jamais désynchronisé après un « Réinitialiser » ou un rechargement.
+  const activePreset = PERIOD_PRESETS.find((p) => {
+    const r = presetRange(p.n)
+    return r.from === cfg.releaseFrom && r.to === cfg.releaseTo
+  })
   return (
     <div className="side">
       {/* ------------------------------------------------------ période d'analyse */}
       <Section title="Période d’analyse" icon="filter">
         <div className="chips">
-          {[{ l: '3M', n: 3 }, { l: '1A', n: 12 }, { l: 'MAX', n: 0 }].map((p) => (
-            <button key={p.l} className="chip" title={p.n === 0
+          {PERIOD_PRESETS.map((p) => (
+            <button key={p.l} className="chip" data-on={activePreset?.l === p.l} title={p.n === 0
               ? 'Tout l’historique disponible dans l’export Artificial Analysis.'
               : `Modèles sortis dans les ${p.n} derniers mois, comptés depuis le ${ANALYSIS_REFERENCE_DATE}.`}
               onClick={() => {
-                const end = ANALYSIS_REFERENCE_DATE
-                if (p.n === 0) { set('releaseFrom', '2022-01-01'); set('releaseTo', end); return }
-                const d = new Date(end + 'T00:00:00Z')
-                d.setUTCMonth(d.getUTCMonth() - p.n)
-                set('releaseFrom', d.toISOString().slice(0, 10))
-                set('releaseTo', end)
+                const r = presetRange(p.n)
+                set('releaseFrom', r.from)
+                set('releaseTo', r.to)
               }}>{p.l}</button>
           ))}
-          <button className="chip" data-on={customRange} title="Choisir une période précise, date à date."
-            onClick={() => setCustomRange((v) => !v)}>Période</button>
+          <button className="chip" data-on={!activePreset} title="Choisir une période précise, date à date."
+            onClick={() => setPeriodModal(true)}>Période</button>
         </div>
-        {customRange && (
-          <div className="row" style={{ marginTop: 10 }}>
-            <Field label="Depuis">
-              <input className="input" type="date" value={cfg.releaseFrom}
-                onChange={(e) => set('releaseFrom', e.target.value)} />
-            </Field>
-            <Field label="Jusqu’au">
-              <input className="input" type="date" value={cfg.releaseTo}
-                onChange={(e) => set('releaseTo', e.target.value)} />
-            </Field>
-          </div>
-        )}
         <div className="hint" style={{ marginTop: 9 }}>
           <b style={{ color: 'var(--ink)' }}>{counts.visible}</b> modèle{counts.visible > 1 ? 's' : ''} dans la matrice
           sur cette période.
         </div>
       </Section>
+
+      {periodModal && (
+        <>
+          <div className="drawer-backdrop" onClick={() => setPeriodModal(false)} />
+          <div className="period-modal" role="dialog" aria-label="Période personnalisée">
+            <div className="period-modal-head">
+              <h3>Période personnalisée</h3>
+              <button className="icon-btn" onClick={() => setPeriodModal(false)} aria-label="Fermer">
+                <Icon name="close" size={13} />
+              </button>
+            </div>
+            <div className="row">
+              <Field label="Depuis">
+                <input className="input" type="date" value={cfg.releaseFrom}
+                  onChange={(e) => set('releaseFrom', e.target.value)} />
+              </Field>
+              <Field label="Jusqu’au">
+                <input className="input" type="date" value={cfg.releaseTo}
+                  onChange={(e) => set('releaseTo', e.target.value)} />
+              </Field>
+            </div>
+            <div className="hint" style={{ marginTop: 2 }}>
+              <b style={{ color: 'var(--ink)' }}>{counts.visible}</b> modèle{counts.visible > 1 ? 's' : ''} dans la
+              matrice sur cette période.
+            </div>
+            <button className="btn btn-primary" style={{ width: '100%', justifyContent: 'center' }}
+              onClick={() => setPeriodModal(false)}>Appliquer</button>
+          </div>
+        </>
+      )}
 
       {/* ------------------------------------------------------ adoption / prix */}
       {cfg.xAxis === 'adoption' ? (

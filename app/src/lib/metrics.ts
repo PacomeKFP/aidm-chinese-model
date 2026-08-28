@@ -12,6 +12,20 @@ import type {
  * génération exploitable ici. */
 export const ANALYSIS_REFERENCE_DATE = '2026-08-31'
 
+/** Préréglages de période d'analyse (3 mois, 1 an, tout l'historique), partagés entre la
+ * config par défaut et les boutons de la sidebar — une seule source de vérité, pour que
+ * « MAX » corresponde toujours exactement à ce que la config par défaut affiche déjà, sans
+ * quoi le bouton « Période » (personnalisée) paraîtrait actif à tort au premier chargement. */
+export const PERIOD_PRESETS: { l: string; n: number }[] = [{ l: '3M', n: 3 }, { l: '1A', n: 12 }, { l: 'MAX', n: 0 }]
+
+export function presetRange(n: number): { from: string; to: string } {
+  const to = ANALYSIS_REFERENCE_DATE
+  if (n === 0) return { from: '2025-01-01', to }
+  const d = new Date(to + 'T00:00:00Z')
+  d.setUTCMonth(d.getUTCMonth() - n)
+  return { from: d.toISOString().slice(0, 10), to }
+}
+
 export const EFFORT_ORDER: EffortPref[] = ['max', 'xhigh', 'high', 'medium', 'low', 'none']
 const EFFORT_RANK: Record<string, number> = {
   max: 6, xhigh: 5, high: 4, reasoning: 4, medium: 3, low: 2, minimal: 1, none: 0, default: 3,
