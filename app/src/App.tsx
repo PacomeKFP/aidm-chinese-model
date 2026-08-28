@@ -80,16 +80,31 @@ export default function App() {
     [ds, cfg, estimators],
   )
 
+  // uniquement les éditeurs de la zone géographique choisie : sinon un éditeur occidental reste
+  // proposé (et cochable) alors que la zone "Chine" ne peut de toute façon rien en montrer.
   const creators = useMemo(() => {
-    if (!ds) return []
+    if (!ds || !cfg) return []
     const c = new Map<string, number>()
     for (const m of ds.models) {
-      if (!m.release_date || !cfg) continue
+      if (!m.release_date) continue
       if (m.release_date < cfg.releaseFrom || m.release_date > cfg.releaseTo) continue
+      if (cfg.geoFilter === 'china' && m.country_code !== 'CN') continue
+      if (cfg.geoFilter === 'world' && m.country_code === 'CN') continue
       c.set(m.creator ?? 'Inconnu', (c.get(m.creator ?? 'Inconnu') ?? 0) + 1)
     }
     return [...c.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map((e) => e[0])
-  }, [ds, cfg?.releaseFrom, cfg?.releaseTo])
+  }, [ds, cfg?.releaseFrom, cfg?.releaseTo, cfg?.geoFilter])
+
+  // si un éditeur sélectionné sort de la liste ci-dessus (zone changée), on le retire de la
+  // sélection : sinon il continue de filtrer en silence (0 modèle affiché) sans qu'aucun chip
+  // coché ne le montre plus, puisqu'il n'apparaît même plus dans la liste.
+  useEffect(() => {
+    setCfg((c) => {
+      if (!c) return c
+      const kept = c.creators.filter((cr) => creators.includes(cr))
+      return kept.length === c.creators.length ? c : { ...c, creators: kept }
+    })
+  }, [creators])
 
   if (err) {
     return <div className="empty">Impossible de charger le jeu de données ({err}).</div>
