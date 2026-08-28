@@ -42,6 +42,11 @@ interface Props {
    * tombe naturellement à l'aplomb du liseré entre quadrants, sans mesure JS — les deux
    * partagent déjà le même conteneur centré (voir .matrix-toggle, styles.css). */
   onXAxisChange: (v: Config['xAxis']) => void
+  /** Signale le centre horizontal réel (coordonnées écran) de la matrice à chaque mesure —
+   * App.tsx aligne dessus le titre dans la barre de navigation, qui elle ne partage pas le
+   * conteneur centré de la matrice (contrairement à la bascule ci-dessus) et a donc besoin
+   * d'une mesure JS pour tomber exactement sur le même axe que le liseré entre quadrants. */
+  onCenterChange?: (x: number) => void
 }
 
 interface Rect { x: number; y: number; w: number; h: number }
@@ -99,6 +104,7 @@ function labelCandidate(
 
 export default function Matrix({
   models, allModels, legend, tPerf, tAdopt, cfg, selected, onSelect, onOpen, perfLabel, onXAxisChange,
+  onCenterChange,
 }: Props) {
   const wrap = useRef<HTMLDivElement>(null)
   const svgRef = useRef<SVGSVGElement>(null)
@@ -118,6 +124,13 @@ export default function Matrix({
     const ro = new ResizeObserver(([e]) => {
       const { width, height } = e.contentRect
       setSize({ w: Math.max(420, width), h: Math.max(360, height) })
+      // le SVG est carré et centré (letterboxé) dans .matrix-wrap via preserveAspectRatio par
+      // défaut : son centre horizontal réel — donc celui du liseré entre quadrants — est donc
+      // toujours le centre de .matrix-wrap lui-même, quelle que soit sa largeur.
+      if (onCenterChange && wrap.current) {
+        const r = wrap.current.getBoundingClientRect()
+        onCenterChange(r.left + r.width / 2)
+      }
     })
     ro.observe(wrap.current)
     return () => ro.disconnect()

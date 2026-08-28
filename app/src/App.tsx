@@ -58,6 +58,11 @@ export default function App() {
   const [openId, setOpenId] = useState<string | null>(null)
   const [openQuadrant, setOpenQuadrant] = useState<Quadrant | null>(null)
   const [showSide, setShowSide] = useState(true)
+  // aligné sur le centre réel de la matrice (rapporté par Matrix via onCenterChange), pas sur
+  // le centre géométrique de toute la barre de navigation : .brand (largeur fixe) et
+  // .topbar-right (largeur variable, pastille "épinglés") ne pèsent jamais pareil des deux
+  // côtés, donc `left: 50%` seul ne tombe pas sur le même axe que le liseré entre quadrants.
+  const [matrixCenterX, setMatrixCenterX] = useState<number | null>(null)
 
   useEffect(() => {
     const base = import.meta.env.BASE_URL || '/'
@@ -146,7 +151,7 @@ export default function App() {
           <img src={`${import.meta.env.BASE_URL || '/'}logo.png`} alt="Wavestone, AI Builders" className="brand-logo" />
         </div>
 
-        <div className="topbar-title">
+        <div className="topbar-title" style={{ left: matrixCenterX ?? '50%' }}>
           <div className="topbar-title-main">AI Decision Matrix des modèles chinois</div>
           <div className="topbar-title-sub">{perfLabel} vs {X_SHORT_LABEL[cfg.xAxis]}</div>
         </div>
@@ -174,7 +179,7 @@ export default function App() {
           <div className="scroll" style={{ display: 'flex', gap: 14, paddingRight: 2 }}>
             <Matrix models={computed.visible} allModels={computed.plotted} tPerf={computed.tPerf} tAdopt={computed.tAdopt} cfg={cfg}
               legend={legend} selected={selected} onSelect={toggleSelect} onOpen={setOpenId} perfLabel={perfLabel}
-              onXAxisChange={(v) => set('xAxis', v)} />
+              onXAxisChange={(v) => set('xAxis', v)} onCenterChange={setMatrixCenterX} />
 
             <div className="tiles quad-tiles">
               {QUADRANT_ORDER.map((q) => {
