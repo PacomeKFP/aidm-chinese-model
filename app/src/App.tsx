@@ -1,11 +1,12 @@
 import React, { useEffect, useMemo, useState } from 'react'
-import type { Config, Dataset } from './lib/types'
+import type { Config, Dataset, Quadrant } from './lib/types'
 import {
-  QUADRANT_META, QUADRANT_ORDER, buildEstimators, computeAll, fmtNum, legendEntries, presetRange,
+  QUADRANT_META, QUADRANT_ORDER, buildEstimators, computeAll, legendEntries, presetRange,
 } from './lib/metrics'
 import Matrix from './components/Matrix'
 import Sidebar from './components/Sidebar'
 import Drawer from './components/Drawer'
+import QuadrantDrawer from './components/QuadrantDrawer'
 import { Icon } from './components/ui'
 
 const PERF_LABELS: Record<Config['perfMetric'], string> = {
@@ -55,11 +56,8 @@ export default function App() {
   const [cfg, setCfg] = useState<Config | null>(null)
   const [selected, setSelected] = useState<Set<string>>(new Set())
   const [openId, setOpenId] = useState<string | null>(null)
+  const [openQuadrant, setOpenQuadrant] = useState<Quadrant | null>(null)
   const [showSide, setShowSide] = useState(true)
-  // aligné sur le centre réel de la matrice (rapporté par Matrix via onCenterChange, plus bas)
-  // — pas le centre de .main : les tuiles, juste à côté de la matrice, décalent son centre à
-  // elle vers la gauche du centre de .main.
-  const [toggleCenter, setToggleCenter] = useState<number | null>(null)
 
   useEffect(() => {
     const base = import.meta.env.BASE_URL || '/'
@@ -148,16 +146,9 @@ export default function App() {
           <img src={`${import.meta.env.BASE_URL || '/'}logo.png`} alt="Wavestone, AI Builders" className="brand-logo" />
         </div>
 
-        <div className="xaxis-toggle" title="Choisir ce qui est représenté en abscisse"
-          style={{ left: toggleCenter ?? '50%' }}>
-          {([
-            { v: 'adoption', l: 'AIDM performance / adoption' },
-            { v: 'price', l: 'AIDM performance / prix' },
-          ] as { v: Config['xAxis']; l: string }[]).map((t) => (
-            <button key={t.v} className="xaxis-btn" data-on={cfg.xAxis === t.v} onClick={() => set('xAxis', t.v)}>
-              {t.l}
-            </button>
-          ))}
+        <div className="topbar-title">
+          <div className="topbar-title-main">AI Decision Matrix des modèles chinois</div>
+          <div className="topbar-title-sub">{perfLabel} vs {X_SHORT_LABEL[cfg.xAxis]}</div>
         </div>
 
         <div className="topbar-right">
@@ -183,20 +174,17 @@ export default function App() {
           <div className="scroll" style={{ display: 'flex', gap: 14, paddingRight: 2 }}>
             <Matrix models={computed.visible} allModels={computed.plotted} tPerf={computed.tPerf} tAdopt={computed.tAdopt} cfg={cfg}
               legend={legend} selected={selected} onSelect={toggleSelect} onOpen={setOpenId} perfLabel={perfLabel}
-              onCenterChange={setToggleCenter}
-              title="AI Decision Matrix des modèles chinois" subtitle={`${perfLabel} vs ${X_SHORT_LABEL[cfg.xAxis]}`} />
+              onXAxisChange={(v) => set('xAxis', v)} />
 
             <div className="tiles quad-tiles">
               {QUADRANT_ORDER.map((q) => {
                 const n = quadCounts[q] ?? 0
-                const pct = computed.visible.length ? (n / computed.visible.length) * 100 : 0
                 return (
-                  <div className="tile" key={q}>
+                  <button key={q} className="tile tile-btn" onClick={() => setOpenQuadrant(q)}
+                    title={`Voir l’analyse du cadran ${q}`}>
                     <div className="k" style={{ color: QUADRANT_META[q].color }}>{q}</div>
                     <div className="v">{n}</div>
-                    <div className="s">{fmtNum(pct, 0)} % de la sélection, {QUADRANT_META[q].corner}</div>
-                    <div className="bar"><i style={{ width: `${pct}%`, background: QUADRANT_META[q].color }} /></div>
-                  </div>
+                  </button>
                 )
               })}
             </div>
@@ -206,6 +194,11 @@ export default function App() {
 
       {openModel && (
         <Drawer m={openModel} cfg={cfg} ds={ds} perfLabel={perfLabel} onClose={() => setOpenId(null)} />
+      )}
+
+      {openQuadrant && (
+        <QuadrantDrawer quadrant={openQuadrant} models={computed.visible.filter((m) => m.quadrant === openQuadrant)}
+          onClose={() => setOpenQuadrant(null)} />
       )}
     </div>
   )

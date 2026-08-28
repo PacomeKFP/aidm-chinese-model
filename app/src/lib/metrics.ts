@@ -172,8 +172,8 @@ export const ADOPTION_LABELS = {
   composite: {
     label: 'Adoption',
     unit: 'pts',
-    source: 'OpenRouter + téléchargements',
-    hint: 'Mélange le volume OpenRouter total et les téléchargements (Hugging Face, ModelScope, Ollama), sur toute la période disponible. Le curseur ci-dessous règle la part de chacun ; un modèle sans donnée sur une des deux composantes est simplement noté sur l’autre.',
+    source: 'OpenRouter + HuggingFace',
+    hint: 'OpenRouter reflète un usage entreprise (déploiement en production), HuggingFace un usage développement. Le ratio entre les deux permet de choisir la source qui correspond à son cas d’utilisation : déploiement entreprise ou développement.',
   },
 } as const
 
@@ -389,6 +389,37 @@ export const QUADRANT_META: Record<Quadrant, { desc: string; color: string; corn
 /** Ordre de lecture de la matrice, de gauche à droite puis de haut en bas. */
 export const QUADRANT_ORDER: Quadrant[] = ['NEXT GEN', 'BEST IN CLASS', 'RISING STAR', 'SAFE BET']
 
+/**
+ * Analyse V1 par cadran, point de vue client (« qu'est-ce que je tire du fait qu'un modèle
+ * soit classé ici ? »), inspirée de la lecture du Quadrant de Gartner. Affichée dans la fenêtre
+ * ouverte au clic sur un cadran (App.tsx) — à réviser à deux avant diffusion finale
+ * (memory/JOURNAL.md).
+ */
+export interface QuadrantAnalysis { meaning: string; takeaway: string; action: string }
+
+export const QUADRANT_ANALYSIS: Record<Quadrant, QuadrantAnalysis> = {
+  'BEST IN CLASS': {
+    meaning: 'Le modèle combine une performance de pointe et une adoption déjà forte sur le marché : le marché a validé ce que les benchmarks indiquent.',
+    takeaway: 'C’est le choix par défaut le plus sûr pour un déploiement en production à court terme. Le risque d’exécution est faible : l’écosystème autour (retours d’expérience, outillage, intégrations) est déjà mature.',
+    action: 'À privilégier, sauf contrainte spécifique (coût, souveraineté, licence) qui pousserait vers un autre cadran.',
+  },
+  'NEXT GEN': {
+    meaning: 'Performance de premier plan, mais adoption encore embryonnaire — souvent un modèle très récent, ou pas encore repéré par le marché.',
+    takeaway: 'Le risque n’est pas dans la qualité du modèle, mais dans la maturité de l’écosystème autour : moins de retours d’expérience en production, moins d’outillage éprouvé.',
+    action: 'À qualifier par cas d’usage avant un engagement large : pilote ou POC plutôt que déploiement direct à grande échelle.',
+  },
+  'SAFE BET': {
+    meaning: 'Le marché adopte largement ce modèle, mais sa performance brute n’est plus à la pointe.',
+    takeaway: 'Une valeur sûre pour des usages standards, peu exigeants en performance de pointe, où la stabilité et le retour d’expérience comptent plus que le dernier point de benchmark.',
+    action: 'À réévaluer régulièrement face aux nouvelles générations : un bon choix aujourd’hui peut basculer vers RISING STAR si l’écart de performance se creuse sans gain d’adoption.',
+  },
+  'RISING STAR': {
+    meaning: 'Ni la performance ni l’adoption ne se distinguent encore — modèle émergent, de niche, ou trop récent pour avoir un signal clair.',
+    takeaway: 'Certains de ces modèles basculeront vers NEXT GEN ou SAFE BET une fois plus de données disponibles ; d’autres resteront durablement de niche.',
+    action: 'À surveiller, pas à écarter d’emblée. Éviter tout engagement de production avant confirmation du signal.',
+  },
+}
+
 
 /* ---------------------------------------------------------- frontière d'optimalité */
 
@@ -588,6 +619,10 @@ export const CREATOR_COLORS: Record<string, string> = {
 /** Couleur unique appliquée à tous les modèles en mode d'affichage "couleur unie". */
 export const UNIFORM_COLOR = '#049DD9'
 
+/** Couleur commune à tous les éditeurs non chinois en mode couleur "Éditeur" : la matrice reste
+ * d'abord une lecture des éditeurs chinois entre eux, le reste du monde n'est qu'un repère. */
+export const NON_CHINA_COLOR = '#94A3B8'
+
 /** Palette « Chine contre reste du monde », une couleur par pays d'origine de l'éditeur. */
 export const COUNTRY_COLORS: Record<string, string> = {
   Chine: '#E5383B',
@@ -604,17 +639,33 @@ export function colorFor(m: ScoredModel, cfg: Config): string {
     const country = m.raw.country ?? 'Autre'
     return COUNTRY_COLORS[country] ?? COUNTRY_COLORS.Autre
   }
+  // par éditeur : chaque éditeur chinois garde sa couleur propre, tout le reste du monde
+  // retombe sur une seule couleur commune (gris) — la matrice reste d'abord une comparaison
+  // des éditeurs chinois entre eux, voir legendEntries ci-dessous pour la légende associée.
+  if (m.raw.country_code !== 'CN') return NON_CHINA_COLOR
   const c = m.raw.creator ?? 'Inconnu'
   return CREATOR_COLORS[c] ?? CREATOR_COLORS.Inconnu
 }
 
+export interface LegendEntry { name: string; color: string; group?: 'china' | 'other' }
+
 /** Légende éditeur/pays de la sélection courante, jamais la liste complète du dataset — vide
  * en mode uniforme ou par quadrant, où une légende n'a pas de sens. Partagée entre l'affichage
- * (App.tsx) et l'export SVG (Matrix.tsx), pour ne calculer ça qu'à un seul endroit. */
-export function legendEntries(models: ScoredModel[], cfg: Config): { name: string; color: string }[] {
+ * (App.tsx) et l'export SVG (Matrix.tsx), pour ne calculer ça qu'à un seul endroit.
+ *
+ * En mode éditeur, la légende sépare toujours les éditeurs chinois (une couleur chacun, triés
+ * alphabétiquement) du reste du monde (une seule entrée grisée, quel que soit le nombre
+ * d'éditeurs occidentaux visibles) : jamais de tri alphabétique mélangeant les deux groupes,
+ * pour que la démarcation Chine / hors Chine reste immédiate. */
+export function legendEntries(models: ScoredModel[], cfg: Config): LegendEntry[] {
   if (cfg.colorBy === 'creator') {
-    return [...new Set(models.map((m) => m.raw.creator ?? 'Inconnu'))].sort()
-      .map((name) => ({ name, color: CREATOR_COLORS[name] ?? CREATOR_COLORS.Inconnu }))
+    const china = [...new Set(models.filter((m) => m.raw.country_code === 'CN').map((m) => m.raw.creator ?? 'Inconnu'))]
+      .sort()
+      .map((name) => ({ name, color: CREATOR_COLORS[name] ?? CREATOR_COLORS.Inconnu, group: 'china' as const }))
+    const hasOther = models.some((m) => m.raw.country_code !== 'CN')
+    return hasOther
+      ? [...china, { name: 'Autres éditeurs (hors Chine)', color: NON_CHINA_COLOR, group: 'other' as const }]
+      : china
   }
   if (cfg.colorBy === 'country') {
     return [...new Set(models.map((m) => m.raw.country ?? 'Autre'))].sort()

@@ -113,21 +113,26 @@ button { cursor: pointer; border: none; background: none; }
 .brand { display: flex; align-items: center; flex: 0 0 auto; width: 336px; }
 .brand-logo { width: 100%; height: auto; display: block; border-radius: 6px; }
 
-/* positionnée en absolu, alignée par JS (App.tsx) sur le centre réel de .main — donc sur le
-   centre visuel de la matrice, pas sur le centre géométrique de toute la barre : les deux ne
-   coïncident pas dès que la colonne de réglages est visible, elle pèse plus lourd à gauche que
-   les contrôles à droite. Les deux boutons restent nettement séparés (pas un seul groupe en
-   pilule) pour occuper plus de place et se voir davantage. */
-/* largeur totale fixe, boutons à largeur strictement égale (flex: 1 sur les deux, pas
-   dimensionnés par leur propre texte) : sinon "AIDM performance / adoption" (plus long que
-   "... / prix") élargit le premier bouton, et le CENTRE DU GROUPE (ce qu'on aligne sur le
-   milieu de la matrice) n'est alors plus au même endroit que la séparation entre les deux
-   boutons — c'est cette séparation-là qui doit tomber sur le liseré entre quadrants, pas le
-   centre de la boîte englobante des deux boutons. */
-.xaxis-toggle {
-  position: absolute; top: 50%; transform: translate(-50%, -50%);
+/* titre de la matrice, centré dans la barre de navigation — position absolue simple : contenu
+   purement indicatif, aucune contrainte d'alignement pixel-près avec la matrice en dessous
+   (contrairement à la bascule adoption/prix, voir .matrix-toggle plus bas). */
+.topbar-title {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  text-align: center; pointer-events: none; max-width: 46%;
+}
+.topbar-title-main {
+  font-size: 14.5px; font-weight: 680; letter-spacing: -0.01em; color: var(--ink);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.topbar-title-sub { font-size: 11px; color: var(--ink-3); letter-spacing: 0.01em; margin-top: 2px; }
+
+/* bascule adoption/prix, au-dessus du graphique plutôt que dans la barre de navigation : les
+   deux boutons partagent le même conteneur centré (max-width, margin auto) que .matrix-wrap
+   juste en dessous, donc leur séparation tombe déjà à l'aplomb du liseré entre quadrants —
+   sans mesure JS du centre réel de la matrice, contrairement à l'ancienne implémentation. */
+.matrix-toggle {
   display: flex; gap: 10px;
-  width: 460px;
+  margin: 8px auto 14px; width: 100%; max-width: 460px;
 }
 .xaxis-btn {
   flex: 1 1 0;
@@ -151,14 +156,9 @@ button { cursor: pointer; border: none; background: none; }
 
 .topbar-right { display: flex; align-items: center; gap: 12px; }
 
-/* légende, titre et matrice forment un seul bloc : le titre doit coller au bord haut de la
-   matrice, la légende (si affichée) reste au-dessus, hors de ce groupe titre + matrice. */
+/* légende, bascule adoption/prix et matrice forment un seul bloc : la bascule doit coller au
+   bord haut de la matrice, la légende (si affichée) reste au-dessus, hors de ce groupe. */
 .matrix-block { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; min-height: 0; }
-.matrix-title {
-  flex: 0 0 auto; margin: 8px auto -34px; width: 100%; max-width: 640px; text-align: center;
-}
-.matrix-title-main { font-size: 15.5px; font-weight: 680; letter-spacing: -0.015em; color: var(--ink); }
-.matrix-title-sub { font-size: 11px; color: var(--ink-3); letter-spacing: 0.01em; margin-top: 2px; }
 
 .seg {
   display: inline-flex;
@@ -494,9 +494,14 @@ input[type='range']::-moz-range-thumb {
 }
 .tile .k { font-size: 10px; font-weight: 640; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
 .tile .v { font-size: 21px; font-weight: 660; letter-spacing: -0.028em; margin-top: 3px; line-height: 1.1; }
-.tile .s { font-size: 11px; color: var(--ink-3); margin-top: 2px; }
-.tile .bar { height: 3px; border-radius: 99px; background: rgba(2, 64, 89, 0.09); margin-top: 9px; overflow: hidden; }
-.tile .bar i { display: block; height: 100%; border-radius: 99px; }
+
+/* tuile-cadran cliquable : point d'entrée vers l'analyse du cadran (QuadrantDrawer) */
+.tile-btn {
+  width: 100%; text-align: left; cursor: pointer;
+  font: inherit; color: inherit;
+  transition: border-color 0.15s var(--ease), transform 0.15s var(--ease);
+}
+.tile-btn:hover { border-color: var(--stroke-strong); transform: translateY(-1px); }
 
 /* ------------------------------------------------------------------- tableau */
 
@@ -641,6 +646,7 @@ tbody tr[data-sel='true'] { background: rgba(0, 78, 152, 0.08); }
   overflow-y: auto;
 }
 .legend.dots i { width: 8px; height: 8px; border-radius: 50%; }
+.legend-sep { width: 1px; align-self: stretch; min-height: 14px; background: var(--stroke-strong); margin: 0 2px; }
 
 /* ------------------------------------------------------------------ méthodologie */
 

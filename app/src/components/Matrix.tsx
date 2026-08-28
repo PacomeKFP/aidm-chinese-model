@@ -3,6 +3,7 @@ import type { Config, Quadrant, ScoredModel } from '../lib/types'
 import {
   QUADRANT_META, colorFor, fmtNum, formatAxisValue, frDate, xAxisMeta,
 } from '../lib/metrics'
+import type { LegendEntry } from '../lib/metrics'
 import { Icon } from './ui'
 
 const PAD = { t: 58, r: 54, b: 58, l: 54 }
@@ -28,7 +29,7 @@ interface Props {
    * positions (échelle + répulsion anti-chevauchement), pour qu'elles ne bougent jamais quand
    * on filtre ou change l'affichage — seul `models` change alors, jamais `allModels`. */
   allModels: ScoredModel[]
-  legend: { name: string; color: string }[]
+  legend: LegendEntry[]
   tPerf: number
   tAdopt: number
   cfg: Config
@@ -36,11 +37,11 @@ interface Props {
   onSelect: (id: string, additive: boolean) => void
   onOpen: (id: string) => void
   perfLabel: string
-  title: string
-  subtitle: string
-  /** Signale le centre horizontal réel (coordonnées écran) de la matrice à chaque mesure —
-   * App.tsx aligne dessus la bascule AIDM adoption/prix, dans l'en-tête. */
-  onCenterChange?: (x: number) => void
+  /** Bascule AIDM performance/adoption vs performance/prix : rendue juste au-dessus du
+   * graphique (pas dans la barre de navigation), pour que la séparation entre les deux boutons
+   * tombe naturellement à l'aplomb du liseré entre quadrants, sans mesure JS — les deux
+   * partagent déjà le même conteneur centré (voir .matrix-toggle, styles.css). */
+  onXAxisChange: (v: Config['xAxis']) => void
 }
 
 interface Rect { x: number; y: number; w: number; h: number }
@@ -97,8 +98,7 @@ function labelCandidate(
 }
 
 export default function Matrix({
-  models, allModels, legend, tPerf, tAdopt, cfg, selected, onSelect, onOpen, perfLabel, title, subtitle,
-  onCenterChange,
+  models, allModels, legend, tPerf, tAdopt, cfg, selected, onSelect, onOpen, perfLabel, onXAxisChange,
 }: Props) {
   const wrap = useRef<HTMLDivElement>(null)
   const svgRef = useRef<SVGSVGElement>(null)
@@ -118,13 +118,6 @@ export default function Matrix({
     const ro = new ResizeObserver(([e]) => {
       const { width, height } = e.contentRect
       setSize({ w: Math.max(420, width), h: Math.max(360, height) })
-      // le centre horizontal réel de la matrice (pas de .main : les tuiles, à côté, décalent
-      // .matrix-wrap vers la gauche du centre de .main) — remonté pour aligner la bascule
-      // AIDM adoption/prix dans l'en-tête dessus.
-      if (onCenterChange && wrap.current) {
-        const r = wrap.current.getBoundingClientRect()
-        onCenterChange(r.left + r.width / 2)
-      }
     })
     ro.observe(wrap.current)
     return () => ro.disconnect()
@@ -466,13 +459,26 @@ export default function Matrix({
         pour la matrice, et donc sa taille. Volontairement bornée à la largeur de la matrice
         (pas de .main entier) : au-dessus des tuiles, une légende pleine largeur détonnait. */}
     <div className="legend dots">
-      {legend.map((l) => (
-        <span key={l.name}><i style={{ background: l.color }} />{l.name}</span>
+      {legend.map((l, i) => (
+        <React.Fragment key={l.name}>
+          {/* démarcation visuelle avant le groupe "hors Chine" : jamais mélangé au tri
+              alphabétique des éditeurs chinois qui précèdent. */}
+          {l.group === 'other' && legend[i - 1]?.group !== 'other' && (
+            <span className="legend-sep" aria-hidden="true" />
+          )}
+          <span><i style={{ background: l.color }} />{l.name}</span>
+        </React.Fragment>
       ))}
     </div>
-    <div className="matrix-title">
-      <div className="matrix-title-main">{title}</div>
-      <div className="matrix-title-sub">{subtitle}</div>
+    <div className="matrix-toggle" title="Choisir ce qui est représenté en abscisse">
+      {([
+        { v: 'adoption', l: 'AIDM performance / adoption' },
+        { v: 'price', l: 'AIDM performance / prix' },
+      ] as { v: Config['xAxis']; l: string }[]).map((t) => (
+        <button key={t.v} className="xaxis-btn" data-on={cfg.xAxis === t.v} onClick={() => onXAxisChange(t.v)}>
+          {t.l}
+        </button>
+      ))}
     </div>
     {expanded && <div className="drawer-backdrop" style={{ zIndex: 290 }} onClick={() => setExpanded(false)} />}
     <div className={`matrix-wrap${expanded ? ' expanded' : ''}`} ref={wrap}>
