@@ -1,7 +1,8 @@
 import React, { useEffect, useMemo, useState } from 'react'
 import type { Config, Dataset, ScoredModel } from './lib/types'
 import {
-  QUADRANT_META, QUADRANT_ORDER, buildEstimators, computeAll, fmtNum, formatAxisValue, xAxisMeta,
+  ANALYSIS_REFERENCE_DATE, QUADRANT_META, QUADRANT_ORDER, buildEstimators, computeAll, fmtNum, formatAxisValue,
+  xAxisMeta,
 } from './lib/metrics'
 import Matrix from './components/Matrix'
 import Sidebar from './components/Sidebar'
@@ -23,13 +24,12 @@ const X_SHORT_LABEL: Record<Config['xAxis'], string> = {
   price: 'Coût',
 }
 
-function defaultConfig(ds: Dataset): Config {
-  const end = ds.meta.or_data_last_week
+function defaultConfig(): Config {
   return {
     // le dataset livré est désormais curaté (aidm/apply_curation.py) : la fenêtre par défaut
     // doit couvrir tout ce qui a été retenu, pas juste les sorties les plus récentes.
     releaseFrom: '2025-01-01',
-    releaseTo: end,
+    releaseTo: ANALYSIS_REFERENCE_DATE,
     effort: 'best',
     perfMetric: 'intelligence',
     missing: 'renormalize',
@@ -70,7 +70,7 @@ export default function App() {
       })
       .then((d: Dataset) => {
         setDs(d)
-        setCfg(defaultConfig(d))
+        setCfg(defaultConfig())
       })
       .catch((e) => setErr(String(e)))
   }, [])
@@ -131,6 +131,10 @@ export default function App() {
       <header className="topbar">
         <div className="brand">
           <img src={`${import.meta.env.BASE_URL || '/'}logo.png`} alt="Wavestone, AI Builders" className="brand-logo" />
+          <div className="brand-text">
+            <div className="brand-title">AIDM — Modèles d’IA chinois</div>
+            <div className="brand-tagline">Comparez performance, adoption et prix pour trouver le modèle le plus adapté à votre usage.</div>
+          </div>
         </div>
 
         <div className="seg">
@@ -146,11 +150,14 @@ export default function App() {
           ))}
         </div>
 
-        <select className="select" value={cfg.xAxis} onChange={(e) => set('xAxis', e.target.value as Config['xAxis'])}
-          title="Choisir ce qui est représenté en abscisse" style={{ width: 'auto', flex: '0 0 auto' }}>
-          <option value="adoption">Vue : Performance / Adoption</option>
-          <option value="price">Vue : Performance / Prix</option>
-        </select>
+        <div className="seg" title="Choisir ce qui est représenté en abscisse">
+          {([
+            { v: 'adoption', l: 'AIDM performance / adoption' },
+            { v: 'price', l: 'AIDM performance / prix' },
+          ] as { v: Config['xAxis']; l: string }[]).map((t) => (
+            <button key={t.v} data-on={cfg.xAxis === t.v} onClick={() => set('xAxis', t.v)}>{t.l}</button>
+          ))}
+        </div>
 
         <span className="spacer" />
 
@@ -173,7 +180,7 @@ export default function App() {
       <div className={`body${showSide ? '' : ' no-side'}`}>
         {showSide && (
           <Sidebar ds={ds} cfg={cfg} set={set} creators={creators} counts={computed.counts}
-            reset={() => { setCfg(defaultConfig(ds)); setSelected(new Set()); setHidden(new Set()) }} />
+            reset={() => { setCfg(defaultConfig()); setSelected(new Set()); setHidden(new Set()) }} />
         )}
 
         <div className="main">

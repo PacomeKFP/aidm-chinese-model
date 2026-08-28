@@ -111,10 +111,13 @@ button { cursor: pointer; border: none; background: none; }
   z-index: 40;
 }
 
-/* même largeur que la colonne de la sidebar juste en dessous (.body grid-template-columns),
-   pour que le logo s'aligne proprement au-dessus d'elle */
-.brand { display: flex; align-items: center; flex: 0 0 auto; width: 336px; }
-.brand-logo { width: 100%; height: auto; display: block; border-radius: 6px; }
+.brand { display: flex; align-items: center; gap: 14px; flex: 0 1 auto; min-width: 0; }
+.brand-logo { width: 168px; height: auto; display: block; border-radius: 6px; flex: 0 0 auto; }
+.brand-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.brand-title { font-size: 13.5px; font-weight: 680; letter-spacing: -0.01em; color: var(--ink); white-space: nowrap; }
+.brand-tagline {
+  font-size: 10.5px; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
 
 /* légende, titre et matrice forment un seul bloc : le titre doit coller au bord haut de la
    matrice, la légende (si affichée) reste au-dessus, hors de ce groupe titre + matrice. */

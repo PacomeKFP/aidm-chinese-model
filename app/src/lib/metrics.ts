@@ -4,6 +4,14 @@ import type {
 
 /* ------------------------------------------------------------ petits outils */
 
+/** Date de référence pour « aujourd'hui », utilisée par les périodes rapides (3 mois, 1 an...)
+ * de la sélection par date de sortie. Volontairement distincte de `or_data_last_week` : ce
+ * champ filtre la date de SORTIE des modèles, une notion sans rapport avec la date d'arrêt de
+ * la capture de données OpenRouter — les confondre exclut à tort des modèles récents. À
+ * avancer manuellement de temps en temps tant que le dataset n'expose pas sa propre date de
+ * génération exploitable ici. */
+export const ANALYSIS_REFERENCE_DATE = '2026-08-31'
+
 export const EFFORT_ORDER: EffortPref[] = ['max', 'xhigh', 'high', 'medium', 'low', 'none']
 const EFFORT_RANK: Record<string, number> = {
   max: 6, xhigh: 5, high: 4, reasoning: 4, medium: 3, low: 2, minimal: 1, none: 0, default: 3,
