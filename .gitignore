@@ -14,3 +14,7 @@ __pycache__/
 # données utiles) : noms trop longs pour l'index git sous Windows, et sans intérêt.
 aidm/raw/https___clerk*
 aidm/raw/https___openrouter.ai_ingest*
+.claude/
+
+# mémoire de projet locale (décisions, journal de travail) : pas un livrable, jamais commitée
+memory/
