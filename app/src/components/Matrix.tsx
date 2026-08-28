@@ -1,7 +1,7 @@
 import React, { useMemo, useRef, useState } from 'react'
 import type { Config, Quadrant, ScoredModel } from '../lib/types'
 import {
-  COUNTRY_COLORS, CREATOR_COLORS, QUADRANT_META, colorFor, fmtNum, formatAxisValue, frDate, xAxisMeta,
+  QUADRANT_META, colorFor, fmtNum, formatAxisValue, frDate, legendEntries, xAxisMeta,
 } from '../lib/metrics'
 import { Icon } from './ui'
 
@@ -157,14 +157,9 @@ export default function Matrix({
     }
   }, [allModels, cfg.bubbleSize])
 
-  // légende : éditeurs ou pays réellement présents dans la sélection courante, jamais la
-  // liste complète du dataset. `legendColors` pointe vers la bonne palette selon le mode.
-  const legendCreators = useMemo(() => {
-    if (cfg.colorBy === 'creator') return [...new Set(models.map((m) => m.raw.creator ?? 'Inconnu'))].sort()
-    if (cfg.colorBy === 'country') return [...new Set(models.map((m) => m.raw.country ?? 'Autre'))].sort()
-    return []
-  }, [models, cfg.colorBy])
-  const legendColors = cfg.colorBy === 'country' ? COUNTRY_COLORS : CREATOR_COLORS
+  // uniquement pour l'export SVG (exportSvg, plus bas) : la légende visible à l'écran est
+  // affichée par App.tsx, hors de ce composant, pour pouvoir dépasser la largeur de la matrice.
+  const legend = useMemo(() => legendEntries(models, cfg), [models, cfg])
 
   // aplats francs façon AI Decision Matrix de référence : diagonale foncée (NEXT GEN /
   // SAFE BET) contre diagonale claire (BEST IN CLASS / RISING STAR)
@@ -299,11 +294,12 @@ export default function Matrix({
       const text = truncateName(n.m.raw.name)
       const w = text.length * 5.35 + 6
       const h = 13
-      // les directions sont essayées en priorité vers le centre du quadrant du point, pas
-      // dans un ordre fixe : un point près du bord extérieur pousserait sinon son étiquette
-      // encore plus vers ce bord, hors du quadrant ou de la matrice. Repriorisées par produit
-      // scalaire décroissant avec le vecteur "vers le centre", à liste de directions inchangée
-      // (donc au pire, un point déjà bien centré garde le même ordre qu'avant).
+      // l'étiquette pointe vers le centre du quadrant du point, pas dans une direction fixe :
+      // un point proche du centre (zone "sûre") garde le choix des 8 directions, au plus proche
+      // possible de sa bulle ; un point proche d'un bord (au-delà de SAFE_ZONE) se voit
+      // restreint aux seules directions qui pointent vraiment vers l'intérieur — pas juste
+      // repriorisées, exclues — sinon son étiquette pousserait encore plus vers ce bord, hors
+      // du quadrant ou de la matrice.
       const centerDir = (() => {
         if (!n.m.quadrant) return { dx: 1, dy: 0 }
         const r = quadRects[n.m.quadrant]
@@ -311,9 +307,20 @@ export default function Matrix({
         const len = Math.hypot(dx, dy) || 1
         return { dx: dx / len, dy: dy / len }
       })()
-      const dirsForNode = [...LABEL_DIRS].sort(
+      const SAFE_ZONE = 0.5 // fraction de la demi-largeur/demi-hauteur du quadrant
+      const distFrac = (() => {
+        if (!n.m.quadrant) return 0
+        const r = quadRects[n.m.quadrant]
+        return Math.max(
+          Math.abs(n.x - (r.x + r.w / 2)) / (r.w / 2 || 1),
+          Math.abs(n.y - (r.y + r.h / 2)) / (r.h / 2 || 1),
+        )
+      })()
+      const dirsSorted = [...LABEL_DIRS].sort(
         (a, b) => (b.dx * centerDir.dx + b.dy * centerDir.dy) - (a.dx * centerDir.dx + a.dy * centerDir.dy),
       )
+      const inward = dirsSorted.filter((d) => d.dx * centerDir.dx + d.dy * centerDir.dy > 0.15)
+      const dirsForNode = distFrac > SAFE_ZONE && inward.length ? inward : dirsSorted
       // recherche par anneaux de distance croissante : dans un amas dense, aucune des 8
       // directions au plus près de la bulle n'a de place propre, on autorise alors
       // l'étiquette à s'éloigner (avec un trait de rappel) plutôt que de la chevaucher.
@@ -331,9 +338,11 @@ export default function Matrix({
         }
       }
       // aucune direction, à aucun anneau, ne respecte les zones interdites (cas extrême,
-      // très rare) : on retombe sur la moins mauvaise plutôt que de sauter l'étiquette.
+      // très rare) : on élargit aux 8 directions (dirsForNode peut être restreint aux
+      // directions "vers l'intérieur" seulement) et on retombe sur la moins mauvaise plutôt
+      // que de sauter l'étiquette.
       if (!chosen) {
-        const all = LABEL_RINGS.flatMap((_, ring) => dirsForNode.map((dir) => labelCandidate(n.x, n.y, n.r, dir, ring, w, h)))
+        const all = LABEL_RINGS.flatMap((_, ring) => dirsSorted.map((dir) => labelCandidate(n.x, n.y, n.r, dir, ring, w, h)))
         const inB = all.filter((c) => inBounds(c.rect))
         const pool = inB.length ? inB : all
         chosen = pool[0]
@@ -370,12 +379,11 @@ export default function Matrix({
     // lignes si besoin pour tenir dans la largeur
     let legendHeight = 0
     let legendMarkup = ''
-    if (legendCreators.length) {
+    if (legend.length) {
       const padX = 16, rowH = 20, gapX = 16, dotR = 4
       let x = padX, y = 14, rows = 1
       const items: string[] = []
-      for (const creator of legendCreators) {
-        const color = legendColors[creator] ?? CREATOR_COLORS.Inconnu
+      for (const { name: creator, color } of legend) {
         const label = creator.length > 22 ? creator.slice(0, 21) + '…' : creator
         const itemW = label.length * 5.6 + dotR * 2 + 8
         if (x + itemW > W - padX && x > padX) { x = padX; y += rowH; rows++ }
@@ -428,14 +436,8 @@ export default function Matrix({
 
   return (
     <div className="matrix-block">
-    {/* toujours montée, même vide (colorBy 'uniforme') ou sur une seule ligne (peu de pays) :
-        une hauteur réservée fixe, pour que le nombre de lignes de légende ne fasse jamais
-        changer la taille de la matrice en dessous. */}
-    <div className="legend dots">
-      {legendCreators.map((c) => (
-        <span key={c}><i style={{ background: legendColors[c] ?? CREATOR_COLORS.Inconnu }} />{c}</span>
-      ))}
-    </div>
+    {/* la légende visible à l'écran est rendue par App.tsx, au-dessus de toute la rangée
+        matrice + tuiles (pas seulement au-dessus de la matrice) : voir memory/JOURNAL.md. */}
     <div className="matrix-title">
       <div className="matrix-title-main">{title}</div>
       <div className="matrix-title-sub">{subtitle}</div>
@@ -485,13 +487,6 @@ export default function Matrix({
           Performance
         </text>
 
-        {/* badges de quadrant, en pilule blanche */}
-        <g>
-          {badgeSpecs.map((b) => (
-            <QuadrantBadge key={b.q} label={b.label} cx={b.cx} y={b.cy} color={QUADRANT_META[b.q].color} />
-          ))}
-        </g>
-
         {/* points */}
         <g>
           {nodes.map((n) => {
@@ -514,6 +509,18 @@ export default function Matrix({
               </g>
             )
           })}
+        </g>
+
+        {/* badges de quadrant, en pilule blanche — dessinés après les points : sinon une bulle
+            positionnée sous un badge (ça arrive, ex. Anthropic sous "BEST IN CLASS") le
+            recouvrait et rendait le texte illisible. Un badge reste toujours entièrement
+            lisible, quitte à recouvrir une bulle plutôt que l'inverse. `pointerEvents="none"` :
+            un badge est un pur repère visuel, il ne doit jamais intercepter le clic/survol
+            d'une bulle en dessous. */}
+        <g pointerEvents="none">
+          {badgeSpecs.map((b) => (
+            <QuadrantBadge key={b.q} label={b.label} cx={b.cx} y={b.cy} color={QUADRANT_META[b.q].color} />
+          ))}
         </g>
 
         {/* traits de rappel : uniquement pour les étiquettes écartées de leur bulle faute de

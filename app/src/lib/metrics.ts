@@ -608,6 +608,21 @@ export function colorFor(m: ScoredModel, cfg: Config): string {
   return CREATOR_COLORS[c] ?? CREATOR_COLORS.Inconnu
 }
 
+/** Légende éditeur/pays de la sélection courante, jamais la liste complète du dataset — vide
+ * en mode uniforme ou par quadrant, où une légende n'a pas de sens. Partagée entre l'affichage
+ * (App.tsx) et l'export SVG (Matrix.tsx), pour ne calculer ça qu'à un seul endroit. */
+export function legendEntries(models: ScoredModel[], cfg: Config): { name: string; color: string }[] {
+  if (cfg.colorBy === 'creator') {
+    return [...new Set(models.map((m) => m.raw.creator ?? 'Inconnu'))].sort()
+      .map((name) => ({ name, color: CREATOR_COLORS[name] ?? CREATOR_COLORS.Inconnu }))
+  }
+  if (cfg.colorBy === 'country') {
+    return [...new Set(models.map((m) => m.raw.country ?? 'Autre'))].sort()
+      .map((name) => ({ name, color: COUNTRY_COLORS[name] ?? COUNTRY_COLORS.Autre }))
+  }
+  return []
+}
+
 /* ------------------------------------------------------------------------ dates */
 
 export function addMonths(iso: string, n: number): string {

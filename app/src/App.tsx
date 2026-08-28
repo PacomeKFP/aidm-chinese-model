@@ -1,6 +1,8 @@
 import React, { useEffect, useMemo, useState } from 'react'
 import type { Config, Dataset } from './lib/types'
-import { QUADRANT_META, QUADRANT_ORDER, buildEstimators, computeAll, fmtNum, presetRange } from './lib/metrics'
+import {
+  QUADRANT_META, QUADRANT_ORDER, buildEstimators, computeAll, fmtNum, legendEntries, presetRange,
+} from './lib/metrics'
 import Matrix from './components/Matrix'
 import Sidebar from './components/Sidebar'
 import Drawer from './components/Drawer'
@@ -52,6 +54,29 @@ export default function App() {
   const [selected, setSelected] = useState<Set<string>>(new Set())
   const [openId, setOpenId] = useState<string | null>(null)
   const [showSide, setShowSide] = useState(true)
+  // ref en callback plutôt que useRef : .main n'existe pas encore dans le DOM tant que le
+  // dataset charge (l'app rend juste "Chargement..."), un useRef+useEffect classique mesurerait
+  // donc dans le vide au premier montage et ne se redéclencherait jamais une fois .main apparu.
+  const [mainEl, setMainEl] = useState<HTMLDivElement | null>(null)
+  const [toggleCenter, setToggleCenter] = useState<number | null>(null)
+
+  // la bascule AIDM adoption/prix, dans l'en-tête, doit rester alignée avec le centre visuel
+  // de la matrice juste en dessous (c'est lui que l'œil perçoit comme "le centre" de l'appli),
+  // pas avec le centre géométrique de toute la barre — qui n'est pas le même dès que la
+  // colonne de réglages est visible. Mesuré plutôt que calculé en CSS : la largeur de cette
+  // colonne peut changer (masquée/affichée), un calcul figé se désynchroniserait.
+  useEffect(() => {
+    if (!mainEl) return
+    const update = () => {
+      const r = mainEl.getBoundingClientRect()
+      setToggleCenter(r.left + r.width / 2)
+    }
+    update()
+    const ro = new ResizeObserver(update)
+    ro.observe(mainEl)
+    window.addEventListener('resize', update)
+    return () => { ro.disconnect(); window.removeEventListener('resize', update) }
+  }, [mainEl, showSide])
 
   useEffect(() => {
     const base = import.meta.env.BASE_URL || '/'
@@ -116,6 +141,8 @@ export default function App() {
     return c
   })()
 
+  const legend = legendEntries(computed.visible, cfg)
+
   return (
     <div className="app">
       <header className="topbar">
@@ -123,12 +150,15 @@ export default function App() {
           <img src={`${import.meta.env.BASE_URL || '/'}logo.png`} alt="Wavestone, AI Builders" className="brand-logo" />
         </div>
 
-        <div className="seg xaxis-seg" title="Choisir ce qui est représenté en abscisse">
+        <div className="xaxis-toggle" title="Choisir ce qui est représenté en abscisse"
+          style={{ left: toggleCenter ?? '50%' }}>
           {([
             { v: 'adoption', l: 'AIDM performance / adoption' },
             { v: 'price', l: 'AIDM performance / prix' },
           ] as { v: Config['xAxis']; l: string }[]).map((t) => (
-            <button key={t.v} data-on={cfg.xAxis === t.v} onClick={() => set('xAxis', t.v)}>{t.l}</button>
+            <button key={t.v} className="xaxis-btn" data-on={cfg.xAxis === t.v} onClick={() => set('xAxis', t.v)}>
+              {t.l}
+            </button>
           ))}
         </div>
 
@@ -151,7 +181,17 @@ export default function App() {
             reset={() => { setCfg(defaultConfig()); setSelected(new Set()) }} />
         )}
 
-        <div className="main">
+        <div className="main" ref={setMainEl}>
+          {/* hauteur réservée fixe (4 lignes), qu'elle soit remplie ou non : sinon le nombre
+              de lignes de légende (0 en couleur uniforme, jusqu'à plusieurs en éditeur) ferait
+              varier la place restante pour la matrice juste en dessous, et donc sa taille.
+              Volontairement hors de .scroll : elle peut occuper toute la largeur disponible,
+              pas seulement celle de la matrice. */}
+          <div className="legend dots">
+            {legend.map((l) => (
+              <span key={l.name}><i style={{ background: l.color }} />{l.name}</span>
+            ))}
+          </div>
           <div className="scroll" style={{ display: 'flex', gap: 14, paddingRight: 2 }}>
             <Matrix models={computed.visible} allModels={computed.plotted} tPerf={computed.tPerf} tAdopt={computed.tAdopt} cfg={cfg}
               selected={selected} onSelect={toggleSelect} onOpen={setOpenId} perfLabel={perfLabel}

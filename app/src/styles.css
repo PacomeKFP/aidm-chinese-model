@@ -99,17 +99,11 @@ button { cursor: pointer; border: none; background: none; }
   gap: 0;
 }
 
-/* trois zones (logo / bascule AIDM / contrôles), la zone centrale toujours centrée sur toute
-   la largeur de la barre, quelle que soit la largeur des deux autres. Une grille à colonnes
-   symétriques garantit ça ; `auto 1fr auto` ne le ferait pas, la colonne centrale ne serait
-   centrée que dans l'espace restant, pas dans la barre entière (le logo, à gauche, pèse bien
-   plus lourd que les contrôles à droite) — même trou que pour le centrage des quadrants,
-   même remède : une colonne fantôme à droite, de la largeur du logo à gauche. */
 .topbar {
-  display: grid;
-  grid-template-columns: 336px 1fr 336px;
+  position: relative;
+  display: flex;
   align-items: center;
-  column-gap: 18px;
+  justify-content: space-between;
   padding: 12px 22px 12px 16px;
   background: var(--surface);
   border-bottom: 1px solid var(--stroke);
@@ -119,10 +113,34 @@ button { cursor: pointer; border: none; background: none; }
 .brand { display: flex; align-items: center; flex: 0 0 auto; width: 336px; }
 .brand-logo { width: 100%; height: auto; display: block; border-radius: 6px; }
 
-.xaxis-seg { justify-self: center; padding: 4px; gap: 3px; }
-.xaxis-seg button { padding: 9px 20px; font-size: 13px; font-weight: 620; }
+/* positionnée en absolu, alignée par JS (App.tsx) sur le centre réel de .main — donc sur le
+   centre visuel de la matrice, pas sur le centre géométrique de toute la barre : les deux ne
+   coïncident pas dès que la colonne de réglages est visible, elle pèse plus lourd à gauche que
+   les contrôles à droite. Les deux boutons restent nettement séparés (pas un seul groupe en
+   pilule) pour occuper plus de place et se voir davantage. */
+.xaxis-toggle {
+  position: absolute; top: 50%; transform: translate(-50%, -50%);
+  display: flex; gap: 10px;
+}
+.xaxis-btn {
+  padding: 10px 22px;
+  border-radius: 12px;
+  font-size: 13px; font-weight: 640;
+  color: var(--ink-2);
+  background: var(--surface-2);
+  border: 1px solid var(--stroke);
+  white-space: nowrap;
+  transition: all 0.2s var(--ease);
+}
+.xaxis-btn:hover { border-color: var(--stroke-strong); color: var(--ink); }
+.xaxis-btn[data-on='true'] {
+  background: var(--aib-blue);
+  color: #fff;
+  border-color: var(--aib-blue);
+  box-shadow: var(--shadow-md);
+}
 
-.topbar-right { display: flex; align-items: center; gap: 12px; justify-self: end; }
+.topbar-right { display: flex; align-items: center; gap: 12px; }
 
 /* légende, titre et matrice forment un seul bloc : le titre doit coller au bord haut de la
    matrice, la légende (si affichée) reste au-dessus, hors de ce groupe titre + matrice. */
@@ -603,12 +621,15 @@ tbody tr[data-sel='true'] { background: rgba(0, 78, 152, 0.08); }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 10px; }
 .legend span { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; color: var(--ink-2); }
 .legend i { width: 11px; height: 3px; border-radius: 99px; }
-/* hauteur fixe (2 lignes) que le contenu remplisse ou non : sinon le nombre de lignes de
-   légende (0 en couleur uniforme, 1 pour un mode à peu de valeurs, 2 pour beaucoup d'éditeurs)
-   changeait la place restante pour la matrice juste en dessous, et donc sa taille. */
+/* hauteur fixe (jusqu'à 4 lignes) que le contenu remplisse ou non — 0 ligne en couleur
+   uniforme, 1 pour un mode à peu de valeurs, plusieurs pour beaucoup d'éditeurs — pour que le
+   nombre de lignes ne change jamais la place restante pour la matrice juste en dessous, ni
+   donc sa taille. Pas plafonnée en largeur comme la matrice : elle peut occuper toute la
+   largeur disponible de la colonne principale. `overflow-y: auto` en filet de sécurité si un
+   jour le contenu dépasse malgré tout 4 lignes (défilement contenu dans la bande réservée,
+   plutôt qu'un débordement qui casse la mise en page). */
 .legend.dots {
-  margin-top: 0; margin-bottom: 14px; width: 100%; max-width: 640px; margin-inline: auto;
-  justify-content: center; height: 40px; overflow: hidden;
+  margin: 0 0 14px; width: 100%; justify-content: flex-start; height: 80px; overflow-y: auto;
 }
 .legend.dots i { width: 8px; height: 8px; border-radius: 50%; }
 
