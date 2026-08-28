@@ -134,7 +134,11 @@ button { cursor: pointer; border: none; background: none; }
    sans mesure JS du centre réel de la matrice, contrairement à l'ancienne implémentation. */
 .matrix-toggle {
   display: flex; gap: 10px;
-  margin: 4px auto 7px; width: 100%; max-width: 460px;
+  /* marge du bas volontairement minimale (pas 0 : les boutons doivent rester visuellement
+     détachés du graphique) — .matrix-wrap est en flex: 1 1 auto juste en dessous, donc chaque
+     pixel gagné ici remonte ET agrandit la matrice d'autant, sans toucher à la position ou à
+     la taille des boutons eux-mêmes (seule la marge après eux change). */
+  margin: 4px auto 2px; width: 100%; max-width: 460px;
 }
 .xaxis-btn {
   flex: 1 1 0;
