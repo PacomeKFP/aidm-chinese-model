@@ -38,7 +38,9 @@ function defaultConfig(): Config {
     priceScale: 'percentile',
     customPrice: { pctIn: 40, pctOut: 40, pctCache: 20, cacheHitRate: 0.5 },
     creators: [],
-    geoFilter: 'all',
+    // l'app reste d'abord une matrice des modèles chinois : "Reste du monde"/"Tous" restent
+    // disponibles, mais ne s'affichent pas par défaut au chargement.
+    geoFilter: 'china',
     search: '',
     bubbleSize: 'none',
     colorBy: 'creator',
