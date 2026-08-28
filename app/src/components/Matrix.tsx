@@ -299,11 +299,26 @@ export default function Matrix({
       const text = truncateName(n.m.raw.name)
       const w = text.length * 5.35 + 6
       const h = 13
+      // les directions sont essayées en priorité vers le centre du quadrant du point, pas
+      // dans un ordre fixe : un point près du bord extérieur pousserait sinon son étiquette
+      // encore plus vers ce bord, hors du quadrant ou de la matrice. Repriorisées par produit
+      // scalaire décroissant avec le vecteur "vers le centre", à liste de directions inchangée
+      // (donc au pire, un point déjà bien centré garde le même ordre qu'avant).
+      const centerDir = (() => {
+        if (!n.m.quadrant) return { dx: 1, dy: 0 }
+        const r = quadRects[n.m.quadrant]
+        const dx = r.x + r.w / 2 - n.x, dy = r.y + r.h / 2 - n.y
+        const len = Math.hypot(dx, dy) || 1
+        return { dx: dx / len, dy: dy / len }
+      })()
+      const dirsForNode = [...LABEL_DIRS].sort(
+        (a, b) => (b.dx * centerDir.dx + b.dy * centerDir.dy) - (a.dx * centerDir.dx + a.dy * centerDir.dy),
+      )
       // recherche par anneaux de distance croissante : dans un amas dense, aucune des 8
       // directions au plus près de la bulle n'a de place propre, on autorise alors
       // l'étiquette à s'éloigner (avec un trait de rappel) plutôt que de la chevaucher.
       const byRing = LABEL_RINGS.map((_, ring) =>
-        LABEL_DIRS.map((dir) => labelCandidate(n.x, n.y, n.r, dir, ring, w, h))
+        dirsForNode.map((dir) => labelCandidate(n.x, n.y, n.r, dir, ring, w, h))
           .filter((c) => inBounds(c.rect) && !hitsAny(forbidden, c.rect)))
       const forbiddenFree = byRing.flat()
       let chosen = forbiddenFree.find((c) => !hitsAny(soft, c.rect))
@@ -318,7 +333,7 @@ export default function Matrix({
       // aucune direction, à aucun anneau, ne respecte les zones interdites (cas extrême,
       // très rare) : on retombe sur la moins mauvaise plutôt que de sauter l'étiquette.
       if (!chosen) {
-        const all = LABEL_RINGS.flatMap((_, ring) => LABEL_DIRS.map((dir) => labelCandidate(n.x, n.y, n.r, dir, ring, w, h)))
+        const all = LABEL_RINGS.flatMap((_, ring) => dirsForNode.map((dir) => labelCandidate(n.x, n.y, n.r, dir, ring, w, h)))
         const inB = all.filter((c) => inBounds(c.rect))
         const pool = inB.length ? inB : all
         chosen = pool[0]

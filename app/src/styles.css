@@ -389,7 +389,9 @@ input[type='range']::-moz-range-thumb {
   min-width: 0;
   min-height: 0;
   width: 100%;
-  max-width: 900px;
+  /* agrandie (Priorité 2, point client du 28/08) : plus de place pour que les étiquettes de
+     modèle restent lisibles à l'intérieur, surtout dans les quadrants denses. */
+  max-width: 1200px;
   margin: 0 auto;
   position: relative;
 }
