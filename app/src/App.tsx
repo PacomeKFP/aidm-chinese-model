@@ -182,19 +182,9 @@ export default function App() {
         )}
 
         <div className="main" ref={setMainEl}>
-          {/* hauteur réservée fixe (4 lignes), qu'elle soit remplie ou non : sinon le nombre
-              de lignes de légende (0 en couleur uniforme, jusqu'à plusieurs en éditeur) ferait
-              varier la place restante pour la matrice juste en dessous, et donc sa taille.
-              Volontairement hors de .scroll : elle peut occuper toute la largeur disponible,
-              pas seulement celle de la matrice. */}
-          <div className="legend dots">
-            {legend.map((l) => (
-              <span key={l.name}><i style={{ background: l.color }} />{l.name}</span>
-            ))}
-          </div>
           <div className="scroll" style={{ display: 'flex', gap: 14, paddingRight: 2 }}>
             <Matrix models={computed.visible} allModels={computed.plotted} tPerf={computed.tPerf} tAdopt={computed.tAdopt} cfg={cfg}
-              selected={selected} onSelect={toggleSelect} onOpen={setOpenId} perfLabel={perfLabel}
+              legend={legend} selected={selected} onSelect={toggleSelect} onOpen={setOpenId} perfLabel={perfLabel}
               title="AI Decision Matrix des modèles chinois" subtitle={`${perfLabel} vs ${X_SHORT_LABEL[cfg.xAxis]}`} />
 
             <div className="tiles quad-tiles">

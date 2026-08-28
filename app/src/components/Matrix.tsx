@@ -1,7 +1,7 @@
 import React, { useMemo, useRef, useState } from 'react'
 import type { Config, Quadrant, ScoredModel } from '../lib/types'
 import {
-  QUADRANT_META, colorFor, fmtNum, formatAxisValue, frDate, legendEntries, xAxisMeta,
+  QUADRANT_META, colorFor, fmtNum, formatAxisValue, frDate, xAxisMeta,
 } from '../lib/metrics'
 import { Icon } from './ui'
 
@@ -28,6 +28,7 @@ interface Props {
    * positions (échelle + répulsion anti-chevauchement), pour qu'elles ne bougent jamais quand
    * on filtre ou change l'affichage — seul `models` change alors, jamais `allModels`. */
   allModels: ScoredModel[]
+  legend: { name: string; color: string }[]
   tPerf: number
   tAdopt: number
   cfg: Config
@@ -93,7 +94,7 @@ function labelCandidate(
 }
 
 export default function Matrix({
-  models, allModels, tPerf, tAdopt, cfg, selected, onSelect, onOpen, perfLabel, title, subtitle,
+  models, allModels, legend, tPerf, tAdopt, cfg, selected, onSelect, onOpen, perfLabel, title, subtitle,
 }: Props) {
   const wrap = useRef<HTMLDivElement>(null)
   const svgRef = useRef<SVGSVGElement>(null)
@@ -156,10 +157,6 @@ export default function Matrix({
       return rMin + t * (rMax - rMin)
     }
   }, [allModels, cfg.bubbleSize])
-
-  // uniquement pour l'export SVG (exportSvg, plus bas) : la légende visible à l'écran est
-  // affichée par App.tsx, hors de ce composant, pour pouvoir dépasser la largeur de la matrice.
-  const legend = useMemo(() => legendEntries(models, cfg), [models, cfg])
 
   // aplats francs façon AI Decision Matrix de référence : diagonale foncée (NEXT GEN /
   // SAFE BET) contre diagonale claire (BEST IN CLASS / RISING STAR)
@@ -249,10 +246,23 @@ export default function Matrix({
         const r = quadRects[n.m.quadrant]
         n.x = Math.max(r.x + n.r, Math.min(r.x + r.w - n.r, n.x))
         n.y = Math.max(r.y + n.r, Math.min(r.y + r.h - n.r, n.y))
+        // marge intérieure réservée au badge du quadrant (son nom + son décompte) : aucune
+        // bulle n'y entre, pour qu'il n'ait jamais à en recouvrir une (ex. Anthropic sous
+        // "BEST IN CLASS"). Re-bornée dans le quadrant juste après, au cas où un quadrant très
+        // bas rendrait le badge + sa marge plus grands que le quadrant lui-même.
+        const b = badgeSpecs.find((bs) => bs.q === n.m.quadrant)
+        if (b) {
+          const br = badgeRect(b.cx, b.cy, b.label)
+          const margin = 10
+          const isTopQuad = n.m.quadrant === 'NEXT GEN' || n.m.quadrant === 'BEST IN CLASS'
+          n.y = isTopQuad
+            ? Math.min(r.y + r.h - n.r, Math.max(n.y, br.y + br.h + margin + n.r))
+            : Math.max(r.y + n.r, Math.min(n.y, br.y - margin - n.r))
+        }
       }
     }
     return arr
-  }, [allModels, W, H, cfg.bubbleSize, cfg.colorBy, sizeAccessor, quadRects])
+  }, [allModels, W, H, cfg.bubbleSize, cfg.colorBy, sizeAccessor, quadRects, badgeSpecs])
 
   // ce que le filtrage/l'affichage a le droit de changer : seulement quels points, parmi ceux
   // déjà positionnés ci-dessus, sont effectivement dessinés — jamais leur position.
@@ -330,11 +340,15 @@ export default function Matrix({
       const forbiddenFree = byRing.flat()
       let chosen = forbiddenFree.find((c) => !hitsAny(soft, c.rect))
       if (!chosen && forbiddenFree.length) {
+        // aucune position n'est totalement libre : on minimise chevauchements ET distance à la
+        // bulle ensemble, pas les chevauchements seuls — sinon un anneau lointain mais vide
+        // gagnait systématiquement face à un anneau proche avec ne serait-ce qu'un léger
+        // chevauchement, poussant des étiquettes bien plus loin que nécessaire de leur bulle.
         chosen = forbiddenFree[0]
-        let bestCollisions = countHits(soft, chosen.rect)
+        let bestScore = countHits(soft, chosen.rect) * 3 + chosen.ring
         for (const c of forbiddenFree) {
-          const collisions = countHits(soft, c.rect)
-          if (collisions < bestCollisions) { bestCollisions = collisions; chosen = c }
+          const score = countHits(soft, c.rect) * 3 + c.ring
+          if (score < bestScore) { bestScore = score; chosen = c }
         }
       }
       // aucune direction, à aucun anneau, ne respecte les zones interdites (cas extrême,
@@ -346,9 +360,9 @@ export default function Matrix({
         const inB = all.filter((c) => inBounds(c.rect))
         const pool = inB.length ? inB : all
         chosen = pool[0]
-        let bestScore = countHits(forbidden, chosen.rect) * 100 + countHits(soft, chosen.rect)
+        let bestScore = countHits(forbidden, chosen.rect) * 100 + countHits(soft, chosen.rect) * 3 + chosen.ring
         for (const c of pool) {
-          const score = countHits(forbidden, c.rect) * 100 + countHits(soft, c.rect)
+          const score = countHits(forbidden, c.rect) * 100 + countHits(soft, c.rect) * 3 + c.ring
           if (score < bestScore) { bestScore = score; chosen = c }
         }
       }
@@ -436,8 +450,15 @@ export default function Matrix({
 
   return (
     <div className="matrix-block">
-    {/* la légende visible à l'écran est rendue par App.tsx, au-dessus de toute la rangée
-        matrice + tuiles (pas seulement au-dessus de la matrice) : voir memory/JOURNAL.md. */}
+    {/* hauteur réservée fixe (2 lignes), remplie ou non : sinon le nombre de lignes de légende
+        (0 en couleur uniforme, jusqu'à plusieurs en éditeur) ferait varier la place restante
+        pour la matrice, et donc sa taille. Volontairement bornée à la largeur de la matrice
+        (pas de .main entier) : au-dessus des tuiles, une légende pleine largeur détonnait. */}
+    <div className="legend dots">
+      {legend.map((l) => (
+        <span key={l.name}><i style={{ background: l.color }} />{l.name}</span>
+      ))}
+    </div>
     <div className="matrix-title">
       <div className="matrix-title-main">{title}</div>
       <div className="matrix-title-sub">{subtitle}</div>

@@ -621,15 +621,15 @@ tbody tr[data-sel='true'] { background: rgba(0, 78, 152, 0.08); }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 10px; }
 .legend span { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; color: var(--ink-2); }
 .legend i { width: 11px; height: 3px; border-radius: 99px; }
-/* hauteur fixe (jusqu'à 4 lignes) que le contenu remplisse ou non — 0 ligne en couleur
-   uniforme, 1 pour un mode à peu de valeurs, plusieurs pour beaucoup d'éditeurs — pour que le
-   nombre de lignes ne change jamais la place restante pour la matrice juste en dessous, ni
-   donc sa taille. Pas plafonnée en largeur comme la matrice : elle peut occuper toute la
-   largeur disponible de la colonne principale. `overflow-y: auto` en filet de sécurité si un
-   jour le contenu dépasse malgré tout 4 lignes (défilement contenu dans la bande réservée,
-   plutôt qu'un débordement qui casse la mise en page). */
+/* hauteur fixe (2 lignes) que le contenu remplisse ou non — 0 ligne en couleur uniforme, 1
+   pour un mode à peu de valeurs, 2 pour beaucoup d'éditeurs — pour que le nombre de lignes ne
+   change jamais la place restante pour la matrice juste en dessous, ni donc sa taille. Bornée
+   à la largeur de la matrice (comme le titre juste en dessous), pas de toute la colonne
+   principale : une légende pleine largeur détonnait au-dessus des tuiles, à côté. `overflow-y:
+   auto` en filet de sécurité si le contenu dépasse malgré tout 2 lignes. */
 .legend.dots {
-  margin: 0 0 14px; width: 100%; justify-content: flex-start; height: 80px; overflow-y: auto;
+  margin: 0 auto 14px; width: 100%; max-width: 640px; justify-content: center; height: 40px;
+  overflow-y: auto;
 }
 .legend.dots i { width: 8px; height: 8px; border-radius: 50%; }
 
