@@ -1,11 +1,10 @@
-import React from 'react'
-import type { Config, Dataset, EffortPref, PerfMetric, PriceMetric } from '../lib/types'
-import { ADOPTION_LABELS, CREATOR_COLORS, PRICE_LABELS } from '../lib/metrics'
+import React, { useState } from 'react'
+import type { Config, EffortPref, PerfMetric, PriceMetric } from '../lib/types'
+import { ADOPTION_LABELS, ANALYSIS_REFERENCE_DATE, CREATOR_COLORS, PRICE_LABELS } from '../lib/metrics'
 import { Chips, Field, Icon, Picker, Section, Seg, Slider, Switch } from './ui'
 import type { PickerOption } from './ui'
 
 interface Props {
-  ds: Dataset
   cfg: Config
   set: <K extends keyof Config>(k: K, v: Config[K]) => void
   reset: () => void
@@ -59,28 +58,19 @@ const BUBBLE_OPTIONS: PickerOption<Config['bubbleSize']>[] = [
   { v: 'price', l: 'Prix', hint: 'Le diamètre suit le prix composite 3 pour 1. Les grosses bulles sont les modèles chers.' },
 ]
 
-export default function Sidebar({ ds, cfg, set, reset, creators, counts }: Props) {
+export default function Sidebar({ cfg, set, reset, creators, counts }: Props) {
+  const [customRange, setCustomRange] = useState(false)
   return (
     <div className="side">
-      {/* ------------------------------------------------------ périmètre */}
-      <Section title="Périmètre : date de sortie" icon="filter" >
-        <div className="row">
-          <Field label="Depuis">
-            <input className="input" type="date" value={cfg.releaseFrom}
-              onChange={(e) => set('releaseFrom', e.target.value)} />
-          </Field>
-          <Field label="Jusqu’au">
-            <input className="input" type="date" value={cfg.releaseTo}
-              onChange={(e) => set('releaseTo', e.target.value)} />
-          </Field>
-        </div>
+      {/* ------------------------------------------------------ période d'analyse */}
+      <Section title="Période d’analyse" icon="filter">
         <div className="chips">
-          {[{ l: '3 mois', n: 3 }, { l: '6 mois', n: 6 }, { l: '12 mois', n: 12 }, { l: 'Tout', n: 0 }].map((p) => (
+          {[{ l: '3M', n: 3 }, { l: '1A', n: 12 }, { l: 'MAX', n: 0 }].map((p) => (
             <button key={p.l} className="chip" title={p.n === 0
               ? 'Tout l’historique disponible dans l’export Artificial Analysis.'
-              : `Modèles sortis dans les ${p.n} derniers mois, comptés depuis la dernière semaine de données OpenRouter.`}
+              : `Modèles sortis dans les ${p.n} derniers mois, comptés depuis le ${ANALYSIS_REFERENCE_DATE}.`}
               onClick={() => {
-                const end = ds.meta.or_data_last_week
+                const end = ANALYSIS_REFERENCE_DATE
                 if (p.n === 0) { set('releaseFrom', '2022-01-01'); set('releaseTo', end); return }
                 const d = new Date(end + 'T00:00:00Z')
                 d.setUTCMonth(d.getUTCMonth() - p.n)
@@ -88,12 +78,59 @@ export default function Sidebar({ ds, cfg, set, reset, creators, counts }: Props
                 set('releaseTo', end)
               }}>{p.l}</button>
           ))}
+          <button className="chip" data-on={customRange} title="Choisir une période précise, date à date."
+            onClick={() => setCustomRange((v) => !v)}>Période</button>
         </div>
-
+        {customRange && (
+          <div className="row" style={{ marginTop: 10 }}>
+            <Field label="Depuis">
+              <input className="input" type="date" value={cfg.releaseFrom}
+                onChange={(e) => set('releaseFrom', e.target.value)} />
+            </Field>
+            <Field label="Jusqu’au">
+              <input className="input" type="date" value={cfg.releaseTo}
+                onChange={(e) => set('releaseTo', e.target.value)} />
+            </Field>
+          </div>
+        )}
+        <div className="hint" style={{ marginTop: 9 }}>
+          <b style={{ color: 'var(--ink)' }}>{counts.plotted}</b> modèle{counts.plotted > 1 ? 's' : ''} dans la matrice
+          sur cette période.
+        </div>
       </Section>
 
+      {/* ------------------------------------------------------ adoption / prix */}
+      {cfg.xAxis === 'adoption' ? (
+        <Section title="Abscisse : niveau d’adoption" icon="layers">
+          <Field label="Pondération des sources" hint={ADOPTION_LABELS.composite.hint}
+            help="Mélange le volume OpenRouter total (détail mensuel, sur toute la période disponible) et les téléchargements Hugging Face / ModelScope / Ollama. Les deux parts se complètent toujours à 100 %.">
+            <Slider label="Volume OpenRouter" value={cfg.adoptionWeights.orVolume} min={0} max={100}
+              onChange={(v) => set('adoptionWeights', { orVolume: v })}
+              format={(v) => `${v}% / ${100 - v}% téléchargements`} />
+          </Field>
+
+          <Field label="Mise à l’échelle de l’axe"
+            help="Le mélange OpenRouter + téléchargements est recalculé sur la sélection courante, puis remis à l’échelle ici avant d’être positionné sur le graphe.">
+            <Seg value={cfg.adoptionScale} options={SCALES} onChange={(v) => set('adoptionScale', v)} />
+          </Field>
+        </Section>
+      ) : (
+        <Section title="Abscisse : niveau de prix" icon="layers">
+          <Field label="Métrique de prix" hint={PRICE_LABELS[cfg.priceMetric].hint}>
+            <Picker value={cfg.priceMetric} options={PRICE_OPTIONS} onChange={(v) => set('priceMetric', v)} />
+          </Field>
+
+          {cfg.priceMetric !== 'task' && (
+            <Field label="Mise à l’échelle de l’axe"
+              help="L’échelle logarithmique est recommandée : les prix vont de quelques centimes à plusieurs dizaines de dollars par million de tokens.">
+              <Seg value={cfg.priceScale} options={SCALES} onChange={(v) => set('priceScale', v)} />
+            </Field>
+          )}
+        </Section>
+      )}
+
       {/* ------------------------------------------------------ performance */}
-      <Section title="Axe vertical : performance" icon="trend">
+      <Section title="Ordonnée : Performance" icon="trend">
         <Field label="Index de performance"
           help="Les indices Artificial Analysis sont des agrégats de plusieurs benchmarks.">
           <Picker value={cfg.perfMetric} options={PERF_OPTIONS} onChange={(v) => set('perfMetric', v)} />
@@ -109,36 +146,6 @@ export default function Sidebar({ ds, cfg, set, reset, creators, counts }: Props
         </Field>
       </Section>
 
-      {/* ------------------------------------------------------ adoption / prix */}
-      {cfg.xAxis === 'adoption' ? (
-        <Section title="Axe horizontal : Adoption" icon="layers">
-          <Field label="Pondération des sources" hint={ADOPTION_LABELS.composite.hint}
-            help="Mélange le volume OpenRouter total (détail mensuel, sur toute la période disponible) et les téléchargements Hugging Face / ModelScope / Ollama. Les deux parts se complètent toujours à 100 %.">
-            <Slider label="Volume OpenRouter" value={cfg.adoptionWeights.orVolume} min={0} max={100}
-              onChange={(v) => set('adoptionWeights', { orVolume: v })}
-              format={(v) => `${v}% / ${100 - v}% téléchargements`} />
-          </Field>
-
-          <Field label="Mise à l’échelle de l’axe"
-            help="Le mélange OpenRouter + téléchargements est recalculé sur la sélection courante, puis remis à l’échelle ici avant d’être positionné sur le graphe.">
-            <Seg value={cfg.adoptionScale} options={SCALES} onChange={(v) => set('adoptionScale', v)} />
-          </Field>
-        </Section>
-      ) : (
-        <Section title="Axe horizontal : Prix" icon="layers">
-          <Field label="Métrique de prix" hint={PRICE_LABELS[cfg.priceMetric].hint}>
-            <Picker value={cfg.priceMetric} options={PRICE_OPTIONS} onChange={(v) => set('priceMetric', v)} />
-          </Field>
-
-          {cfg.priceMetric !== 'task' && (
-            <Field label="Mise à l’échelle de l’axe"
-              help="L’échelle logarithmique est recommandée : les prix vont de quelques centimes à plusieurs dizaines de dollars par million de tokens.">
-              <Seg value={cfg.priceScale} options={SCALES} onChange={(v) => set('priceScale', v)} />
-            </Field>
-          )}
-        </Section>
-      )}
-
       {/* ------------------------------------------------------ filtres */}
       <Section title="Filtres" icon="filter"
         badge={cfg.creators.length ? String(cfg.creators.length) : undefined}>
@@ -150,9 +157,9 @@ export default function Sidebar({ ds, cfg, set, reset, creators, counts }: Props
         <Field label="Zone géographique">
           <Seg<Config['geoFilter']> value={cfg.geoFilter}
             options={[
-              { v: 'all', l: 'Tous' },
               { v: 'china', l: 'Chine' },
               { v: 'world', l: 'Reste du monde' },
+              { v: 'all', l: 'Tous' },
             ]}
             onChange={(v) => set('geoFilter', v)} />
         </Field>

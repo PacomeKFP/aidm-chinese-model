@@ -179,7 +179,7 @@ export default function App() {
 
       <div className={`body${showSide ? '' : ' no-side'}`}>
         {showSide && (
-          <Sidebar ds={ds} cfg={cfg} set={set} creators={creators} counts={computed.counts}
+          <Sidebar cfg={cfg} set={set} creators={creators} counts={computed.counts}
             reset={() => { setCfg(defaultConfig()); setSelected(new Set()); setHidden(new Set()) }} />
         )}
 
