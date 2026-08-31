@@ -391,43 +391,47 @@ export const QUADRANT_ORDER: Quadrant[] = ['BEST IN CLASS', 'NEXT GEN', 'SAFE BE
 
 export interface QuadrantAnalysis { meaning: string; takeaway: string }
 
-/** Analyse vue Adoption (abscisse = adoption). */
+/** Analyse vue Adoption (abscisse = adoption). Rédaction inspirée de la méthodologie du Magic
+ * Quadrant de Gartner (Ability to Execute x Completeness of Vision) : Leaders -> BEST IN CLASS,
+ * Visionaries -> NEXT GEN, Challengers -> SAFE BET, Niche Players -> RISING STAR. Écriture
+ * volontairement directe, sans jamais nommer le positionnement ni comparer à un autre. */
 const QUADRANT_ANALYSIS_ADOPTION: Record<Quadrant, QuadrantAnalysis> = {
   'BEST IN CLASS': {
-    meaning: 'Les modèles de ce quadrant combinent une performance élevée à une adoption déjà forte sur le marché. Ce sont les modeles dont le  ',
-    takeaway: 'C’est le choix par défaut le plus sûr pour un déploiement en production à court terme. Le risque d’exécution est faible : l’écosystème autour (retours d’expérience, outillage, intégrations) est déjà mature.',
+    meaning: 'Performance de pointe confirmée par un usage massif en production. La théorie des benchmarks et la pratique du marché s’accordent.',
+    takeaway: 'Risque d’adoption minimal, écosystème mature (documentation, retours d’expérience, intégrations). Le choix le plus sûr pour un déploiement immédiat.',
   },
   'NEXT GEN': {
-    meaning: 'Performance de premier plan, mais adoption encore embryonnaire — souvent un modèle très récent, ou pas encore repéré par le marché.',
-    takeaway: 'Le risque n’est pas dans la qualité du modèle, mais dans la maturité de l’écosystème autour : moins de retours d’expérience en production, moins d’outillage éprouvé.',
+    meaning: 'Performance de premier plan, adoption encore faible : le marché n’a pas eu le temps de valider ce potentiel à grande échelle.',
+    takeaway: 'Fort potentiel à confirmer par la pratique. Un pilote ciblé permet de vérifier que la performance mesurée se traduit en valeur réelle avant un engagement large.',
   },
   'SAFE BET': {
-    meaning: 'Le marché adopte largement ce modèle, mais sa performance brute n’est plus à la pointe.',
-    takeaway: 'Une valeur sûre pour des usages standards, peu exigeants en performance de pointe, où la stabilité et le retour d’expérience comptent plus que le dernier point de benchmark.',
+    meaning: 'Adoption large portée par des qualités que la performance seule ne capture pas : fiabilité, coût, simplicité d’intégration.',
+    takeaway: 'Choix pragmatique pour des besoins établis, où la continuité compte plus qu’un gain marginal de performance. À surveiller si l’écart avec le reste du marché se creuse.',
   },
   'RISING STAR': {
-    meaning: 'Ni la performance ni l’adoption ne se distinguent encore — modèle émergent, de niche, ou trop récent pour avoir un signal clair.',
-    takeaway: 'Certains de ces modèles basculeront vers NEXT GEN ou SAFE BET une fois plus de données disponibles ; d’autres resteront durablement de niche.',
+    meaning: 'Performance et adoption toutes deux modestes à l’échelle du marché : lancement récent, positionnement de niche, ou signal encore insuffisant.',
+    takeaway: 'Trajectoire à suivre plutôt que décision à prendre maintenant. Pertinent si un critère précis répond à un besoin ciblé, à revisiter avec plus de données sinon.',
   },
 }
 
-/** Analyse vue Prix (abscisse = prix, inversée : le moins cher va à droite). */
+/** Analyse vue Prix (abscisse = prix, inversée : le moins cher va à droite). Même méthodologie
+ * et mêmes contraintes d'écriture que la vue Adoption ci-dessus. */
 const QUADRANT_ANALYSIS_PRICE: Record<Quadrant, QuadrantAnalysis> = {
   'BEST IN CLASS': {
-    meaning: 'Les modèles de ce quadrant combinent une performance élevée à un prix maîtrisé : rare combinaison où la qualité ne coûte pas plus cher.',
-    takeaway: 'C’est le meilleur rapport qualité/prix de la sélection — un choix qui optimise à la fois le résultat et le budget, sans compromis apparent.',
+    meaning: 'Performance de pointe à un coût maîtrisé : le budget n’impose aucun compromis sur la qualité.',
+    takeaway: 'Rapport valeur/coût optimal aujourd’hui. Choix par défaut, sauf contrainte spécifique au projet (souveraineté, licence, spécialisation).',
   },
   'NEXT GEN': {
-    meaning: 'Performance de premier plan, mais encore vendue à un prix élevé — souvent le prix d’entrée d’une génération très récente, pas encore optimisée côté coût.',
-    takeaway: 'La qualité est là, mais le budget doit suivre. Le rapport qualité/prix de ce type de modèle s’améliore généralement vite une fois la génération suivante sortie.',
+    meaning: 'Performance de premier plan, prix encore élevé : le coût reflète la nouveauté de la technologie, pas encore une optimisation économique.',
+    takeaway: 'Le prix baisse généralement vite une fois la technologie mature. Justifié quand la performance apporte un avantage qui couvre le surcoût actuel.',
   },
   'SAFE BET': {
-    meaning: 'Prix maîtrisé, mais performance en retrait par rapport aux meilleurs modèles du marché.',
-    takeaway: 'Une option économique pour les usages standards, où le coût prime sur la performance de pointe — à réserver aux tâches peu exigeantes.',
+    meaning: 'Coût maîtrisé, performance en retrait des options les plus avancées.',
+    takeaway: 'Adapté aux usages à fort volume et faible exigence de qualité. À réévaluer dès que la performance devient limitante pour l’usage visé.',
   },
   'RISING STAR': {
-    meaning: 'Ni très performant ni bon marché pour l’instant — la combinaison la moins favorable des deux axes.',
-    takeaway: 'Rien ne justifie objectivement ce choix aujourd’hui sur ces deux critères ; à ne pas écarter si un autre facteur (spécialisation, licence, souveraineté) compte davantage que prix/performance.',
+    meaning: 'Ni la performance ni le prix ne jouent en faveur de cette option, sur les seuls critères mesurés ici.',
+    takeaway: 'Rien ne justifie ce choix sur performance et prix seuls. Pertinent uniquement si un facteur externe (spécialisation, disponibilité, contrat) pèse davantage.',
   },
 }
 
