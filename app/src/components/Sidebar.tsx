@@ -127,14 +127,16 @@ export default function Sidebar({ cfg, set, reset, creators, counts }: Props) {
       {cfg.xAxis === 'adoption' ? (
         <Section title="Abscisse : niveau d’adoption" icon="layers">
           <Field label="Pondération des sources" hint={ADOPTION_LABELS.composite.hint}
-            help="Mélange le volume OpenRouter (usage entreprise) et les téléchargements Hugging Face / ModelScope / Ollama (usage développement), sur toute la période disponible. Les deux parts se complètent toujours à 100 %.">
+            // help="Mélange le volume OpenRouter (usage entreprise) et les téléchargements Hugging Face / ModelScope / Ollama (usage développement), sur toute la période disponible. Les deux parts se complètent toujours à 100 %."
+            >
             <Slider label="Ratio OpenRouter / HuggingFace" value={cfg.adoptionWeights.orVolume} min={0} max={100}
               onChange={(v) => set('adoptionWeights', { orVolume: v })}
               format={(v) => `${v}% OpenRouter / ${100 - v}% HuggingFace`} />
           </Field>
 
           <Field label="Mise à l’échelle de l’axe"
-            help="Le mélange OpenRouter + téléchargements est recalculé sur la sélection courante, puis remis à l’échelle ici avant d’être positionné sur le graphe.">
+            // help="Le mélange OpenRouter + téléchargements est recalculé sur la sélection courante, puis remis à l’échelle ici avant d’être positionné sur le graphe."
+            >
             <Seg value={cfg.adoptionScale} options={SCALES} onChange={(v) => set('adoptionScale', v)} />
           </Field>
         </Section>

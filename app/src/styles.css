@@ -86,7 +86,10 @@ button { cursor: pointer; border: none; background: none; }
   color: var(--ink-3);
 }
 
-.hint { font-size: 11.5px; color: var(--ink-3); line-height: 1.45; }
+/* pre-line, pas normal : certains hints (ex. ADOPTION_LABELS.composite.hint) contiennent des
+   retours à la ligne volontaires dans la chaîne elle-même, à respecter tels quels plutôt que
+   les laisser s'effondrer en un seul espace comme le ferait le rendu HTML par défaut. */
+.hint { font-size: 11.5px; color: var(--ink-3); line-height: 1.45; white-space: pre-line; }
 
 .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
 

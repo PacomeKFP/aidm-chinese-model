@@ -173,7 +173,7 @@ export const ADOPTION_LABELS = {
     label: 'Adoption',
     unit: 'pts',
     source: 'OpenRouter + HuggingFace',
-    hint: 'OpenRouter reflète un usage entreprise (déploiement en production), HuggingFace un usage développement. Le ratio entre les deux permet de choisir la source qui correspond à son cas d’utilisation : déploiement entreprise ou développement.',
+    hint: "OpenRouter: usage entreprise \n HuggingFace: usage développement. \n\nLe ratio Openrouter HuggingFace permet de choisir la source qui correspond à son cas d'utilisation : déploiement entreprise ou développement.",
   },
 } as const
 
@@ -397,20 +397,21 @@ export interface QuadrantAnalysis { meaning: string; takeaway: string }
  * volontairement directe, sans jamais nommer le positionnement ni comparer à un autre. */
 const QUADRANT_ANALYSIS_ADOPTION: Record<Quadrant, QuadrantAnalysis> = {
   'BEST IN CLASS': {
-    meaning: 'Performance de pointe confirmée par un usage massif en production. La théorie des benchmarks et la pratique du marché s’accordent.',
-    takeaway: 'Risque d’adoption minimal, écosystème mature (documentation, retours d’expérience, intégrations). Le choix le plus sûr pour un déploiement immédiat.',
+    meaning: 'Performance de pointe confirmée par un usage massif en production. La théorie (benchmarks) et la pratique (adoption du marché) s’accordent.',
+    takeaway: 'Ce sont les références actuelles. Ils offrent à la fois des résultats de haut niveau et une vraie maturité (documentation, retours d’expérience, intégrations) sur le terrain, ce qui en fait le premier choix pour la production.',
   },
   'NEXT GEN': {
-    meaning: 'Performance de premier plan, adoption encore faible : le marché n’a pas eu le temps de valider ce potentiel à grande échelle.',
-    takeaway: 'Fort potentiel à confirmer par la pratique. Un pilote ciblé permet de vérifier que la performance mesurée se traduit en valeur réelle avant un engagement large.',
+    
+    meaning: 'Ce sont les modèles parmi les plus intelligents et performants, mais encore peu présents dans les usages.',
+    takeaway: 'Ce sont des solutions très prometteuses à tester et à des besoins ciblés pour vérifier leur valeur avant de les déployer à plus grande échelle.',
   },
   'SAFE BET': {
-    meaning: 'Adoption large portée par des qualités que la performance seule ne capture pas : fiabilité, coût, simplicité d’intégration.',
-    takeaway: 'Choix pragmatique pour des besoins établis, où la continuité compte plus qu’un gain marginal de performance. À surveiller si l’écart avec le reste du marché se creuse.',
+    meaning: 'Ce sont modèles très populaires et fortement adoptés par les utilisateurs et les entreprises, même si leurs capacités restent en retrait face aux meilleurs du marché.',
+    takeaway: 'Option stable pour faire tourner des systèmes déjà en place sans chercher à obtenir la toute dernière avancée technique.',
   },
-  'RISING STAR': {
-    meaning: 'Performance et adoption toutes deux modestes à l’échelle du marché : lancement récent, positionnement de niche, ou signal encore insuffisant.',
-    takeaway: 'Trajectoire à suivre plutôt que décision à prendre maintenant. Pertinent si un critère précis répond à un besoin ciblé, à revisiter avec plus de données sinon.',
+'RISING STAR': {
+    meaning: 'Modèles avec des capacités plus modestes et un niveau d’utilisation encore faible sur le marché.',
+    takeaway: 'Malgré des performances et une adoption en retrait, ces modèles peuvent être utiles sous des contraintes très précises (taille réduite, besoin métier spécifique).',
   },
 }
 
@@ -418,20 +419,20 @@ const QUADRANT_ANALYSIS_ADOPTION: Record<Quadrant, QuadrantAnalysis> = {
  * et mêmes contraintes d'écriture que la vue Adoption ci-dessus. */
 const QUADRANT_ANALYSIS_PRICE: Record<Quadrant, QuadrantAnalysis> = {
   'BEST IN CLASS': {
-    meaning: 'Performance de pointe à un coût maîtrisé : le budget n’impose aucun compromis sur la qualité.',
-    takeaway: 'Rapport valeur/coût optimal aujourd’hui. Choix par défaut, sauf contrainte spécifique au projet (souveraineté, licence, spécialisation).',
+    meaning: 'Les performances de ces modeles sont tres élevées tout en affichant un cout abordable',
+    takeaway: 'Le meilleur ratio entre coût et performance. C’est le choix à privilégier pour des taches complexes sans faire exploser les dépenses d’inférence.',
   },
   'NEXT GEN': {
-    meaning: 'Performance de premier plan, prix encore élevé : le coût reflète la nouveauté de la technologie, pas encore une optimisation économique.',
-    takeaway: 'Le prix baisse généralement vite une fois la technologie mature. Justifié quand la performance apporte un avantage qui couvre le surcoût actuel.',
+    meaning: 'La performance des ces modèle fait partie  des plus élevées à travers le panel étudié, cependant les coûts de ces derniers restent encore peu abordables.',
+    takeaway: 'À réserver aux processus critiques où la précision et l’absence d’erreur sont plus importantes que le coût de chaque requête.',
   },
   'SAFE BET': {
-    meaning: 'Coût maîtrisé, performance en retrait des options les plus avancées.',
-    takeaway: 'Adapté aux usages à fort volume et faible exigence de qualité. À réévaluer dès que la performance devient limitante pour l’usage visé.',
+    meaning: 'Modèles économiques à l’usage, conçus pour des tâches courantes qui ne demandent pas un haut niveau de raisonnement.',
+    takeaway: 'Parfait pour traiter de grands volumes de données (tri de documents, extraction de texte simple) avec un budget très serré.',
   },
   'RISING STAR': {
-    meaning: 'Ni la performance ni le prix ne jouent en faveur de cette option, sur les seuls critères mesurés ici.',
-    takeaway: 'Rien ne justifie ce choix sur performance et prix seuls. Pertinent uniquement si un facteur externe (spécialisation, disponibilité, contrat) pèse davantage.',
+    meaning: 'Modèles dont le coût d’usage reste élevé au vu des capacités mesurées face aux alternatives.',
+    takeaway: 'Peu avantageux sur les critères de prix et de performance. Utile uniquement si le modèle apporte un avantage externe majeur (hébergement dédié, licence spécifique).',
   },
 }
 
