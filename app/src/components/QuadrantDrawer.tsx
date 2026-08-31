@@ -1,16 +1,18 @@
 import React from 'react'
-import type { Quadrant, ScoredModel } from '../lib/types'
+import type { Config, Quadrant, ScoredModel } from '../lib/types'
 import { QUADRANT_ANALYSIS, QUADRANT_META } from '../lib/metrics'
 import { Icon } from './ui'
 
 /** Fenêtre d'analyse ouverte au clic sur un cadran, même gabarit visuel que la fiche modèle
  * (double-clic sur un point) : c'est un point d'entrée vers une lecture courte et actionnable
- * du cadran, pas un tableau de chiffres — les statistiques (compte, %) restent sur la tuile. */
+ * du cadran, pas un tableau de chiffres — les statistiques (compte, %) restent sur la tuile.
+ * Une analyse différente par abscisse active (adoption/prix) : le sens d'un cadran change avec
+ * ce qui est représenté en abscisse, voir QUADRANT_ANALYSIS dans metrics.ts. */
 export default function QuadrantDrawer({
-  quadrant, models, onClose,
-}: { quadrant: Quadrant; models: ScoredModel[]; onClose: () => void }) {
+  quadrant, models, xAxis, onClose,
+}: { quadrant: Quadrant; models: ScoredModel[]; xAxis: Config['xAxis']; onClose: () => void }) {
   const meta = QUADRANT_META[quadrant]
-  const analysis = QUADRANT_ANALYSIS[quadrant]
+  const analysis = QUADRANT_ANALYSIS[xAxis][quadrant]
   const examples = [...models]
     .sort((a, b) => ((b.adopt ?? 0) + (b.perf ?? 0)) - ((a.adopt ?? 0) + (a.perf ?? 0)))
     .slice(0, 6)
@@ -43,10 +45,10 @@ export default function QuadrantDrawer({
             <div className="note">{analysis.takeaway}</div>
           </section>
 
-          <section>
+          {/* <section>
             <div className="eyebrow" style={{ marginBottom: 10 }}>Implication pratique</div>
             <div className="note">{analysis.action}</div>
-          </section>
+          </section> */}
 
           {examples.length > 0 && (
             <section>
@@ -62,7 +64,6 @@ export default function QuadrantDrawer({
             </section>
           )}
 
-          <div className="hint">Analyse V1, à affiner au fil des retours.</div>
         </div>
       </aside>
     </>

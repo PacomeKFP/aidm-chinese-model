@@ -387,37 +387,56 @@ export const QUADRANT_META: Record<Quadrant, { desc: string; color: string; corn
 }
 
 /** Ordre de lecture de la matrice, de gauche à droite puis de haut en bas. */
-export const QUADRANT_ORDER: Quadrant[] = ['NEXT GEN', 'BEST IN CLASS', 'RISING STAR', 'SAFE BET']
+export const QUADRANT_ORDER: Quadrant[] = ['BEST IN CLASS', 'NEXT GEN', 'SAFE BET',  'RISING STAR']
 
-/**
- * Analyse V1 par cadran, point de vue client (« qu'est-ce que je tire du fait qu'un modèle
- * soit classé ici ? »), inspirée de la lecture du Quadrant de Gartner. Affichée dans la fenêtre
- * ouverte au clic sur un cadran (App.tsx) — à réviser à deux avant diffusion finale
- * (memory/JOURNAL.md).
- */
-export interface QuadrantAnalysis { meaning: string; takeaway: string; action: string }
+export interface QuadrantAnalysis { meaning: string; takeaway: string }
 
-export const QUADRANT_ANALYSIS: Record<Quadrant, QuadrantAnalysis> = {
+/** Analyse vue Adoption (abscisse = adoption). */
+const QUADRANT_ANALYSIS_ADOPTION: Record<Quadrant, QuadrantAnalysis> = {
   'BEST IN CLASS': {
-    meaning: 'Le modèle combine une performance de pointe et une adoption déjà forte sur le marché : le marché a validé ce que les benchmarks indiquent.',
+    meaning: 'Les modèles de ce quadrant combinent une performance élevée à une adoption déjà forte sur le marché. Ce sont les modeles dont le  ',
     takeaway: 'C’est le choix par défaut le plus sûr pour un déploiement en production à court terme. Le risque d’exécution est faible : l’écosystème autour (retours d’expérience, outillage, intégrations) est déjà mature.',
-    action: 'À privilégier, sauf contrainte spécifique (coût, souveraineté, licence) qui pousserait vers un autre cadran.',
   },
   'NEXT GEN': {
     meaning: 'Performance de premier plan, mais adoption encore embryonnaire — souvent un modèle très récent, ou pas encore repéré par le marché.',
     takeaway: 'Le risque n’est pas dans la qualité du modèle, mais dans la maturité de l’écosystème autour : moins de retours d’expérience en production, moins d’outillage éprouvé.',
-    action: 'À qualifier par cas d’usage avant un engagement large : pilote ou POC plutôt que déploiement direct à grande échelle.',
   },
   'SAFE BET': {
     meaning: 'Le marché adopte largement ce modèle, mais sa performance brute n’est plus à la pointe.',
     takeaway: 'Une valeur sûre pour des usages standards, peu exigeants en performance de pointe, où la stabilité et le retour d’expérience comptent plus que le dernier point de benchmark.',
-    action: 'À réévaluer régulièrement face aux nouvelles générations : un bon choix aujourd’hui peut basculer vers RISING STAR si l’écart de performance se creuse sans gain d’adoption.',
   },
   'RISING STAR': {
     meaning: 'Ni la performance ni l’adoption ne se distinguent encore — modèle émergent, de niche, ou trop récent pour avoir un signal clair.',
     takeaway: 'Certains de ces modèles basculeront vers NEXT GEN ou SAFE BET une fois plus de données disponibles ; d’autres resteront durablement de niche.',
-    action: 'À surveiller, pas à écarter d’emblée. Éviter tout engagement de production avant confirmation du signal.',
   },
+}
+
+/** Analyse vue Prix (abscisse = prix, inversée : le moins cher va à droite). */
+const QUADRANT_ANALYSIS_PRICE: Record<Quadrant, QuadrantAnalysis> = {
+  'BEST IN CLASS': {
+    meaning: 'Les modèles de ce quadrant combinent une performance élevée à un prix maîtrisé : rare combinaison où la qualité ne coûte pas plus cher.',
+    takeaway: 'C’est le meilleur rapport qualité/prix de la sélection — un choix qui optimise à la fois le résultat et le budget, sans compromis apparent.',
+  },
+  'NEXT GEN': {
+    meaning: 'Performance de premier plan, mais encore vendue à un prix élevé — souvent le prix d’entrée d’une génération très récente, pas encore optimisée côté coût.',
+    takeaway: 'La qualité est là, mais le budget doit suivre. Le rapport qualité/prix de ce type de modèle s’améliore généralement vite une fois la génération suivante sortie.',
+  },
+  'SAFE BET': {
+    meaning: 'Prix maîtrisé, mais performance en retrait par rapport aux meilleurs modèles du marché.',
+    takeaway: 'Une option économique pour les usages standards, où le coût prime sur la performance de pointe — à réserver aux tâches peu exigeantes.',
+  },
+  'RISING STAR': {
+    meaning: 'Ni très performant ni bon marché pour l’instant — la combinaison la moins favorable des deux axes.',
+    takeaway: 'Rien ne justifie objectivement ce choix aujourd’hui sur ces deux critères ; à ne pas écarter si un autre facteur (spécialisation, licence, souveraineté) compte davantage que prix/performance.',
+  },
+}
+
+/** Une analyse par cadran ET par abscisse active (adoption/prix) : le sens d'un cadran change
+ * selon ce qui est représenté en abscisse (ex. "à droite" veut dire adopté en vue Adoption,
+ * mais bon marché en vue Prix), donc le texte doit changer avec, pas rester générique. */
+export const QUADRANT_ANALYSIS: Record<Config['xAxis'], Record<Quadrant, QuadrantAnalysis>> = {
+  adoption: QUADRANT_ANALYSIS_ADOPTION,
+  price: QUADRANT_ANALYSIS_PRICE,
 }
 
 

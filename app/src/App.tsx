@@ -202,7 +202,7 @@ export default function App() {
       )}
 
       {openQuadrant && (
-        <QuadrantDrawer quadrant={openQuadrant} models={computed.visible.filter((m) => m.quadrant === openQuadrant)}
+        <QuadrantDrawer quadrant={openQuadrant} xAxis={cfg.xAxis} models={computed.visible.filter((m) => m.quadrant === openQuadrant)}
           onClose={() => setOpenQuadrant(null)} />
       )}
     </div>
