@@ -118,7 +118,7 @@ button { cursor: pointer; border: none; background: none; }
    large et fixe — dimensionné par la hauteur (comme .icon-btn juste à côté dans la barre),
    la largeur suit l'aspect ratio réel de l'image. */
 .brand { display: flex; align-items: center; flex: 0 0 auto; }
-.brand-logo { height: 40px; width: auto; display: block; }
+.brand-logo { height: 56px; width: auto; display: block; }
 
 /* titre de la matrice, dans la barre de navigation : `left` est fixé en JS (App.tsx, mesure du
    centre réel de la matrice remontée par Matrix) pour tomber exactement sur le même axe
