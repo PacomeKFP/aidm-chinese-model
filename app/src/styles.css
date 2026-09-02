@@ -113,8 +113,12 @@ button { cursor: pointer; border: none; background: none; }
   z-index: 40;
 }
 
-.brand { display: flex; align-items: center; flex: 0 0 auto; width: 336px; }
-.brand-logo { width: 100%; height: auto; display: block; border-radius: 6px; }
+/* largeur non figée : le nouveau logo (AI Builders, empilé sur 2 lignes, ratio ~2.7:1) n'a plus
+   rien à voir avec l'ancien bandeau horizontal (ratio ~10.6:1) qui justifiait un conteneur
+   large et fixe — dimensionné par la hauteur (comme .icon-btn juste à côté dans la barre),
+   la largeur suit l'aspect ratio réel de l'image. */
+.brand { display: flex; align-items: center; flex: 0 0 auto; }
+.brand-logo { height: 40px; width: auto; display: block; }
 
 /* titre de la matrice, dans la barre de navigation : `left` est fixé en JS (App.tsx, mesure du
    centre réel de la matrice remontée par Matrix) pour tomber exactement sur le même axe
