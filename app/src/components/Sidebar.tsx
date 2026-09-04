@@ -145,7 +145,7 @@ export default function Sidebar({ cfg, set, reset, creators, counts }: Props) {
           </Field>
         </Section>
       ) : (
-        <Section title="Abscisse : niveau de coût" icon="layers">
+        <Section title="Abscisse : Coût" icon="layers">
           <Field label="Métrique de coût" hint={PRICE_LABELS[cfg.priceMetric].hint}>
             <Picker value={cfg.priceMetric} options={PRICE_OPTIONS} onChange={(v) => set('priceMetric', v)} />
           </Field>
