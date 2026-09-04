@@ -37,7 +37,7 @@ interface Props {
   onSelect: (id: string, additive: boolean) => void
   onOpen: (id: string) => void
   perfLabel: string
-  /** Bascule AIDM performance/adoption vs performance/prix : rendue juste au-dessus du
+  /** Bascule AIDM performance/adoption vs performance/coûts : rendue juste au-dessus du
    * graphique (pas dans la barre de navigation), pour que la séparation entre les deux boutons
    * tombe naturellement à l'aplomb du liseré entre quadrants, sans mesure JS — les deux
    * partagent déjà le même conteneur centré (voir .matrix-toggle, styles.css). */
@@ -487,7 +487,7 @@ export default function Matrix({
     <div className="matrix-toggle" title="Choisir ce qui est représenté en abscisse">
       {([
         { v: 'adoption', l: 'AIDM performance / adoption' },
-        { v: 'price', l: 'AIDM performance / prix' },
+        { v: 'price', l: 'AIDM performance / coûts' },
       ] as { v: Config['xAxis']; l: string }[]).map((t) => (
         <button key={t.v} className="xaxis-btn" data-on={cfg.xAxis === t.v} onClick={() => onXAxisChange(t.v)}>
           {t.l}
