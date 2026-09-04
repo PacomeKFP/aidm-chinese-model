@@ -26,6 +26,10 @@ const SCALES: { v: Config['perfScale']; l: string; hint: string }[] = [
 
 const PERF_OPTIONS: PickerOption<PerfMetric>[] = [
   {
+    v: 'aib_enterprise', l: 'Indice d’entreprise AIB',
+    hint: 'Indice propriétaire combinant plusieurs benchmarks de référence, avec une pondération recentrée sur les usages et besoins des entreprises. Il vise à fournir une mesure plus représentative de la performance opérationnelle des modèles en contexte professionnel que les indices généralistes.',
+  },
+  {
     v: 'intelligence', l: 'Indice d’intelligence',
     hint: 'Indice de référence Artificial Analysis. Il agrège déjà le raisonnement, l’agentique, le code et les connaissances générales : c’est la mesure de performance la plus complète, et le choix par défaut.',
   },

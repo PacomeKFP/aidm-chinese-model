@@ -10,6 +10,7 @@ import QuadrantDrawer from './components/QuadrantDrawer'
 import { Icon } from './components/ui'
 
 const PERF_LABELS: Record<Config['perfMetric'], string> = {
+  aib_enterprise: 'Indice d’entreprise AIB',
   intelligence: 'Indice d’intelligence',
   agentic: 'Indice agentique',
   coding: 'Indice de code',
@@ -29,7 +30,7 @@ function defaultConfig(): Config {
     releaseFrom: max.from,
     releaseTo: max.to,
     effort: 'best',
-    perfMetric: 'intelligence',
+    perfMetric: 'aib_enterprise',
     missing: 'renormalize',
     perfScale: 'percentile',
     xAxis: 'adoption',
@@ -152,7 +153,7 @@ export default function App() {
         </div>
 
         <div className="topbar-title" style={{ left: matrixCenterX ?? '50%' }}>
-          <div className="topbar-title-main">AI Decision Matrix des modèles chinois</div>
+          <div className="topbar-title-main">AI Decision Matrix des modèles d'IA chinois</div>
           <div className="topbar-title-sub">{perfLabel} vs {X_SHORT_LABEL[cfg.xAxis]}</div>
         </div>
 

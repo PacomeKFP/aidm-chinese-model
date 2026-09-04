@@ -1,5 +1,6 @@
 import type {
-  AdoptionWeights, Config, Dataset, EffortPref, PriceMetric, Quadrant, RawModel, ScaleMode, ScoredModel, Variant,
+  AdoptionWeights, Config, Dataset, EffortPref, PerfMetric, PriceMetric, Quadrant, RawModel, ScaleMode, ScoredModel,
+  Variant,
 } from './types'
 
 /* ------------------------------------------------------------ petits outils */
@@ -130,7 +131,7 @@ export function buildEstimators(models: RawModel[]): Estimators {
 
 export interface PerfResult {
   value: number | null
-  parts: { key: 'intelligence' | 'agentic' | 'coding'; value: number | null; estimated: boolean }[]
+  parts: { key: PerfMetric; value: number | null; estimated: boolean }[]
   estimated: boolean
   excluded: boolean
 }
@@ -398,19 +399,18 @@ export interface QuadrantAnalysis { meaning: string; takeaway: string }
 const QUADRANT_ANALYSIS_ADOPTION: Record<Quadrant, QuadrantAnalysis> = {
   'BEST IN CLASS': {
     meaning: 'Performance de pointe confirmée par un usage massif en production. La théorie (benchmarks) et la pratique (adoption du marché) s’accordent.',
-    takeaway: 'Ce sont les références actuelles. Ils offrent à la fois des résultats de haut niveau et une vraie maturité (documentation, retours d’expérience, intégrations) sur le terrain, ce qui en fait le premier choix pour la production.',
+    takeaway: 'Références actuelles du marché. Ils offrent à la fois des résultats de haut niveau et une vraie maturité (documentation, retours d’expérience, intégrations) sur le terrain, ce qui en fait le premier choix pour la production.',
   },
   'NEXT GEN': {
-    
-    meaning: 'Ce sont les modèles parmi les plus intelligents et performants, mais encore peu présents dans les usages.',
-    takeaway: 'Ce sont des solutions très prometteuses à tester et à des besoins ciblés pour vérifier leur valeur avant de les déployer à plus grande échelle.',
+    meaning: 'Options figurant parmi les plus intelligentes et performantes, mais encore peu présentes dans les usages.',
+    takeaway: 'Solutions très prometteuses à tester sur des besoins ciblés pour vérifier leur valeur avant de les déployer à plus grande échelle.',
   },
   'SAFE BET': {
-    meaning: 'Ce sont modèles très populaires et fortement adoptés par les utilisateurs et les entreprises, même si leurs capacités restent en retrait face aux meilleurs du marché.',
+    meaning: 'Forte popularité et large adoption par les utilisateurs et les entreprises, même si leurs capacités restent en retrait face aux meilleurs du marché.',
     takeaway: 'Option stable pour faire tourner des systèmes déjà en place sans chercher à obtenir la toute dernière avancée technique.',
   },
-'RISING STAR': {
-    meaning: 'Modèles avec des capacités plus modestes et un niveau d’utilisation encore faible sur le marché.',
+  'RISING STAR': {
+    meaning: 'Capacités plus modestes et niveau d’utilisation encore faible sur le marché.',
     takeaway: 'Malgré des performances et une adoption en retrait, ces modèles peuvent être utiles sous des contraintes très précises (taille réduite, besoin métier spécifique).',
   },
 }
@@ -419,19 +419,19 @@ const QUADRANT_ANALYSIS_ADOPTION: Record<Quadrant, QuadrantAnalysis> = {
  * et mêmes contraintes d'écriture que la vue Adoption ci-dessus. */
 const QUADRANT_ANALYSIS_PRICE: Record<Quadrant, QuadrantAnalysis> = {
   'BEST IN CLASS': {
-    meaning: 'Les performances de ces modeles sont tres élevées tout en affichant un cout abordable',
-    takeaway: 'Le meilleur ratio entre coût et performance. C’est le choix à privilégier pour des taches complexes sans faire exploser les dépenses d’inférence.',
+    meaning: 'Niveau de performance faisant partie des plus élevées à travers le panel étudié tout en offrant un coût abordable.',
+    takeaway: 'Le meilleur ratio entre coût et performance. C’est le choix à privilégier pour des tâches complexes sans faire exploser les dépenses d’inférence.',
   },
   'NEXT GEN': {
-    meaning: 'La performance des ces modèle fait partie  des plus élevées à travers le panel étudié, cependant les coûts de ces derniers restent encore peu abordables.',
+    meaning: 'Performances faisant partie des plus élevées à travers le panel étudié, cependant les coûts de ces modèles restent encore peu abordables.',
     takeaway: 'À réserver aux processus critiques où la précision et l’absence d’erreur sont plus importantes que le coût de chaque requête.',
   },
   'SAFE BET': {
-    meaning: 'Modèles économiques à l’usage, conçus pour des tâches courantes qui ne demandent pas un haut niveau de raisonnement.',
+    meaning: 'Profil économique à l’usage, conçu pour des tâches courantes qui ne demandent pas un haut niveau de raisonnement.',
     takeaway: 'Parfait pour traiter de grands volumes de données (tri de documents, extraction de texte simple) avec un budget très serré.',
   },
   'RISING STAR': {
-    meaning: 'Modèles dont le coût d’usage reste élevé au vu des capacités mesurées face aux alternatives.',
+    meaning: 'Coût d’usage restant élevé au vu des capacités mesurées face aux alternatives.',
     takeaway: 'Peu avantageux sur les critères de prix et de performance. Utile uniquement si le modèle apporte un avantage externe majeur (hébergement dédié, licence spécifique).',
   },
 }

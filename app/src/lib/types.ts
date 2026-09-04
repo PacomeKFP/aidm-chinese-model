@@ -9,6 +9,10 @@ export interface Variant {
   intelligence: Nullable<number>
   agentic: Nullable<number>
   coding: Nullable<number>
+  /* indice propriétaire, fourni par un CSV externe (pas produit par le pipeline AIDM) — voir
+   * aidm/scripts/inject_aib_enterprise_index.py. Même valeur sur toutes les variantes d'un
+   * modèle (pas de détail par effort de raisonnement dans la source). */
+  aib_enterprise: Nullable<number>
   math: Nullable<number>
   gpqa: Nullable<number>
   hle: Nullable<number>
@@ -106,7 +110,7 @@ export interface Dataset {
 
 export type EffortPref = 'max' | 'xhigh' | 'high' | 'medium' | 'low' | 'none' | 'best'
 
-export type PerfMetric = 'intelligence' | 'agentic' | 'coding'
+export type PerfMetric = 'intelligence' | 'agentic' | 'coding' | 'aib_enterprise'
 
 export type MissingStrategy = 'renormalize' | 'estimate' | 'zero' | 'exclude'
 
@@ -173,7 +177,7 @@ export interface ScoredModel {
   variantExact: boolean
   /* performance */
   perfRaw: number | null
-  perfParts: { key: 'intelligence' | 'agentic' | 'coding'; value: number | null; estimated: boolean }[]
+  perfParts: { key: PerfMetric; value: number | null; estimated: boolean }[]
   perfEstimated: boolean
   perf: number | null // 0..100 après échelle
   /* adoption */
