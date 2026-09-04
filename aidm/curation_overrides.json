@@ -43,7 +43,7 @@
     "qwen3-6",
     "qwen3-6-27b",
     "qwen3-6-plus",
-    "qwen3-7",
+    "qwen3-8",
     "step-3-7-flash"
   ],
   "always_exclude": []
