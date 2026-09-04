@@ -66,12 +66,12 @@ function Spark({ series, color }: { series: { w: string; t: number; share: numbe
 // l'affichage, pour ne pas toucher au filtrage/à la légende qui utilisent le nom du dataset.
 const CREATOR_DISPLAY_NAME: Record<string, string> = { Kimi: 'Moonshot AI (Kimi)' }
 
-// la description d'un quadrant change de sens selon l'axe horizontal actif : en vue prix,
+// la description d'un quadrant change de sens selon l'axe horizontal actif : en vue coût,
 // être « à droite » signifie bon marché, pas fortement adopté.
 const QUADRANT_DESC_PRICE: Record<string, string> = {
-  'BEST IN CLASS': 'Modèles leaders : performance de pointe à un prix maîtrisé. Le choix par défaut pour un déploiement de production.',
-  'NEXT GEN': 'Nouvelle génération : performance de premier plan, mais encore vendue à prix élevé. Fort potentiel si le prix baisse.',
-  'SAFE BET': 'Prix maîtrisé mais performance en retrait : option économique pour les usages standards.',
+  'BEST IN CLASS': 'Modèles leaders : performance de pointe à un coût maîtrisé. Le choix par défaut pour un déploiement de production.',
+  'NEXT GEN': 'Nouvelle génération : performance de premier plan, mais encore vendue à un coût élevé. Fort potentiel si le coût baisse.',
+  'SAFE BET': 'Coût maîtrisé mais performance en retrait : option économique pour les usages standards.',
   'RISING STAR': 'Ni très performant ni bon marché pour l’instant : trajectoire à suivre avant tout engagement.',
 }
 
@@ -115,7 +115,7 @@ export default function Drawer({
             <div className="eyebrow" style={{ marginBottom: 10 }}>Position dans la matrice</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 11 }}>
               <Meter label={`Performance : ${perfLabel}`} value={m.perf} color="#004E98" />
-              <Meter label={`${cfg.xAxis === 'price' ? 'Prix' : 'Adoption'} : ${am.label}`} value={m.adopt} color="#049DD9" />
+              <Meter label={`${cfg.xAxis === 'price' ? 'Coût' : 'Adoption'} : ${am.label}`} value={m.adopt} color="#049DD9" />
             </div>
             <div className="hint" style={{ marginTop: 9 }}>
               Valeurs normalisées de 0 à 100 sur la sélection courante ({cfg.perfScale}
@@ -162,7 +162,7 @@ export default function Drawer({
             <dl className="kv">
               <dt>Entrée / sortie</dt>
               <dd>{v.price_in == null ? 'n.d.' : '$' + fmtNum(v.price_in, 2)} / {v.price_out == null ? 'n.d.' : '$' + fmtNum(v.price_out, 2)}</dd>
-              <dt>Prix composite (3:1) <Help text="Prix par million de tokens, mélange dans lequel, 3/4 sont des tokens d'entrée et 1/4 des tokens de sortie" /> </dt><dd>{v.price_blended == null ? 'n.d.' : '$' + fmtNum(v.price_blended, 2) + ' /Mtok'}</dd>
+              <dt>Coût composite (3:1) <Help text="Coût par million de tokens, mélange dans lequel, 3/4 sont des tokens d'entrée et 1/4 des tokens de sortie" /> </dt><dd>{v.price_blended == null ? 'n.d.' : '$' + fmtNum(v.price_blended, 2) + ' /Mtok'}</dd>
               <dt>Coût par tâche <Help text="Coût mesuré sur l'ensemble des tâches utilisées pour l'évaluation des modèles sur Artificial Analysis: entrée, sortie et appels d’outils inclus." /> </dt><dd>{v.cost_per_task == null ? 'n.d.' : '$' + fmtNum(v.cost_per_task, 2)}</dd>
               <dt>Coût moyen par requête <Help text="Moyenne des coûts des requettes API telles que rapportées par OpenRouter" /></dt>
               <dd>{m.raw.or.cost_per_request == null ? 'n.d.' : '$' + fmtNum(m.raw.or.cost_per_request, 3)}</dd>

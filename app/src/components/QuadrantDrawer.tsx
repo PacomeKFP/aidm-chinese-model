@@ -6,7 +6,7 @@ import { Icon } from './ui'
 /** Fenêtre d'analyse ouverte au clic sur un cadran, même gabarit visuel que la fiche modèle
  * (double-clic sur un point) : c'est un point d'entrée vers une lecture courte et actionnable
  * du cadran, pas un tableau de chiffres — les statistiques (compte, %) restent sur la tuile.
- * Une analyse différente par abscisse active (adoption/prix) : le sens d'un cadran change avec
+ * Une analyse différente par abscisse active (adoption/coût) : le sens d'un cadran change avec
  * ce qui est représenté en abscisse, voir QUADRANT_ANALYSIS dans metrics.ts. */
 export default function QuadrantDrawer({
   quadrant, models, xAxis, onClose,

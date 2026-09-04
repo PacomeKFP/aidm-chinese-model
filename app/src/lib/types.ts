@@ -146,13 +146,13 @@ export interface Config {
   perfMetric: PerfMetric
   missing: MissingStrategy
   perfScale: ScaleMode
-  /* axe horizontal : adoption ou prix */
+  /* axe horizontal : adoption ou coût */
   xAxis: XAxisMode
   /* adoption : composite uniquement (volume OpenRouter total + téléchargements), sur
    * toute la période disponible — plus de fenêtre ni de métrique alternative à choisir. */
   adoptionWeights: AdoptionWeights
   adoptionScale: ScaleMode
-  /* prix */
+  /* coût */
   priceMetric: PriceMetric
   priceScale: ScaleMode
   customPrice: CustomPriceMix

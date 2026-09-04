@@ -54,14 +54,14 @@ const EFFORT_OPTIONS: PickerOption<EffortPref>[] = [
 ]
 
 const PRICE_OPTIONS: PickerOption<PriceMetric>[] = [
-  { v: 'blended', l: 'Prix composite (3:1)', hint: PRICE_LABELS.blended.hint },
+  { v: 'blended', l: 'Coût composite (3:1)', hint: PRICE_LABELS.blended.hint },
   { v: 'task', l: 'Coût par tâche', hint: PRICE_LABELS.task.hint },
 ]
 
 const BUBBLE_OPTIONS: PickerOption<Config['bubbleSize']>[] = [
   { v: 'none', l: 'Taille uniforme', hint: 'Tous les points ont le même diamètre. La lecture des positions est la plus nette.' },
   { v: 'tokens', l: 'Volume de tokens', hint: 'Le diamètre suit le volume total de tokens traités par ce modèle depuis le début des données OpenRouter, en échelle logarithmique.' },
-  { v: 'price', l: 'Prix', hint: 'Le diamètre suit le prix composite 3 pour 1. Les grosses bulles sont les modèles chers.' },
+  { v: 'price', l: 'Coût', hint: 'Le diamètre suit le coût composite 3 pour 1. Les grosses bulles sont les modèles chers.' },
 ]
 
 export default function Sidebar({ cfg, set, reset, creators, counts }: Props) {
@@ -127,7 +127,7 @@ export default function Sidebar({ cfg, set, reset, creators, counts }: Props) {
         </>
       )}
 
-      {/* ------------------------------------------------------ adoption / prix */}
+      {/* ------------------------------------------------------ adoption / coût */}
       {cfg.xAxis === 'adoption' ? (
         <Section title="Abscisse : niveau d’adoption" icon="layers">
           <Field label="Pondération des sources" hint={ADOPTION_LABELS.composite.hint}
@@ -145,14 +145,14 @@ export default function Sidebar({ cfg, set, reset, creators, counts }: Props) {
           </Field>
         </Section>
       ) : (
-        <Section title="Abscisse : niveau de prix" icon="layers">
-          <Field label="Métrique de prix" hint={PRICE_LABELS[cfg.priceMetric].hint}>
+        <Section title="Abscisse : niveau de coût" icon="layers">
+          <Field label="Métrique de coût" hint={PRICE_LABELS[cfg.priceMetric].hint}>
             <Picker value={cfg.priceMetric} options={PRICE_OPTIONS} onChange={(v) => set('priceMetric', v)} />
           </Field>
 
           {cfg.priceMetric !== 'task' && (
             <Field label="Mise à l’échelle de l’axe"
-              help="L’échelle logarithmique est recommandée : les prix vont de quelques centimes à plusieurs dizaines de dollars par million de tokens.">
+              help="L’échelle logarithmique est recommandée : les coûts vont de quelques centimes à plusieurs dizaines de dollars par million de tokens.">
               <Seg value={cfg.priceScale} options={SCALES} onChange={(v) => set('priceScale', v)} />
             </Field>
           )}

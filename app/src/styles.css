@@ -122,7 +122,7 @@ button { cursor: pointer; border: none; background: none; }
 
 /* titre de la matrice, dans la barre de navigation : `left` est fixé en JS (App.tsx, mesure du
    centre réel de la matrice remontée par Matrix) pour tomber exactement sur le même axe
-   vertical que le liseré entre quadrants et le milieu de la bascule adoption/prix — .brand et
+   vertical que le liseré entre quadrants et le milieu de la bascule adoption/coût — .brand et
    .topbar-right ne pèsent jamais pareil des deux côtés, un simple `left: 50%` de toute la barre
    ne suffit pas. `50%` reste la valeur de repli avant la première mesure. */
 .topbar-title {
@@ -135,7 +135,7 @@ button { cursor: pointer; border: none; background: none; }
 }
 .topbar-title-sub { font-size: 11px; color: var(--ink-3); letter-spacing: 0.01em; margin-top: 2px; }
 
-/* bascule adoption/prix, au-dessus du graphique plutôt que dans la barre de navigation : les
+/* bascule adoption/coût, au-dessus du graphique plutôt que dans la barre de navigation : les
    deux boutons partagent le même conteneur centré (max-width, margin auto) que .matrix-wrap
    juste en dessous, donc leur séparation tombe déjà à l'aplomb du liseré entre quadrants —
    sans mesure JS du centre réel de la matrice, contrairement à l'ancienne implémentation. */
@@ -169,7 +169,7 @@ button { cursor: pointer; border: none; background: none; }
 
 .topbar-right { display: flex; align-items: center; gap: 12px; }
 
-/* légende, bascule adoption/prix et matrice forment un seul bloc : la bascule doit coller au
+/* légende, bascule adoption/coût et matrice forment un seul bloc : la bascule doit coller au
    bord haut de la matrice, la légende (si affichée) reste au-dessus, hors de ce groupe. */
 .matrix-block { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; min-height: 0; }
 
@@ -496,7 +496,7 @@ input[type='range']::-moz-range-thumb {
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 12px; }
 
 /* colonne de tuiles à côté de la matrice (vue Matrice) : largeur fixe, une tuile par ligne.
-   `margin-top` aligne la première tuile sur la même horizontale que la bascule adoption/prix
+   `margin-top` aligne la première tuile sur la même horizontale que la bascule adoption/coût
    (.matrix-toggle) au lieu du haut de .scroll (où démarre la légende, plus haute) — valeur
    mesurée (hauteur légende + ses marges + marge haute de la bascule), à resynchroniser si l'une
    de ces trois valeurs change. */

@@ -393,9 +393,9 @@ export default function Matrix({
     return out
   }, [nodes, cfg.showLabels, cfg.labelDensity, selected, W, H, badgeSpecs, tAdopt, tPerf])
 
-  // libellés d'axes réduits à l'essentiel : le prix reste le seul cas où la direction doit être
+  // libellés d'axes réduits à l'essentiel : le coût reste le seul cas où la direction doit être
   // précisée, puisqu'elle est contre-intuitive (le moins cher va à droite, pas le plus cher).
-  const xAxisTitle = cfg.xAxis === 'price' ? 'Prix, décroissant vers la droite' : 'Adoption'
+  const xAxisTitle = cfg.xAxis === 'price' ? 'Coût, décroissant vers la droite' : 'Adoption'
 
   // export vectoriel : résolution illisiblement limitée en PNG, alors que le SVG reste net à
   // n'importe quel zoom ou format d'impression, et se réutilise tel quel dans une diapositive
@@ -642,7 +642,7 @@ function Tip({ m, x, y, cfg, perfLabel }: { m: ScoredModel; x: number; y: number
         <dd>{fmtNum(m.variant.coding)}</dd>
         <dt>Variante</dt>
         <dd style={{ fontSize: 10.5 }}>{m.variant.label}</dd>
-        <dt>Prix ($/Mtok 3:1)</dt>
+        <dt>Coût ($/Mtok 3:1)</dt>
         <dd>{v.price_blended == null ? 'n.d.' : '$' + fmtNum(m.variant.price_blended, 2)}</dd>
         {m.raw.or.slug && (<><dt>OpenRouter</dt><dd style={{ fontSize: 10, fontWeight: 500 }}>{m.raw.or.slug}</dd></>)}
       </dl>

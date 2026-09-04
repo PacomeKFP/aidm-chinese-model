@@ -178,14 +178,14 @@ export const ADOPTION_LABELS = {
   },
 } as const
 
-/* ------------------------------------------------------------------ score prix */
+/* ------------------------------------------------------------------ score coût */
 
 export const PRICE_LABELS: Record<PriceMetric, { label: string; unit: string; hint: string; source: string }> = {
   blended: {
-    label: 'Prix composite (3:1)',
+    label: 'Coût composite (3:1)',
     unit: '$/M tok',
     source: 'Artificial Analysis',
-    hint: 'Prix par million de tokens, mélange dans lequel, 3/4 sont des tokens d\'entrée et 1/4 des tokens de sortie',
+    hint: 'Coût par million de tokens, mélange dans lequel, 3/4 sont des tokens d\'entrée et 1/4 des tokens de sortie',
   },
   task: {
     label: 'Coût par tâche',
@@ -194,14 +194,14 @@ export const PRICE_LABELS: Record<PriceMetric, { label: string; unit: string; hi
     hint: "Coût mesuré sur l'ensemble des tâches utilisées pour l'évaluation des modèles sur Artificial Analysis: entrée, sortie et appels d’outils inclus.",
   },
   // custom: {
-  //   label: 'Prix personnalisé',
+  //   label: 'Coût personnalisé',
   //   unit: '$/M tok',
   //   source: 'calculé, pondérations ci-dessous',
-  //   hint: 'Recompose un prix par million de tokens à partir de vos propres pondérations entre entrée, sortie et cache, réglées ci-dessous. Si une composante n’est pas publiée pour un modèle, elle sort du calcul et les autres se répartissent son poids.',
+  //   hint: 'Recompose un coût par million de tokens à partir de vos propres pondérations entre entrée, sortie et cache, réglées ci-dessous. Si une composante n’est pas publiée pour un modèle, elle sort du calcul et les autres se répartissent son poids.',
   // },
 }
 
-/** Prix brut d'une variante selon la métrique choisie, ou null si la donnée nécessaire manque. */
+/** Coût brut d'une variante selon la métrique choisie, ou null si la donnée nécessaire manque. */
 export function priceValue(v: Variant, cfg: Config): number | null {
   if (cfg.priceMetric === 'blended') return v.price_blended
   if (cfg.priceMetric === 'task') return v.cost_per_task
@@ -220,13 +220,13 @@ export function priceValue(v: Variant, cfg: Config): number | null {
   return available.reduce((s, [w, val]) => s + (w / totalWeight) * val, 0)
 }
 
-/** Méta-données de l'axe horizontal actif (adoption ou prix), point d'entrée unique pour
+/** Méta-données de l'axe horizontal actif (adoption ou coût), point d'entrée unique pour
  * l'UI : évite de disperser le `if (cfg.xAxis === 'price')` dans chaque composant. */
 export function xAxisMeta(cfg: Config): { label: string; unit: string; hint: string; source: string } {
   return cfg.xAxis === 'price' ? PRICE_LABELS[cfg.priceMetric] : ADOPTION_LABELS.composite
 }
 
-/** Formate une valeur brute d'axe horizontal (adoption ou prix) selon l'unité de la
+/** Formate une valeur brute d'axe horizontal (adoption ou coût) selon l'unité de la
  * métrique active, un seul point d'entrée pour éviter de dupliquer ce switch un peu
  * partout (tooltip, tableau, fiche détaillée, tuiles de synthèse). */
 export function formatAxisValue(v: number | null, meta: { unit: string }): string {
@@ -415,7 +415,7 @@ const QUADRANT_ANALYSIS_ADOPTION: Record<Quadrant, QuadrantAnalysis> = {
   },
 }
 
-/** Analyse vue Prix (abscisse = prix, inversée : le moins cher va à droite). Même méthodologie
+/** Analyse vue Coût (abscisse = coût, inversée : le moins cher va à droite). Même méthodologie
  * et mêmes contraintes d'écriture que la vue Adoption ci-dessus. */
 const QUADRANT_ANALYSIS_PRICE: Record<Quadrant, QuadrantAnalysis> = {
   'BEST IN CLASS': {
@@ -432,13 +432,13 @@ const QUADRANT_ANALYSIS_PRICE: Record<Quadrant, QuadrantAnalysis> = {
   },
   'RISING STAR': {
     meaning: 'Coût d’usage restant élevé au vu des capacités mesurées face aux alternatives.',
-    takeaway: 'Peu avantageux sur les critères de prix et de performance. Utile uniquement si le modèle apporte un avantage externe majeur (hébergement dédié, licence spécifique).',
+    takeaway: 'Peu avantageux sur les critères de coût et de performance. Utile uniquement si le modèle apporte un avantage externe majeur (hébergement dédié, licence spécifique).',
   },
 }
 
-/** Une analyse par cadran ET par abscisse active (adoption/prix) : le sens d'un cadran change
+/** Une analyse par cadran ET par abscisse active (adoption/coût) : le sens d'un cadran change
  * selon ce qui est représenté en abscisse (ex. "à droite" veut dire adopté en vue Adoption,
- * mais bon marché en vue Prix), donc le texte doit changer avec, pas rester générique. */
+ * mais bon marché en vue Coût), donc le texte doit changer avec, pas rester générique. */
 export const QUADRANT_ANALYSIS: Record<Config['xAxis'], Record<Quadrant, QuadrantAnalysis>> = {
   adoption: QUADRANT_ANALYSIS_ADOPTION,
   price: QUADRANT_ANALYSIS_PRICE,
@@ -529,7 +529,7 @@ export function computeAll(ds: Dataset, cfg: Config, estimators: Estimators): Co
       const hasAnyIndex = variant.intelligence != null || variant.agentic != null || variant.coding != null
       exclusions.push(hasAnyIndex ? `index ${cfg.perfMetric} non publié pour ce modèle` : 'aucun index de performance publié')
     }
-    if (!hasAdoptionSignal) exclusions.push(isPriceAxis ? 'prix indisponible' : 'adoption indisponible')
+    if (!hasAdoptionSignal) exclusions.push(isPriceAxis ? 'coût indisponible' : 'adoption indisponible')
     if (!m.or.matched) exclusions.push('non trouvé sur OpenRouter')
     return { m, variant, exact, p, s, parts, a, exclusions }
   })
@@ -537,10 +537,10 @@ export function computeAll(ds: Dataset, cfg: Config, estimators: Estimators): Co
   const perfScaled = scaleValues(staged.map((x) => x.p.value), cfg.perfScale)
   // adoption : chaque composante est déjà mise à l'échelle (log) et pondérée dans
   // combineComposite ; le blend qui en sort passe ensuite par la même mise à l'échelle d'axe
-  // que le prix (percentile/minmax/log/brut), au choix, pour la position finale sur le graphe.
+  // que le coût (percentile/minmax/log/brut), au choix, pour la position finale sur le graphe.
   const adoptBlend = isPriceAxis ? null : combineComposite(staged.map((x) => x.parts!), cfg.adoptionWeights)
   const adoptScaled = isPriceAxis
-    // le prix s'échelonne normalement (cher -> valeur haute), puis s'inverse : le moins cher
+    // le coût s'échelonne normalement (cher -> valeur haute), puis s'inverse : le moins cher
     // doit se retrouver à droite, pour que BEST IN CLASS désigne vraiment les modèles à la fois
     // performants et bon marché, pas les plus chers.
     ? scaleValues(staged.map((x) => x.a.value), cfg.priceScale).map((v) => (v == null ? null : 100 - v))
