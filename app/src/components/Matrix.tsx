@@ -506,7 +506,7 @@ export default function Matrix({
       </button>
 
       <svg ref={svgRef} className="matrix-svg" viewBox={`0 0 ${W} ${H}`} role="img"
-        aria-label="AI Decision Matrix des modèles chinois">
+        aria-label="AI Decision Matrix des modèles d'IA chinois">
         <defs>
           <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5"
             orient="auto-start-reverse">

@@ -10,7 +10,7 @@ import QuadrantDrawer from './components/QuadrantDrawer'
 import { Icon } from './components/ui'
 
 const PERF_LABELS: Record<Config['perfMetric'], string> = {
-  aib_enterprise: 'Indice d’entreprise AIB',
+  aib_enterprise: 'Indice d’entreprise AI Builders Research',
   intelligence: 'Indice d’intelligence',
   agentic: 'Indice agentique',
   coding: 'Indice de code',

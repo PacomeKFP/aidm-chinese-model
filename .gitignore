@@ -18,3 +18,4 @@ aidm/raw/https___openrouter.ai_ingest*
 
 # mémoire de projet locale (décisions, journal de travail) : pas un livrable, jamais commitée
 memory/
+aidm/raw/

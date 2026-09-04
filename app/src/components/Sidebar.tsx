@@ -26,8 +26,8 @@ const SCALES: { v: Config['perfScale']; l: string; hint: string }[] = [
 
 const PERF_OPTIONS: PickerOption<PerfMetric>[] = [
   {
-    v: 'aib_enterprise', l: 'Indice d’entreprise AIB',
-    hint: 'Indice propriétaire combinant plusieurs benchmarks de référence, avec une pondération recentrée sur les usages et besoins des entreprises. Il vise à fournir une mesure plus représentative de la performance opérationnelle des modèles en contexte professionnel que les indices généralistes.',
+    v: 'aib_enterprise', l: 'Indice d’entreprise AI Builders Research',
+    hint: 'Indice propriétaire combinant plusieurs benchmarks de référence, avec une pondération recentrée sur les usages et besoins des entreprises.',
   },
   {
     v: 'intelligence', l: 'Indice d’intelligence',
@@ -162,12 +162,12 @@ export default function Sidebar({ cfg, set, reset, creators, counts }: Props) {
       {/* ------------------------------------------------------ performance */}
       <Section title="Ordonnée : Performance" icon="trend">
         <Field label="Index de performance"
-          help="Les indices Artificial Analysis sont des agrégats de plusieurs benchmarks.">
+          help="">
           <Picker value={cfg.perfMetric} options={PERF_OPTIONS} onChange={(v) => set('perfMetric', v)} />
         </Field>
 
         <Field label="Niveau d’effort de raisonnement"
-          help="Artificial Analysis mesure plusieurs variantes (configuration de raisonnement) par modèle. Ce sélecteur permet de choisir la variante à considérer ; si le niveau exact n’existe pas, la variante la plus proche est utilisée.">
+          help="Les benchmarks évaluent plusieurs variantes (configuration de raisonnement) par modèle. Ce sélecteur permet de choisir la variante à considérer ; si le niveau exact n’existe pas, la variante la plus proche est utilisée.">
           <Picker value={cfg.effort} options={EFFORT_OPTIONS} onChange={(v) => set('effort', v)} />
         </Field>
 
