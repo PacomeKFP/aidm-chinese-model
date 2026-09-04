@@ -19,6 +19,20 @@ FULL_PATH = os.path.join(HERE, '..', 'out', 'aidm_dataset_full.json')
 CURATED_PATH = os.path.join(HERE, '..', 'out', 'aidm_dataset.json')
 APP_PATH = os.path.join(ROOT, 'app', 'public', 'data', 'aidm_dataset.json')
 
+# Estimations manuelles, pour les modèles absents du CSV source mais dont une majorité des
+# composantes de la formule ont pu être retrouvées ailleurs (poids : GDPval 20.5%, τ³-Banking
+# 20.5%, Terminal-Bench v2.1 2.5%, SciCode 2.5%, AA-LCR 15%, Omniscience index 15%, HLE 8%,
+# GPQA Diamond 8%, CritPt 8%). Appliquées par id (pas par nom, pour éviter toute ambiguïté),
+# APRÈS l'appariement CSV — n'écrasent jamais une valeur déjà trouvée dans le CSV source.
+MANUAL_ESTIMATES = {
+    # DeepSeek V3.2 (Reasoning), sortie 2025-12-01 : 8 composantes sur 9 retrouvées (tout sauf
+    # τ³-Banking, 20.5% du poids). Somme pondérée sur les 79.5% disponibles = 22.06,
+    # renormalisée sur 100% (en supposant τ³-Banking dans la même tendance que le reste) =
+    # 22.06 / 0.795 ≈ 27.75. Estimation, pas une valeur mesurée — confirmé avec l'utilisateur
+    # le 2026-09-04 avant application.
+    'deepseek-v3-2': 27.75,
+}
+
 
 def norm(s):
     return re.sub(r'[^a-z0-9]+', '', (s or '').lower())
@@ -36,16 +50,22 @@ def load_csv_index(csv_path):
 
 
 def inject(dataset, idx):
-    matched, missing = [], []
+    matched, missing, estimated = [], [], []
     for m in dataset['models']:
         val = idx.get(norm(m['name']))
+        source = 'csv'
+        if val is None and m['id'] in MANUAL_ESTIMATES:
+            val = MANUAL_ESTIMATES[m['id']]
+            source = 'estimate'
         if val is None:
             missing.append((m['id'], m['name'], m['creator']))
             continue
         for v in m['variants']:
             v['aib_enterprise'] = val
         matched.append(m['id'])
-    return matched, missing
+        if source == 'estimate':
+            estimated.append((m['id'], m['name']))
+    return matched, missing, estimated
 
 
 def main():
@@ -56,10 +76,14 @@ def main():
     for label, path in [('full', FULL_PATH), ('curated', CURATED_PATH)]:
         with open(path, encoding='utf-8') as f:
             dataset = json.load(f)
-        matched, missing = inject(dataset, idx)
+        matched, missing, estimated = inject(dataset, idx)
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(dataset, f, ensure_ascii=False)
-        print(f'[{label}] {len(matched)} modèle(s) apparié(s), {len(missing)} sans index')
+        print(f'[{label}] {len(matched)} modèle(s) apparié(s) ({len(estimated)} estimé(s)), {len(missing)} sans index')
+        if estimated:
+            print('  Estimations manuelles appliquées :')
+            for mid, name in estimated:
+                print(f'    {mid} | {name} | {MANUAL_ESTIMATES[mid]}')
         if label == 'curated' and missing:
             print('  Modèles du panel curé SANS AIB Enterprise Index :')
             for mid, name, creator in missing:
