@@ -1,0 +1,1113 @@
+﻿editeur;hf_repo;type;pipeline;cree_le;params_B;sur_AA;nom_AA;downloads_30j;cle_modele
+Alibaba;Qwen/Qwen-7B;modèle (instruct/chat/thinking);text-generation;2023-08-03;7.7;non;;72463;qwen 7b
+Alibaba;Qwen/Qwen-7B-Chat;modèle (instruct/chat/thinking);text-generation;2023-08-03;7.7;non;;47791;qwen 7b
+Alibaba;Qwen/Qwen-VL;modèle (instruct/chat/thinking);text-generation;2023-08-18;;non;;7101;qwen vl
+Alibaba;Qwen/Qwen-VL-Chat;modèle (instruct/chat/thinking);text-generation;2023-08-20;;non;;15984;qwen vl
+Alibaba;Qwen/Qwen-7B-Chat-Int4;format (quantif/BF16);text-generation;2023-08-20;7.7;non;;409;qwen 7b int4
+Alibaba;Qwen/Qwen-VL-Chat-Int4;format (quantif/BF16);text-generation;2023-08-31;9.7;non;;429;qwen vl int4
+Alibaba;Qwen/Qwen-14B-Chat;modèle (instruct/chat/thinking);text-generation;2023-09-24;14.2;oui;Qwen Chat 14B;4394;qwen 14b
+Alibaba;Qwen/Qwen-14B;modèle (instruct/chat/thinking);text-generation;2023-09-24;14.2;oui;Qwen Chat 14B;2690;qwen 14b
+Alibaba;Qwen/Qwen-14B-Chat-Int4;format (quantif/BF16);text-generation;2023-09-24;14.2;non;;378;qwen 14b int4
+Alibaba;Qwen/Qwen-7B-Chat-Int8;format (quantif/BF16);text-generation;2023-10-11;7.7;non;;228;qwen 7b int8
+Alibaba;Qwen/Qwen-14B-Chat-Int8;format (quantif/BF16);text-generation;2023-10-12;14.2;non;;253;qwen 14b int8
+Alibaba;Qwen/Qwen-72B;modèle (instruct/chat/thinking);text-generation;2023-11-26;72.3;oui;Qwen Chat 72B;667233;qwen 72b
+Alibaba;Qwen/Qwen-72B-Chat;modèle (instruct/chat/thinking);text-generation;2023-11-29;72.3;oui;Qwen Chat 72B;809;qwen 72b
+Alibaba;Qwen/Qwen-72B-Chat-Int4;format (quantif/BF16);text-generation;2023-11-30;72.3;non;;246;qwen 72b int4
+Alibaba;Qwen/Qwen-72B-Chat-Int8;format (quantif/BF16);text-generation;2023-11-30;72.3;non;;219;qwen 72b int8
+Alibaba;Qwen/Qwen-Audio-Chat;modèle (instruct/chat/thinking);text-generation;2023-11-30;8.4;non;;1414;qwen audio
+Alibaba;Qwen/Qwen-1_8B;modèle (instruct/chat/thinking);text-generation;2023-11-30;1.8;non;;1778;qwen 1 8b
+Alibaba;Qwen/Qwen-1_8B-Chat-Int4;format (quantif/BF16);text-generation;2023-11-30;1.8;non;;382;qwen 1 8b int4
+Alibaba;Qwen/Qwen-Audio;modèle (instruct/chat/thinking);text-generation;2023-11-30;8.4;non;;955;qwen audio
+Alibaba;Qwen/Qwen-1_8B-Chat-Int8;format (quantif/BF16);text-generation;2023-11-30;1.8;non;;327;qwen 1 8b int8
+Alibaba;Qwen/Qwen1.5-1.8B;modèle (instruct/chat/thinking);text-generation;2024-01-22;1.8;non;;12915;qwen1p5 1p8b
+Alibaba;Qwen/Qwen1.5-0.5B;modèle (instruct/chat/thinking);text-generation;2024-01-22;0.6;non;;38626;qwen1p5 0p5b
+Alibaba;Qwen/Qwen1.5-7B;modèle (instruct/chat/thinking);text-generation;2024-01-22;7.7;non;;72302;qwen1p5 7b
+Alibaba;Qwen/Qwen1.5-14B;modèle (instruct/chat/thinking);text-generation;2024-01-22;14.2;non;;9791;qwen1p5 14b
+Alibaba;Qwen/Qwen1.5-4B;modèle (instruct/chat/thinking);text-generation;2024-01-22;4.0;non;;10634;qwen1p5 4b
+Alibaba;Qwen/Qwen1.5-72B;modèle (instruct/chat/thinking);text-generation;2024-01-23;72.3;non;;11192;qwen1p5 72b
+Alibaba;Qwen/Qwen1.5-1.8B-Chat;modèle (instruct/chat/thinking);text-generation;2024-01-30;1.8;non;;164836;qwen1p5 1p8b
+Alibaba;Qwen/Qwen1.5-4B-Chat;modèle (instruct/chat/thinking);text-generation;2024-01-30;4.0;non;;17199;qwen1p5 4b
+Alibaba;Qwen/Qwen1.5-7B-Chat;modèle (instruct/chat/thinking);text-generation;2024-01-30;7.7;non;;13242;qwen1p5 7b
+Alibaba;Qwen/Qwen1.5-14B-Chat;modèle (instruct/chat/thinking);text-generation;2024-01-30;14.2;non;;12619;qwen1p5 14b
+Alibaba;Qwen/Qwen1.5-72B-Chat;modèle (instruct/chat/thinking);text-generation;2024-01-30;72.3;non;;10576;qwen1p5 72b
+Alibaba;Qwen/Qwen1.5-0.5B-Chat;modèle (instruct/chat/thinking);text-generation;2024-01-31;0.6;non;;64849;qwen1p5 0p5b
+Alibaba;Qwen/Qwen1.5-0.5B-Chat-GGUF;format (quantif/BF16);text-generation;2024-02-03;;non;;9833;qwen1p5 0p5b gguf
+Alibaba;Qwen/Qwen1.5-4B-Chat-AWQ;format (quantif/BF16);text-generation;2024-02-03;4.0;non;;449;qwen1p5 4b awq
+Alibaba;Qwen/Qwen1.5-0.5B-Chat-AWQ;format (quantif/BF16);text-generation;2024-02-03;0.6;non;;153;qwen1p5 0p5b awq
+Alibaba;Qwen/Qwen1.5-7B-Chat-GGUF;format (quantif/BF16);text-generation;2024-02-03;;non;;1164;qwen1p5 7b gguf
+Alibaba;Qwen/Qwen1.5-72B-Chat-AWQ;format (quantif/BF16);text-generation;2024-02-03;72.3;non;;189;qwen1p5 72b awq
+Alibaba;Qwen/Qwen1.5-7B-Chat-AWQ;format (quantif/BF16);text-generation;2024-02-03;7.7;non;;295;qwen1p5 7b awq
+Alibaba;Qwen/Qwen1.5-72B-Chat-GGUF;format (quantif/BF16);text-generation;2024-02-03;;non;;242;qwen1p5 72b gguf
+Alibaba;Qwen/Qwen1.5-1.8B-Chat-GGUF;format (quantif/BF16);text-generation;2024-02-03;;non;;2219;qwen1p5 1p8b gguf
+Alibaba;Qwen/Qwen1.5-14B-Chat-AWQ;format (quantif/BF16);text-generation;2024-02-03;14.2;non;;293;qwen1p5 14b awq
+Alibaba;Qwen/Qwen1.5-1.8B-Chat-AWQ;format (quantif/BF16);text-generation;2024-02-03;1.8;non;;156;qwen1p5 1p8b awq
+Alibaba;Qwen/Qwen1.5-14B-Chat-GGUF;format (quantif/BF16);text-generation;2024-02-03;;non;;621;qwen1p5 14b gguf
+Alibaba;Qwen/Qwen1.5-4B-Chat-GGUF;format (quantif/BF16);text-generation;2024-02-03;;non;;842;qwen1p5 4b gguf
+Alibaba;Qwen/Qwen1.5-7B-Chat-GPTQ-Int8;format (quantif/BF16);text-generation;2024-02-04;7.7;non;;135;qwen1p5 7b gptq int8
+Alibaba;Qwen/Qwen1.5-14B-Chat-GPTQ-Int4;format (quantif/BF16);text-generation;2024-02-04;14.6;non;;184;qwen1p5 14b gptq int4
+Alibaba;Qwen/Qwen1.5-7B-Chat-GPTQ-Int4;format (quantif/BF16);text-generation;2024-02-04;7.7;non;;456;qwen1p5 7b gptq int4
+Alibaba;Qwen/Qwen1.5-4B-Chat-GPTQ-Int4;format (quantif/BF16);text-generation;2024-02-04;4.0;non;;1740;qwen1p5 4b gptq int4
+Alibaba;Qwen/Qwen1.5-0.5B-Chat-GPTQ-Int8;format (quantif/BF16);text-generation;2024-02-04;0.5;non;;173;qwen1p5 0p5b gptq int8
+Alibaba;Qwen/Qwen1.5-14B-Chat-GPTQ-Int8;format (quantif/BF16);text-generation;2024-02-04;14.6;non;;126;qwen1p5 14b gptq int8
+Alibaba;Qwen/Qwen1.5-4B-Chat-GPTQ-Int8;format (quantif/BF16);text-generation;2024-02-04;4.0;non;;140;qwen1p5 4b gptq int8
+Alibaba;Qwen/Qwen1.5-1.8B-Chat-GPTQ-Int8;format (quantif/BF16);text-generation;2024-02-04;1.8;non;;143;qwen1p5 1p8b gptq int8
+Alibaba;Qwen/Qwen1.5-0.5B-Chat-GPTQ-Int4;format (quantif/BF16);text-generation;2024-02-04;0.5;non;;939;qwen1p5 0p5b gptq int4
+Alibaba;Qwen/Qwen1.5-72B-Chat-GPTQ-Int8;format (quantif/BF16);text-generation;2024-02-04;72.3;non;;123;qwen1p5 72b gptq int8
+Alibaba;Qwen/Qwen1.5-72B-Chat-GPTQ-Int4;format (quantif/BF16);text-generation;2024-02-04;72.3;non;;3223;qwen1p5 72b gptq int4
+Alibaba;Qwen/Qwen1.5-1.8B-Chat-GPTQ-Int4;format (quantif/BF16);text-generation;2024-02-04;1.8;non;;710;qwen1p5 1p8b gptq int4
+Alibaba;Qwen/Qwen1.5-MoE-A2.7B;modèle (instruct/chat/thinking);text-generation;2024-02-29;14.3;non;;145038;qwen1p5 moe a2p7b
+Alibaba;Qwen/Qwen1.5-MoE-A2.7B-Chat;modèle (instruct/chat/thinking);text-generation;2024-03-14;14.3;non;;24372;qwen1p5 moe a2p7b
+Alibaba;Qwen/Qwen1.5-MoE-A2.7B-Chat-GPTQ-Int4;format (quantif/BF16);text-generation;2024-03-20;14.3;non;;1172;qwen1p5 moe a2p7b gptq int4
+Alibaba;Qwen/Qwen1.5-32B;modèle (instruct/chat/thinking);text-generation;2024-04-01;32.5;non;;10504;qwen1p5 32b
+Alibaba;Qwen/Qwen1.5-32B-Chat-GPTQ-Int4;format (quantif/BF16);text-generation;2024-04-01;32.8;non;;3179;qwen1p5 32b gptq int4
+Alibaba;Qwen/Qwen1.5-32B-Chat;modèle (instruct/chat/thinking);text-generation;2024-04-03;32.5;non;;15928;qwen1p5 32b
+Alibaba;Qwen/Qwen1.5-32B-Chat-GGUF;format (quantif/BF16);text-generation;2024-04-04;;non;;760;qwen1p5 32b gguf
+Alibaba;Qwen/Qwen1.5-32B-Chat-AWQ;format (quantif/BF16);text-generation;2024-04-04;32.5;non;;153;qwen1p5 32b awq
+Alibaba;Qwen/CodeQwen1.5-7B;modèle (instruct/chat/thinking);text-generation;2024-04-15;7.3;non;;1120;codeqwen1p5 7b
+Alibaba;Qwen/CodeQwen1.5-7B-Chat;modèle (instruct/chat/thinking);text-generation;2024-04-15;7.3;non;;4663;codeqwen1p5 7b
+Alibaba;Qwen/CodeQwen1.5-7B-Chat-AWQ;format (quantif/BF16);text-generation;2024-04-15;7.3;non;;163;codeqwen1p5 7b awq
+Alibaba;Qwen/CodeQwen1.5-7B-Chat-GGUF;format (quantif/BF16);text-generation;2024-04-15;;non;;1193;codeqwen1p5 7b gguf
+Alibaba;Qwen/CodeQwen1.5-7B-AWQ;format (quantif/BF16);text-generation;2024-04-21;7.3;non;;254;codeqwen1p5 7b awq
+Alibaba;Qwen/Qwen1.5-110B-Chat;modèle (instruct/chat/thinking);text-generation;2024-04-25;111.2;oui;Qwen1.5 Chat 110B;2307;qwen1p5 110b
+Alibaba;Qwen/Qwen1.5-110B;modèle (instruct/chat/thinking);text-generation;2024-04-25;111.2;oui;Qwen1.5 Chat 110B;1177;qwen1p5 110b
+Alibaba;Qwen/Qwen1.5-110B-Chat-GPTQ-Int4;format (quantif/BF16);text-generation;2024-04-26;111.2;non;;134;qwen1p5 110b gptq int4
+Alibaba;Qwen/Qwen1.5-110B-Chat-AWQ;format (quantif/BF16);text-generation;2024-04-27;111.2;non;;120;qwen1p5 110b awq
+Alibaba;Qwen/Qwen1.5-110B-Chat-GGUF;format (quantif/BF16);text-generation;2024-04-28;;non;;82;qwen1p5 110b gguf
+Alibaba;Qwen/Qwen2-72B;modèle (instruct/chat/thinking);text-generation;2024-05-22;72.7;oui;Qwen2 Instruct 72B;27681;qwen2 72b
+Alibaba;Qwen/Qwen2-57B-A14B;modèle (instruct/chat/thinking);text-generation;2024-05-22;57.4;non;;11107;qwen2 57b a14b
+Alibaba;Qwen/Qwen2-72B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-05-28;72.7;oui;Qwen2 Instruct 72B;23124;qwen2 72b
+Alibaba;Qwen/Qwen2-1.5B;modèle (instruct/chat/thinking);text-generation;2024-05-31;1.5;non;;127235;qwen2 1p5b
+Alibaba;Qwen/Qwen2-0.5B;modèle (instruct/chat/thinking);text-generation;2024-05-31;0.5;non;;312305;qwen2 0p5b
+Alibaba;Qwen/Qwen2-1.5B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-06-03;1.5;non;;451447;qwen2 1p5b
+Alibaba;Qwen/Qwen2-0.5B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-06-03;0.5;non;;284953;qwen2 0p5b
+Alibaba;Qwen/Qwen2-72B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-06-03;73.0;non;;202;qwen2 72b gptq int8
+Alibaba;Qwen/Qwen2-72B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-06-03;73.0;non;;151;qwen2 72b gptq int4
+Alibaba;Qwen/Qwen2-72B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-06-03;73.0;non;;533;qwen2 72b awq
+Alibaba;Qwen/Qwen2-7B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-06-04;7.6;non;;269099;qwen2 7b
+Alibaba;Qwen/Qwen2-57B-A14B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-06-04;57.4;non;;15641;qwen2 57b a14b
+Alibaba;Qwen/Qwen2-7B;modèle (instruct/chat/thinking);text-generation;2024-06-04;7.6;non;;203760;qwen2 7b
+Alibaba;Qwen/Qwen2-0.5B-Instruct-MLX;format (quantif/BF16);text-generation;2024-06-06;0.1;non;;861;qwen2 0p5b mlx
+Alibaba;Qwen/Qwen2-1.5B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-06-06;1.8;non;;140;qwen2 1p5b gptq int8
+Alibaba;Qwen/Qwen2-1.5B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-06-06;1.8;non;;6716;qwen2 1p5b awq
+Alibaba;Qwen/Qwen2-7B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-06-06;7.6;non;;157;qwen2 7b gptq int8
+Alibaba;Qwen/Qwen2-0.5B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-06-06;0.6;non;;259;qwen2 0p5b awq
+Alibaba;Qwen/Qwen2-1.5B-Instruct-MLX;format (quantif/BF16);text-generation;2024-06-06;0.2;non;;177;qwen2 1p5b mlx
+Alibaba;Qwen/Qwen2-1.5B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-06-06;1.8;non;;2937;qwen2 1p5b gptq int4
+Alibaba;Qwen/Qwen2-7B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-06-06;7.6;non;;826;qwen2 7b awq
+Alibaba;Qwen/Qwen2-0.5B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-06-06;0.6;non;;404;qwen2 0p5b gptq int4
+Alibaba;Qwen/Qwen2-0.5B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-06-06;0.6;non;;146;qwen2 0p5b gptq int8
+Alibaba;Qwen/Qwen2-72B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-06-06;;non;;3424;qwen2 72b gguf
+Alibaba;Qwen/Qwen2-7B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-06-06;;non;;4690;qwen2 7b gguf
+Alibaba;Qwen/Qwen2-57B-A14B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-06-06;57.4;non;;279;qwen2 57b a14b gptq int4
+Alibaba;Qwen/Qwen2-7B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-06-06;7.6;non;;445;qwen2 7b gptq int4
+Alibaba;Qwen/Qwen2-0.5B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-06-06;;non;;13480;qwen2 0p5b gguf
+Alibaba;Qwen/Qwen2-1.5B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-06-07;;non;;22107;qwen2 1p5b gguf
+Alibaba;Qwen/Qwen2-57B-A14B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-06-15;;non;;1393;qwen2 57b a14b gguf
+Alibaba;Qwen/Qwen2-Audio-7B;modèle (instruct/chat/thinking);audio-text-to-text;2024-07-16;8.4;non;;25937;qwen2 audio 7b
+Alibaba;Qwen/Qwen2-Audio-7B-Instruct;modèle (instruct/chat/thinking);audio-text-to-text;2024-07-31;8.4;non;;250217;qwen2 audio 7b
+Alibaba;Qwen/Qwen2-Math-7B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-08-08;7.6;non;;635;qwen2 math 7b
+Alibaba;Qwen/Qwen2-Math-7B;modèle (instruct/chat/thinking);text-generation;2024-08-08;7.6;non;;368;qwen2 math 7b
+Alibaba;Qwen/Qwen2-Math-72B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-08-08;72.7;non;;361;qwen2 math 72b
+Alibaba;Qwen/Qwen2-Math-1.5B;modèle (instruct/chat/thinking);text-generation;2024-08-08;1.5;non;;1743;qwen2 math 1p5b
+Alibaba;Qwen/Qwen2-Math-1.5B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-08-08;1.5;non;;508;qwen2 math 1p5b
+Alibaba;Qwen/Qwen2-Math-72B;modèle (instruct/chat/thinking);text-generation;2024-08-08;72.7;non;;186;qwen2 math 72b
+Alibaba;Qwen/Qwen2-VL-2B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2024-08-28;2.2;non;;1201033;qwen2 vl 2b
+Alibaba;Qwen/Qwen2-VL-7B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2024-08-28;8.3;non;;668191;qwen2 vl 7b
+Alibaba;Qwen/Qwen2-VL-2B-Instruct-AWQ;format (quantif/BF16);image-text-to-text;2024-08-29;2.4;non;;52088;qwen2 vl 2b awq
+Alibaba;Qwen/Qwen2-VL-7B-Instruct-AWQ;format (quantif/BF16);image-text-to-text;2024-08-29;8.3;non;;1592934;qwen2 vl 7b awq
+Alibaba;Qwen/Qwen2-VL-7B-Instruct-GPTQ-Int4;format (quantif/BF16);image-text-to-text;2024-08-29;8.3;non;;554;qwen2 vl 7b gptq int4
+Alibaba;Qwen/Qwen2-VL-2B-Instruct-GPTQ-Int8;format (quantif/BF16);image-text-to-text;2024-08-29;2.2;non;;311;qwen2 vl 2b gptq int8
+Alibaba;Qwen/Qwen2-VL-7B-Instruct-GPTQ-Int8;format (quantif/BF16);image-text-to-text;2024-08-29;8.3;non;;393;qwen2 vl 7b gptq int8
+Alibaba;Qwen/Qwen2-VL-2B-Instruct-GPTQ-Int4;format (quantif/BF16);image-text-to-text;2024-08-29;2.2;non;;542;qwen2 vl 2b gptq int4
+Alibaba;Qwen/Qwen2-VL-7B;modèle (instruct/chat/thinking);image-text-to-text;2024-09-05;8.3;non;;990;qwen2 vl 7b
+Alibaba;Qwen/Qwen2-VL-2B;modèle (instruct/chat/thinking);image-text-to-text;2024-09-05;2.2;non;;2364;qwen2 vl 2b
+Alibaba;Qwen/Qwen2.5-0.5B;modèle (instruct/chat/thinking);text-generation;2024-09-15;0.5;non;;1396734;qwen2p5 0p5b
+Alibaba;Qwen/Qwen2.5-1.5B;modèle (instruct/chat/thinking);text-generation;2024-09-15;1.5;non;;663010;qwen2p5 1p5b
+Alibaba;Qwen/Qwen2.5-7B;modèle (instruct/chat/thinking);text-generation;2024-09-15;7.6;non;;781346;qwen2p5 7b
+Alibaba;Qwen/Qwen2.5-14B;modèle (instruct/chat/thinking);text-generation;2024-09-15;14.8;non;;85147;qwen2p5 14b
+Alibaba;Qwen/Qwen2.5-3B;modèle (instruct/chat/thinking);text-generation;2024-09-15;3.1;non;;238611;qwen2p5 3b
+Alibaba;Qwen/Qwen2.5-32B;modèle (instruct/chat/thinking);text-generation;2024-09-15;32.8;oui;Qwen2.5 Instruct 32B;23005;qwen2p5 32b
+Alibaba;Qwen/Qwen2.5-72B;modèle (instruct/chat/thinking);text-generation;2024-09-15;72.7;oui;Qwen2.5 Instruct 72B;11905;qwen2p5 72b
+Alibaba;Qwen/Qwen2.5-0.5B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-09-16;0.5;non;;6431925;qwen2p5 0p5b
+Alibaba;Qwen/Qwen2.5-7B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-09-16;7.6;non;;7497955;qwen2p5 7b
+Alibaba;Qwen/Qwen2.5-Coder-7B;modèle (instruct/chat/thinking);text-generation;2024-09-16;7.6;oui;Qwen2.5 Coder Instruct 7B;341061;qwen2p5 coder 7b
+Alibaba;Qwen/Qwen2.5-Math-1.5B;modèle (instruct/chat/thinking);text-generation;2024-09-16;1.5;non;;235695;qwen2p5 math 1p5b
+Alibaba;Qwen/Qwen2.5-Math-72B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-09-16;72.7;non;;913;qwen2p5 math 72b
+Alibaba;Qwen/Qwen2.5-14B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-09-16;14.8;non;;1146286;qwen2p5 14b
+Alibaba;Qwen/Qwen2.5-Math-1.5B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-09-16;1.5;non;;222317;qwen2p5 math 1p5b
+Alibaba;Qwen/Qwen2.5-72B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-09-16;72.7;oui;Qwen2.5 Instruct 72B;289644;qwen2p5 72b
+Alibaba;Qwen/Qwen2.5-Math-72B;modèle (instruct/chat/thinking);text-generation;2024-09-16;72.7;non;;362;qwen2p5 math 72b
+Alibaba;Qwen/Qwen2.5-Math-7B;modèle (instruct/chat/thinking);text-generation;2024-09-16;7.6;non;;39511;qwen2p5 math 7b
+Alibaba;Qwen/Qwen2.5-1.5B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-09-17;1.5;non;;6154833;qwen2p5 1p5b
+Alibaba;Qwen/Qwen2.5-3B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-09-17;3.1;non;;4339524;qwen2p5 3b
+Alibaba;Qwen/Qwen2.5-Coder-7B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-09-17;7.6;oui;Qwen2.5 Coder Instruct 7B;1636284;qwen2p5 coder 7b
+Alibaba;Qwen/Qwen2.5-3B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-09-17;;non;;205251;qwen2p5 3b gguf
+Alibaba;Qwen/Qwen2.5-14B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-09-17;14.8;non;;1649620;qwen2p5 14b awq
+Alibaba;Qwen/Qwen2.5-72B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-09-17;73.0;non;;546962;qwen2p5 72b awq
+Alibaba;Qwen/Qwen2.5-32B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-09-17;32.8;oui;Qwen2.5 Instruct 32B;1657217;qwen2p5 32b
+Alibaba;Qwen/Qwen2.5-32B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-09-17;32.8;non;;486368;qwen2p5 32b gptq int4
+Alibaba;Qwen/Qwen2.5-32B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-09-17;32.8;non;;1043344;qwen2p5 32b awq
+Alibaba;Qwen/Qwen2.5-1.5B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-09-17;;non;;321410;qwen2p5 1p5b gguf
+Alibaba;Qwen/Qwen2.5-0.5B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-09-17;;non;;260808;qwen2p5 0p5b gguf
+Alibaba;Qwen/Qwen2.5-32B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-09-17;;non;;5917;qwen2p5 32b gguf
+Alibaba;Qwen/Qwen2.5-7B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-09-17;7.6;non;;264862;qwen2p5 7b gptq int4
+Alibaba;Qwen/Qwen2.5-7B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-09-17;7.6;non;;3053;qwen2p5 7b gptq int8
+Alibaba;Qwen/Qwen2.5-72B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-09-17;73.0;non;;682;qwen2p5 72b gptq int8
+Alibaba;Qwen/Qwen2.5-3B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-09-17;3.4;non;;461585;qwen2p5 3b awq
+Alibaba;Qwen/Qwen2.5-7B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-09-17;7.6;non;;2376534;qwen2p5 7b awq
+Alibaba;Qwen/Qwen2.5-7B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-09-17;;non;;164108;qwen2p5 7b gguf
+Alibaba;Qwen/Qwen2.5-72B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-09-17;;non;;3911;qwen2p5 72b gguf
+Alibaba;Qwen/Qwen2.5-0.5B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-09-17;0.5;non;;1102;qwen2p5 0p5b gptq int4
+Alibaba;Qwen/Qwen2.5-0.5B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-09-17;0.5;non;;555;qwen2p5 0p5b gptq int8
+Alibaba;Qwen/Qwen2.5-1.5B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-09-17;1.5;non;;3005;qwen2p5 1p5b gptq int4
+Alibaba;Qwen/Qwen2.5-3B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-09-17;3.1;non;;770;qwen2p5 3b gptq int8
+Alibaba;Qwen/Qwen2.5-32B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-09-17;32.8;non;;3219;qwen2p5 32b gptq int8
+Alibaba;Qwen/Qwen2.5-0.5B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-09-17;0.6;non;;8460;qwen2p5 0p5b awq
+Alibaba;Qwen/Qwen2.5-14B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-09-17;;non;;32969;qwen2p5 14b gguf
+Alibaba;Qwen/Qwen2-VL-72B-Instruct-AWQ;format (quantif/BF16);image-text-to-text;2024-09-17;73.7;non;;516;qwen2 vl 72b awq
+Alibaba;Qwen/Qwen2-VL-72B-Instruct-GPTQ-Int4;format (quantif/BF16);image-text-to-text;2024-09-17;73.7;non;;253;qwen2 vl 72b gptq int4
+Alibaba;Qwen/Qwen2.5-1.5B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-09-17;1.5;non;;609;qwen2p5 1p5b gptq int8
+Alibaba;Qwen/Qwen2.5-3B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-09-17;3.1;non;;2432;qwen2p5 3b gptq int4
+Alibaba;Qwen/Qwen2.5-14B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-09-17;14.8;non;;159793;qwen2p5 14b gptq int4
+Alibaba;Qwen/Qwen2.5-14B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-09-17;14.8;non;;2342;qwen2p5 14b gptq int8
+Alibaba;Qwen/Qwen2.5-72B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-09-17;73.0;non;;6300;qwen2p5 72b gptq int4
+Alibaba;Qwen/Qwen2.5-1.5B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-09-17;1.8;non;;90872;qwen2p5 1p5b awq
+Alibaba;Qwen/Qwen2-VL-72B-Instruct-GPTQ-Int8;format (quantif/BF16);image-text-to-text;2024-09-17;73.7;non;;231;qwen2 vl 72b gptq int8
+Alibaba;Qwen/Qwen2-VL-72B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2024-09-17;73.4;non;;37616;qwen2 vl 72b
+Alibaba;Qwen/Qwen2.5-Coder-7B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-09-18;;non;;315758;qwen2p5 coder 7b gguf
+Alibaba;Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-09-18;;non;;192138;qwen2p5 coder 1p5b gguf
+Alibaba;Qwen/Qwen2.5-Coder-1.5B;modèle (instruct/chat/thinking);text-generation;2024-09-18;1.5;non;;412433;qwen2p5 coder 1p5b
+Alibaba;Qwen/Qwen2.5-Coder-1.5B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-09-18;1.5;non;;470353;qwen2p5 coder 1p5b
+Alibaba;Qwen/Qwen2-7B-Instruct-MLX;format (quantif/BF16);text-generation;2024-09-18;1.2;non;;131;qwen2 7b mlx
+Alibaba;Qwen/Qwen2.5-Math-7B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-09-19;7.6;non;;79728;qwen2p5 math 7b
+Alibaba;Qwen/Qwen2.5-Coder-7B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-09-20;7.6;non;;719;qwen2p5 coder 7b gptq int8
+Alibaba;Qwen/Qwen2.5-Coder-1.5B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-09-20;1.5;non;;493;qwen2p5 coder 1p5b gptq int4
+Alibaba;Qwen/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-09-20;7.6;non;;445619;qwen2p5 coder 7b gptq int4
+Alibaba;Qwen/Qwen2.5-Coder-7B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-09-20;7.6;non;;720245;qwen2p5 coder 7b awq
+Alibaba;Qwen/Qwen2.5-Coder-1.5B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-09-20;1.5;non;;197;qwen2p5 coder 1p5b gptq int8
+Alibaba;Qwen/Qwen2.5-Coder-1.5B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-09-20;1.8;non;;3188;qwen2p5 coder 1p5b awq
+Alibaba;Qwen/Qwen2.5-Coder-3B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-11-06;3.1;non;;505535;qwen2p5 coder 3b
+Alibaba;Qwen/Qwen2.5-Coder-32B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-11-06;32.8;oui;Qwen2.5 Coder Instruct 32B;789201;qwen2p5 coder 32b
+Alibaba;Qwen/Qwen2.5-Coder-14B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-11-06;14.8;non;;1727205;qwen2p5 coder 14b
+Alibaba;Qwen/Qwen2.5-Coder-0.5B-Instruct;modèle (instruct/chat/thinking);text-generation;2024-11-06;0.5;non;;184349;qwen2p5 coder 0p5b
+Alibaba;Qwen/Qwen2.5-Coder-32B;modèle (instruct/chat/thinking);text-generation;2024-11-08;32.8;oui;Qwen2.5 Coder Instruct 32B;1930;qwen2p5 coder 32b
+Alibaba;Qwen/Qwen2.5-Coder-3B;modèle (instruct/chat/thinking);text-generation;2024-11-08;3.1;non;;35912;qwen2p5 coder 3b
+Alibaba;Qwen/Qwen2.5-Coder-14B;modèle (instruct/chat/thinking);text-generation;2024-11-08;14.8;non;;3301;qwen2p5 coder 14b
+Alibaba;Qwen/Qwen2.5-Coder-0.5B;modèle (instruct/chat/thinking);text-generation;2024-11-08;0.5;non;;33939;qwen2p5 coder 0p5b
+Alibaba;Qwen/Qwen2.5-Coder-14B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-11-09;;non;;128112;qwen2p5 coder 14b gguf
+Alibaba;Qwen/Qwen2.5-Coder-14B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-11-09;14.8;non;;364392;qwen2p5 coder 14b awq
+Alibaba;Qwen/Qwen2.5-Coder-3B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-11-09;;non;;100354;qwen2p5 coder 3b gguf
+Alibaba;Qwen/Qwen2.5-Coder-32B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-11-09;32.8;non;;950044;qwen2p5 coder 32b awq
+Alibaba;Qwen/Qwen2.5-Coder-0.5B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-11-09;0.6;non;;233;qwen2p5 coder 0p5b awq
+Alibaba;Qwen/Qwen2.5-Coder-0.5B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-11-09;0.5;non;;208;qwen2p5 coder 0p5b gptq int4
+Alibaba;Qwen/Qwen2.5-Coder-14B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-11-09;14.8;non;;450;qwen2p5 coder 14b gptq int8
+Alibaba;Qwen/Qwen2.5-Coder-32B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-11-09;32.8;non;;776;qwen2p5 coder 32b gptq int8
+Alibaba;Qwen/Qwen2.5-Coder-32B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-11-09;32.8;non;;1398;qwen2p5 coder 32b gptq int4
+Alibaba;Qwen/Qwen2.5-Coder-0.5B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-11-09;0.5;non;;166;qwen2p5 coder 0p5b gptq int8
+Alibaba;Qwen/Qwen2.5-Coder-3B-Instruct-GPTQ-Int8;format (quantif/BF16);text-generation;2024-11-09;3.1;non;;217;qwen2p5 coder 3b gptq int8
+Alibaba;Qwen/Qwen2.5-Coder-32B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-11-09;;non;;33369;qwen2p5 coder 32b gguf
+Alibaba;Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF;format (quantif/BF16);text-generation;2024-11-09;;non;;23169;qwen2p5 coder 0p5b gguf
+Alibaba;Qwen/Qwen2.5-Coder-3B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-11-09;3.1;non;;564;qwen2p5 coder 3b gptq int4
+Alibaba;Qwen/Qwen2.5-Coder-14B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2024-11-09;14.8;non;;19810;qwen2p5 coder 14b gptq int4
+Alibaba;Qwen/Qwen2.5-Coder-3B-Instruct-AWQ;format (quantif/BF16);text-generation;2024-11-09;3.4;non;;3901;qwen2p5 coder 3b awq
+Alibaba;Qwen/QwQ-32B-Preview;modèle (instruct/chat/thinking);text-generation;2024-11-27;32.8;oui;QwQ 32B;11347;qwq 32b preview
+Alibaba;Qwen/Qwen2-VL-72B;modèle (instruct/chat/thinking);image-text-to-text;2024-12-04;73.4;non;;775;qwen2 vl 72b
+Alibaba;Qwen/QVQ-72B-Preview;modèle (instruct/chat/thinking);image-text-to-text;2024-12-24;73.4;non;;908;qvq 72b preview
+Alibaba;Qwen/Qwen2.5-14B-Instruct-1M;modèle (instruct/chat/thinking);text-generation;2025-01-23;14.8;non;;25032;qwen2p5 14b 1m
+Alibaba;Qwen/Qwen2.5-7B-Instruct-1M;modèle (instruct/chat/thinking);text-generation;2025-01-23;7.6;non;;36627;qwen2p5 7b 1m
+Alibaba;Qwen/Qwen2.5-VL-3B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2025-01-26;3.8;non;;2062029;qwen2p5 vl 3b
+Alibaba;Qwen/Qwen2.5-VL-7B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2025-01-26;8.3;non;;5191019;qwen2p5 vl 7b
+Alibaba;Qwen/Qwen2.5-VL-72B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2025-01-27;73.4;non;;54749;qwen2p5 vl 72b
+Alibaba;Qwen/Qwen2.5-VL-3B-Instruct-AWQ;format (quantif/BF16);image-text-to-text;2025-02-13;3.8;non;;501580;qwen2p5 vl 3b awq
+Alibaba;Qwen/Qwen2.5-VL-72B-Instruct-AWQ;format (quantif/BF16);image-text-to-text;2025-02-13;73.7;non;;37507;qwen2p5 vl 72b awq
+Alibaba;Qwen/Qwen2.5-VL-7B-Instruct-AWQ;format (quantif/BF16);image-text-to-text;2025-02-15;8.3;non;;1661130;qwen2p5 vl 7b awq
+Alibaba;Qwen/QwQ-32B-GGUF;format (quantif/BF16);text-generation;2025-03-05;;non;;16822;qwq 32b gguf
+Alibaba;Qwen/QwQ-32B;modèle (instruct/chat/thinking);text-generation;2025-03-05;32.8;oui;QwQ 32B;39734;qwq 32b
+Alibaba;Qwen/QwQ-32B-AWQ;format (quantif/BF16);text-generation;2025-03-05;32.8;non;;8254;qwq 32b awq
+Alibaba;Qwen/Qwen2.5-VL-32B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2025-03-21;33.5;non;;775204;qwen2p5 vl 32b
+Alibaba;Qwen/Qwen2.5-Omni-7B;modèle (instruct/chat/thinking);any-to-any;2025-03-22;10.7;non;;300777;qwen2p5 omni 7b
+Alibaba;Qwen/Qwen2.5-VL-32B-Instruct-AWQ;format (quantif/BF16);image-text-to-text;2025-03-26;33.5;non;;238078;qwen2p5 vl 32b awq
+Alibaba;Qwen/Qwen3-0.6B;modèle (instruct/chat/thinking);text-generation;2025-04-27;0.8;oui;Qwen3 0.6B;30726361;qwen3 0p6b
+Alibaba;Qwen/Qwen3-14B;modèle (instruct/chat/thinking);text-generation;2025-04-27;14.8;oui;Qwen3 14B;6546332;qwen3 14b
+Alibaba;Qwen/Qwen3-32B;modèle (instruct/chat/thinking);text-generation;2025-04-27;32.8;oui;Qwen3 32B;3289515;qwen3 32b
+Alibaba;Qwen/Qwen3-8B;modèle (instruct/chat/thinking);text-generation;2025-04-27;8.2;oui;Qwen3 8B;9880368;qwen3 8b
+Alibaba;Qwen/Qwen3-30B-A3B;modèle (instruct/chat/thinking);text-generation;2025-04-27;30.5;oui;Qwen3 30B A3B;1309800;qwen3 30b a3b
+Alibaba;Qwen/Qwen3-1.7B;modèle (instruct/chat/thinking);text-generation;2025-04-27;2.0;oui;Qwen3 1.7B;3876889;qwen3 1p7b
+Alibaba;Qwen/Qwen3-4B;modèle (instruct/chat/thinking);text-generation;2025-04-27;4.0;oui;Qwen3 4B;12626778;qwen3 4b
+Alibaba;Qwen/Qwen3-235B-A22B;modèle (instruct/chat/thinking);text-generation;2025-04-27;235.1;oui;Qwen3 235B A22B;459639;qwen3 235b a22b
+Alibaba;Qwen/Qwen3-4B-Base;checkpoint base (pré-entraîné);text-generation;2025-04-28;4.0;non;;577558;qwen3 4b base
+Alibaba;Qwen/Qwen3-1.7B-Base;checkpoint base (pré-entraîné);text-generation;2025-04-28;1.7;non;;548598;qwen3 1p7b base
+Alibaba;Qwen/Qwen3-0.6B-Base;checkpoint base (pré-entraîné);text-generation;2025-04-28;0.6;non;;717649;qwen3 0p6b base
+Alibaba;Qwen/Qwen3-8B-Base;checkpoint base (pré-entraîné);text-generation;2025-04-28;8.2;non;;759637;qwen3 8b base
+Alibaba;Qwen/Qwen3-30B-A3B-Base;checkpoint base (pré-entraîné);text-generation;2025-04-28;30.5;non;;42938;qwen3 30b a3b base
+Alibaba;Qwen/Qwen3-14B-Base;checkpoint base (pré-entraîné);text-generation;2025-04-28;14.8;non;;85469;qwen3 14b base
+Alibaba;Qwen/Qwen3-30B-A3B-FP8;format (quantif/BF16);text-generation;2025-04-28;30.5;famille;;162405;qwen3 30b a3b fp8
+Alibaba;Qwen/Qwen3-235B-A22B-FP8;format (quantif/BF16);text-generation;2025-04-28;235.1;famille;;22459;qwen3 235b a22b fp8
+Alibaba;Qwen/Qwen3-0.6B-FP8;format (quantif/BF16);text-generation;2025-04-28;0.8;famille;;232036;qwen3 0p6b fp8
+Alibaba;Qwen/Qwen3-1.7B-FP8;format (quantif/BF16);text-generation;2025-04-28;2.0;famille;;23014;qwen3 1p7b fp8
+Alibaba;Qwen/Qwen3-4B-FP8;format (quantif/BF16);text-generation;2025-04-28;4.4;famille;;82903;qwen3 4b fp8
+Alibaba;Qwen/Qwen3-32B-FP8;format (quantif/BF16);text-generation;2025-04-28;32.8;famille;;107547;qwen3 32b fp8
+Alibaba;Qwen/Qwen3-8B-FP8;format (quantif/BF16);text-generation;2025-04-28;8.2;famille;;550595;qwen3 8b fp8
+Alibaba;Qwen/Qwen3-14B-FP8;format (quantif/BF16);text-generation;2025-04-28;14.8;famille;;50725;qwen3 14b fp8
+Alibaba;Qwen/Qwen2.5-Omni-3B;modèle (instruct/chat/thinking);any-to-any;2025-04-30;5.5;non;;243456;qwen2p5 omni 3b
+Alibaba;Qwen/Qwen3-32B-AWQ;format (quantif/BF16);text-generation;2025-05-01;32.8;non;;904269;qwen3 32b awq
+Alibaba;Qwen/Qwen3-14B-AWQ;format (quantif/BF16);text-generation;2025-05-01;14.8;non;;2914431;qwen3 14b awq
+Alibaba;Qwen/Qwen3-14B-GGUF;format (quantif/BF16);text-generation;2025-05-01;;non;;207059;qwen3 14b gguf
+Alibaba;Qwen/Qwen3-32B-GGUF;format (quantif/BF16);text-generation;2025-05-01;;non;;78863;qwen3 32b gguf
+Alibaba;Qwen/Qwen3-8B-AWQ;format (quantif/BF16);text-generation;2025-05-03;8.2;non;;2218204;qwen3 8b awq
+Alibaba;Qwen/Qwen3-8B-GGUF;format (quantif/BF16);text-generation;2025-05-03;;non;;580702;qwen3 8b gguf
+Alibaba;Qwen/Qwen3-4B-GGUF;format (quantif/BF16);text-generation;2025-05-05;;non;;565950;qwen3 4b gguf
+Alibaba;Qwen/Qwen3-1.7B-GGUF;format (quantif/BF16);text-generation;2025-05-05;;non;;146659;qwen3 1p7b gguf
+Alibaba;Qwen/Qwen3-0.6B-GGUF;format (quantif/BF16);text-generation;2025-05-05;;non;;323326;qwen3 0p6b gguf
+Alibaba;Qwen/Qwen3-30B-A3B-GGUF;format (quantif/BF16);text-generation;2025-05-05;;non;;98326;qwen3 30b a3b gguf
+Alibaba;Qwen/Qwen3-30B-A3B-GPTQ-Int4;format (quantif/BF16);text-generation;2025-05-05;30.5;non;;60037;qwen3 30b a3b gptq int4
+Alibaba;Qwen/Qwen3-4B-AWQ;format (quantif/BF16);text-generation;2025-05-05;4.0;non;;207359;qwen3 4b awq
+Alibaba;Qwen/Qwen3-0.6B-GPTQ-Int8;format (quantif/BF16);text-generation;2025-05-08;0.6;non;;1005;qwen3 0p6b gptq int8
+Alibaba;Qwen/Qwen3-1.7B-GPTQ-Int8;format (quantif/BF16);text-generation;2025-05-08;1.7;non;;551;qwen3 1p7b gptq int8
+Alibaba;Qwen/Qwen3-235B-A22B-GPTQ-Int4;format (quantif/BF16);text-generation;2025-05-10;235.1;non;;2230;qwen3 235b a22b gptq int4
+Alibaba;Qwen/Qwen3-235B-A22B-GGUF;format (quantif/BF16);text-generation;2025-05-11;;non;;5876;qwen3 235b a22b gguf
+Alibaba;Qwen/Qwen2.5-Omni-7B-AWQ;format (quantif/BF16);any-to-any;2025-05-14;10.7;non;;13223;qwen2p5 omni 7b awq
+Alibaba;Qwen/Qwen2.5-Omni-7B-GPTQ-Int4;format (quantif/BF16);any-to-any;2025-05-14;10.7;non;;552;qwen2p5 omni 7b gptq int4
+Alibaba;Qwen/Qwen3-8B-MLX-6bit;format (quantif/BF16);text-generation;2025-05-23;8.2;non;;340;qwen3 8b mlx 6bit
+Alibaba;Qwen/Qwen3-0.6B-MLX-bf16;format (quantif/BF16);text-generation;2025-05-23;0.6;non;;251;qwen3 0p6b mlx bf16
+Alibaba;Qwen/Qwen3-1.7B-MLX-4bit;format (quantif/BF16);text-generation;2025-05-23;1.7;non;;873;qwen3 1p7b mlx 4bit
+Alibaba;Qwen/Qwen3-14B-MLX-8bit;format (quantif/BF16);text-generation;2025-05-23;14.8;non;;434;qwen3 14b mlx 8bit
+Alibaba;Qwen/Qwen3-4B-MLX-4bit;format (quantif/BF16);text-generation;2025-05-23;4.0;non;;1357;qwen3 4b mlx 4bit
+Alibaba;Qwen/Qwen3-14B-MLX-4bit;format (quantif/BF16);text-generation;2025-05-23;14.8;non;;1986;qwen3 14b mlx 4bit
+Alibaba;Qwen/Qwen3-0.6B-MLX-4bit;format (quantif/BF16);text-generation;2025-05-23;0.6;non;;1132;qwen3 0p6b mlx 4bit
+Alibaba;Qwen/Qwen3-1.7B-MLX-8bit;format (quantif/BF16);text-generation;2025-05-23;1.7;non;;321;qwen3 1p7b mlx 8bit
+Alibaba;Qwen/Qwen3-8B-MLX-8bit;format (quantif/BF16);text-generation;2025-05-23;8.2;non;;485;qwen3 8b mlx 8bit
+Alibaba;Qwen/Qwen3-8B-MLX-bf16;format (quantif/BF16);text-generation;2025-05-23;8.2;non;;244;qwen3 8b mlx bf16
+Alibaba;Qwen/Qwen3-14B-MLX-6bit;format (quantif/BF16);text-generation;2025-05-23;14.8;non;;468;qwen3 14b mlx 6bit
+Alibaba;Qwen/Qwen3-4B-MLX-6bit;format (quantif/BF16);text-generation;2025-05-23;4.0;non;;198;qwen3 4b mlx 6bit
+Alibaba;Qwen/Qwen3-0.6B-MLX-6bit;format (quantif/BF16);text-generation;2025-05-23;0.6;non;;251;qwen3 0p6b mlx 6bit
+Alibaba;Qwen/Qwen3-1.7B-MLX-6bit;format (quantif/BF16);text-generation;2025-05-23;1.7;non;;199;qwen3 1p7b mlx 6bit
+Alibaba;Qwen/Qwen3-8B-MLX-4bit;format (quantif/BF16);text-generation;2025-05-23;8.2;non;;1698;qwen3 8b mlx 4bit
+Alibaba;Qwen/Qwen3-4B-MLX-bf16;format (quantif/BF16);text-generation;2025-05-23;4.0;non;;188;qwen3 4b mlx bf16
+Alibaba;Qwen/Qwen3-4B-MLX-8bit;format (quantif/BF16);text-generation;2025-05-23;4.0;non;;265;qwen3 4b mlx 8bit
+Alibaba;Qwen/Qwen3-0.6B-MLX-8bit;format (quantif/BF16);text-generation;2025-05-23;0.6;non;;364;qwen3 0p6b mlx 8bit
+Alibaba;Qwen/Qwen3-1.7B-MLX-bf16;format (quantif/BF16);text-generation;2025-05-23;1.7;non;;297;qwen3 1p7b mlx bf16
+Alibaba;Qwen/Qwen3-235B-A22B-MLX-6bit;format (quantif/BF16);text-generation;2025-06-11;235.1;non;;236;qwen3 235b a22b mlx 6bit
+Alibaba;Qwen/Qwen3-30B-A3B-MLX-8bit;format (quantif/BF16);text-generation;2025-06-11;30.5;non;;235;qwen3 30b a3b mlx 8bit
+Alibaba;Qwen/Qwen3-30B-A3B-MLX-6bit;format (quantif/BF16);text-generation;2025-06-11;30.5;non;;246;qwen3 30b a3b mlx 6bit
+Alibaba;Qwen/Qwen3-30B-A3B-MLX-4bit;format (quantif/BF16);text-generation;2025-06-11;30.5;non;;569;qwen3 30b a3b mlx 4bit
+Alibaba;Qwen/Qwen3-32B-MLX-8bit;format (quantif/BF16);text-generation;2025-06-11;32.8;non;;324;qwen3 32b mlx 8bit
+Alibaba;Qwen/Qwen3-30B-A3B-MLX-bf16;format (quantif/BF16);text-generation;2025-06-11;30.5;non;;159;qwen3 30b a3b mlx bf16
+Alibaba;Qwen/Qwen3-235B-A22B-MLX-bf16;format (quantif/BF16);text-generation;2025-06-11;235.1;non;;207;qwen3 235b a22b mlx bf16
+Alibaba;Qwen/Qwen3-235B-A22B-MLX-4bit;format (quantif/BF16);text-generation;2025-06-11;235.1;non;;312;qwen3 235b a22b mlx 4bit
+Alibaba;Qwen/Qwen3-235B-A22B-MLX-8bit;format (quantif/BF16);text-generation;2025-06-11;235.1;non;;201;qwen3 235b a22b mlx 8bit
+Alibaba;Qwen/Qwen3-32B-MLX-4bit;format (quantif/BF16);text-generation;2025-06-11;32.8;non;;385;qwen3 32b mlx 4bit
+Alibaba;Qwen/Qwen3-32B-MLX-bf16;format (quantif/BF16);text-generation;2025-06-11;32.8;non;;173;qwen3 32b mlx bf16
+Alibaba;Qwen/Qwen3-32B-MLX-6bit;format (quantif/BF16);text-generation;2025-06-11;32.8;non;;238;qwen3 32b mlx 6bit
+Alibaba;Qwen/Qwen3-14B-MLX-bf16;format (quantif/BF16);text-generation;2025-06-12;14.8;non;;150;qwen3 14b mlx bf16
+Alibaba;Qwen/Qwen3-235B-A22B-Instruct-2507-FP8;format (quantif/BF16);text-generation;2025-07-21;235.1;famille;;371350;qwen3 235b a22b 2507 fp8
+Alibaba;Qwen/Qwen3-235B-A22B-Instruct-2507;modèle (instruct/chat/thinking);text-generation;2025-07-21;235.1;oui;Qwen3 235B A22B 2507;163629;qwen3 235b a22b 2507
+Alibaba;Qwen/Qwen3-Coder-480B-A35B-Instruct;modèle (instruct/chat/thinking);text-generation;2025-07-22;480.2;oui;Qwen3 Coder 480B A35B Instruct;38281;qwen3 coder 480b a35b
+Alibaba;Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8;format (quantif/BF16);text-generation;2025-07-22;480.2;famille;;580205;qwen3 coder 480b a35b fp8
+Alibaba;Qwen/Qwen3-235B-A22B-Thinking-2507;modèle (instruct/chat/thinking);text-generation;2025-07-25;235.1;oui;Qwen3 235B A22B 2507;18374;qwen3 235b a22b 2507
+Alibaba;Qwen/Qwen3-235B-A22B-Thinking-2507-FP8;format (quantif/BF16);text-generation;2025-07-25;235.1;famille;;38771;qwen3 235b a22b 2507 fp8
+Alibaba;Qwen/Qwen3-30B-A3B-Instruct-2507-FP8;format (quantif/BF16);text-generation;2025-07-28;30.5;famille;;335452;qwen3 30b a3b 2507 fp8
+Alibaba;Qwen/Qwen3-30B-A3B-Instruct-2507;modèle (instruct/chat/thinking);text-generation;2025-07-28;30.5;oui;Qwen3 30B A3B 2507;1019979;qwen3 30b a3b 2507
+Alibaba;Qwen/Qwen3-30B-A3B-Thinking-2507;modèle (instruct/chat/thinking);text-generation;2025-07-29;30.5;oui;Qwen3 30B A3B 2507;70079;qwen3 30b a3b 2507
+Alibaba;Qwen/Qwen3-30B-A3B-Thinking-2507-FP8;format (quantif/BF16);text-generation;2025-07-29;30.5;famille;;15987;qwen3 30b a3b 2507 fp8
+Alibaba;Qwen/Qwen3-Coder-30B-A3B-Instruct;modèle (instruct/chat/thinking);text-generation;2025-07-31;30.5;oui;Qwen3 Coder 30B A3B Instruct;398061;qwen3 coder 30b a3b
+Alibaba;Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8;format (quantif/BF16);text-generation;2025-07-31;30.5;famille;;1029958;qwen3 coder 30b a3b fp8
+Alibaba;Qwen/Qwen3-4B-Instruct-2507;modèle (instruct/chat/thinking);text-generation;2025-08-05;4.0;oui;Qwen3 4B 2507;3468813;qwen3 4b 2507
+Alibaba;Qwen/Qwen3-4B-Thinking-2507;modèle (instruct/chat/thinking);text-generation;2025-08-05;4.0;oui;Qwen3 4B 2507;585486;qwen3 4b 2507
+Alibaba;Qwen/Qwen3-4B-Thinking-2507-FP8;format (quantif/BF16);text-generation;2025-08-06;4.4;famille;;5719;qwen3 4b 2507 fp8
+Alibaba;Qwen/Qwen3-4B-Instruct-2507-FP8;format (quantif/BF16);text-generation;2025-08-06;4.4;famille;;1167894;qwen3 4b 2507 fp8
+Alibaba;Qwen/Qwen3-Next-80B-A3B-Instruct;modèle (instruct/chat/thinking);text-generation;2025-09-09;81.3;oui;Qwen3 Next 80B A3B;236444;qwen3 next 80b a3b
+Alibaba;Qwen/Qwen3-Next-80B-A3B-Thinking;modèle (instruct/chat/thinking);text-generation;2025-09-09;81.3;oui;Qwen3 Next 80B A3B;42548;qwen3 next 80b a3b
+Alibaba;Qwen/Qwen3-Omni-30B-A3B-Captioner;modèle (instruct/chat/thinking);any-to-any;2025-09-15;31.7;non;;8774;qwen3 omni 30b a3b captioner
+Alibaba;Qwen/Qwen3-Omni-30B-A3B-Thinking;modèle (instruct/chat/thinking);any-to-any;2025-09-15;31.7;oui;Qwen3 Omni 30B A3B;169347;qwen3 omni 30b a3b
+Alibaba;Qwen/Qwen3-Omni-30B-A3B-Instruct;modèle (instruct/chat/thinking);any-to-any;2025-09-20;35.3;oui;Qwen3 Omni 30B A3B;716436;qwen3 omni 30b a3b
+Alibaba;Qwen/Qwen3-VL-235B-A22B-Thinking;modèle (instruct/chat/thinking);image-text-to-text;2025-09-22;235.7;oui;Qwen3 VL 235B A22B;21415;qwen3 vl 235b a22b
+Alibaba;Qwen/Qwen3-VL-235B-A22B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2025-09-22;235.7;oui;Qwen3 VL 235B A22B;301630;qwen3 vl 235b a22b
+Alibaba;Qwen/Qwen3-Next-80B-A3B-Instruct-FP8;format (quantif/BF16);text-generation;2025-09-22;81.3;famille;;107183;qwen3 next 80b a3b fp8
+Alibaba;Qwen/Qwen3-Next-80B-A3B-Thinking-FP8;format (quantif/BF16);text-generation;2025-09-22;81.3;famille;;2241;qwen3 next 80b a3b fp8
+Alibaba;Qwen/Qwen3Guard-Gen-8B;modèle (instruct/chat/thinking);text-generation;2025-09-23;8.2;non;;55442;qwen3guard gen 8b
+Alibaba;Qwen/Qwen3Guard-Gen-4B;modèle (instruct/chat/thinking);text-generation;2025-09-23;4.4;non;;32740;qwen3guard gen 4b
+Alibaba;Qwen/Qwen3Guard-Gen-0.6B;modèle (instruct/chat/thinking);text-generation;2025-09-23;0.8;non;;187851;qwen3guard gen 0p6b
+Alibaba;Qwen/Qwen3-VL-30B-A3B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2025-09-30;31.1;oui;Qwen3 VL 30B A3B;281865;qwen3 vl 30b a3b
+Alibaba;Qwen/Qwen3-4B-SafeRL;modèle (instruct/chat/thinking);text-generation;2025-09-30;4.4;non;;2111;qwen3 4b saferl
+Alibaba;Qwen/Qwen3-VL-30B-A3B-Thinking;modèle (instruct/chat/thinking);image-text-to-text;2025-09-30;31.1;oui;Qwen3 VL 30B A3B;17601;qwen3 vl 30b a3b
+Alibaba;Qwen/Qwen3-VL-30B-A3B-Instruct-FP8;format (quantif/BF16);image-text-to-text;2025-10-01;31.1;famille;;108284;qwen3 vl 30b a3b fp8
+Alibaba;Qwen/Qwen3-VL-235B-A22B-Thinking-FP8;format (quantif/BF16);image-text-to-text;2025-10-01;235.7;famille;;1556;qwen3 vl 235b a22b fp8
+Alibaba;Qwen/Qwen3-VL-30B-A3B-Thinking-FP8;format (quantif/BF16);image-text-to-text;2025-10-01;31.1;famille;;2123;qwen3 vl 30b a3b fp8
+Alibaba;Qwen/Qwen3-VL-235B-A22B-Instruct-FP8;format (quantif/BF16);image-text-to-text;2025-10-01;235.7;famille;;65691;qwen3 vl 235b a22b fp8
+Alibaba;Qwen/Qwen3-VL-8B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2025-10-11;8.8;oui;Qwen3 VL 8B;8036055;qwen3 vl 8b
+Alibaba;Qwen/Qwen3-VL-4B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2025-10-11;4.4;oui;Qwen3 VL 4B;3181258;qwen3 vl 4b
+Alibaba;Qwen/Qwen3-VL-8B-Instruct-FP8;format (quantif/BF16);image-text-to-text;2025-10-11;8.8;famille;;1561479;qwen3 vl 8b fp8
+Alibaba;Qwen/Qwen3-VL-4B-Thinking;modèle (instruct/chat/thinking);image-text-to-text;2025-10-11;4.4;oui;Qwen3 VL 4B;31359;qwen3 vl 4b
+Alibaba;Qwen/Qwen3-VL-4B-Thinking-FP8;format (quantif/BF16);image-text-to-text;2025-10-11;4.8;famille;;1044;qwen3 vl 4b fp8
+Alibaba;Qwen/Qwen3-VL-4B-Instruct-FP8;format (quantif/BF16);image-text-to-text;2025-10-11;4.8;famille;;125769;qwen3 vl 4b fp8
+Alibaba;Qwen/Qwen3-VL-8B-Thinking;modèle (instruct/chat/thinking);image-text-to-text;2025-10-11;8.8;oui;Qwen3 VL 8B;110114;qwen3 vl 8b
+Alibaba;Qwen/Qwen3-VL-8B-Thinking-FP8;format (quantif/BF16);image-text-to-text;2025-10-11;8.8;famille;;22186;qwen3 vl 8b fp8
+Alibaba;Qwen/Qwen3-VL-2B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2025-10-19;2.1;non;;2443199;qwen3 vl 2b
+Alibaba;Qwen/Qwen3-VL-32B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2025-10-19;33.4;oui;Qwen3 VL 32B;290452;qwen3 vl 32b
+Alibaba;Qwen/Qwen3-VL-2B-Instruct-FP8;format (quantif/BF16);image-text-to-text;2025-10-19;2.4;non;;6325;qwen3 vl 2b fp8
+Alibaba;Qwen/Qwen3-VL-2B-Thinking;modèle (instruct/chat/thinking);image-text-to-text;2025-10-19;2.1;non;;102326;qwen3 vl 2b
+Alibaba;Qwen/Qwen3-VL-32B-Instruct-FP8;format (quantif/BF16);image-text-to-text;2025-10-19;33.4;famille;;294217;qwen3 vl 32b fp8
+Alibaba;Qwen/Qwen3-VL-32B-Thinking;modèle (instruct/chat/thinking);image-text-to-text;2025-10-19;33.4;oui;Qwen3 VL 32B;12536;qwen3 vl 32b
+Alibaba;Qwen/Qwen3-VL-32B-Thinking-FP8;format (quantif/BF16);image-text-to-text;2025-10-19;33.4;famille;;9149;qwen3 vl 32b fp8
+Alibaba;Qwen/Qwen3-VL-2B-Thinking-FP8;format (quantif/BF16);image-text-to-text;2025-10-20;2.4;non;;20480;qwen3 vl 2b fp8
+Alibaba;Qwen/Qwen3-VL-2B-Instruct-GGUF;format (quantif/BF16);image-text-to-text;2025-10-31;;non;;132383;qwen3 vl 2b gguf
+Alibaba;Qwen/Qwen3-VL-4B-Instruct-GGUF;format (quantif/BF16);image-text-to-text;2025-10-31;;non;;182603;qwen3 vl 4b gguf
+Alibaba;Qwen/Qwen3-VL-8B-Instruct-GGUF;format (quantif/BF16);image-text-to-text;2025-10-31;;non;;497430;qwen3 vl 8b gguf
+Alibaba;Qwen/Qwen3-VL-8B-Thinking-GGUF;format (quantif/BF16);image-text-to-text;2025-10-31;;non;;6727;qwen3 vl 8b gguf
+Alibaba;Qwen/Qwen3-VL-30B-A3B-Instruct-GGUF;format (quantif/BF16);image-text-to-text;2025-10-31;;non;;42685;qwen3 vl 30b a3b gguf
+Alibaba;Qwen/Qwen3-VL-32B-Instruct-GGUF;format (quantif/BF16);image-text-to-text;2025-10-31;;non;;34324;qwen3 vl 32b gguf
+Alibaba;Qwen/Qwen3-VL-32B-Thinking-GGUF;format (quantif/BF16);image-text-to-text;2025-10-31;;non;;3435;qwen3 vl 32b gguf
+Alibaba;Qwen/Qwen3-VL-235B-A22B-Thinking-GGUF;format (quantif/BF16);image-text-to-text;2025-10-31;;non;;2284;qwen3 vl 235b a22b gguf
+Alibaba;Qwen/Qwen3-VL-2B-Thinking-GGUF;format (quantif/BF16);image-text-to-text;2025-10-31;;non;;1813;qwen3 vl 2b gguf
+Alibaba;Qwen/Qwen3-VL-235B-A22B-Instruct-GGUF;format (quantif/BF16);image-text-to-text;2025-10-31;;non;;2052;qwen3 vl 235b a22b gguf
+Alibaba;Qwen/Qwen3-VL-30B-A3B-Thinking-GGUF;format (quantif/BF16);image-text-to-text;2025-10-31;;non;;8520;qwen3 vl 30b a3b gguf
+Alibaba;Qwen/Qwen3-VL-4B-Thinking-GGUF;format (quantif/BF16);image-text-to-text;2025-10-31;;non;;2742;qwen3 vl 4b gguf
+Alibaba;Qwen/Qwen3-Next-80B-A3B-Instruct-GGUF;format (quantif/BF16);text-generation;2025-12-03;;non;;16058;qwen3 next 80b a3b gguf
+Alibaba;Qwen/Qwen3-Next-80B-A3B-Thinking-GGUF;format (quantif/BF16);text-generation;2025-12-03;;non;;9908;qwen3 next 80b a3b gguf
+Alibaba;Qwen/Qwen3-Coder-Next;modèle (instruct/chat/thinking);text-generation;2026-01-30;79.7;oui;Qwen3 Coder Next;592172;qwen3 coder next
+Alibaba;Qwen/Qwen3-Coder-Next-FP8;format (quantif/BF16);text-generation;2026-02-01;79.7;famille;;995109;qwen3 coder next fp8
+Alibaba;Qwen/Qwen3-Coder-Next-Base;checkpoint base (pré-entraîné);text-generation;2026-02-01;79.7;non;;1743;qwen3 coder next base
+Alibaba;Qwen/Qwen3-Coder-Next-GGUF;format (quantif/BF16);text-generation;2026-02-02;;non;;29884;qwen3 coder next gguf
+Alibaba;Qwen/WebWorld-14B;modèle (instruct/chat/thinking);text-generation;2026-02-13;14.8;non;;627;webworld 14b
+Alibaba;Qwen/WebWorld-8B;modèle (instruct/chat/thinking);text-generation;2026-02-13;8.2;non;;900;webworld 8b
+Alibaba;Qwen/WebWorld-32B;modèle (instruct/chat/thinking);text-generation;2026-02-13;;non;;1529;webworld 32b
+Alibaba;Qwen/Qwen3.5-397B-A17B;modèle (instruct/chat/thinking);image-text-to-text;2026-02-16;403.4;oui;Qwen3.5 397B A17B;521542;qwen3p5 397b a17b
+Alibaba;Qwen/Qwen3.5-397B-A17B-FP8;format (quantif/BF16);image-text-to-text;2026-02-18;403.4;famille;;314845;qwen3p5 397b a17b fp8
+Alibaba;Qwen/Qwen3.5-35B-A3B;modèle (instruct/chat/thinking);image-text-to-text;2026-02-24;36.0;oui;Qwen3.5 35B A3B;1474849;qwen3p5 35b a3b
+Alibaba;Qwen/Qwen3.5-122B-A10B;modèle (instruct/chat/thinking);image-text-to-text;2026-02-24;125.1;oui;Qwen3.5 122B A10B;632774;qwen3p5 122b a10b
+Alibaba;Qwen/Qwen3.5-27B;modèle (instruct/chat/thinking);image-text-to-text;2026-02-24;27.8;oui;Qwen3.5 27B;1872253;qwen3p5 27b
+Alibaba;Qwen/Qwen3.5-35B-A3B-Base;checkpoint base (pré-entraîné);image-text-to-text;2026-02-24;36.0;non;;136876;qwen3p5 35b a3b base
+Alibaba;Qwen/Qwen3.5-122B-A10B-FP8;format (quantif/BF16);image-text-to-text;2026-02-25;125.1;famille;;497759;qwen3p5 122b a10b fp8
+Alibaba;Qwen/Qwen3.5-27B-FP8;format (quantif/BF16);image-text-to-text;2026-02-25;27.8;famille;;167436;qwen3p5 27b fp8
+Alibaba;Qwen/Qwen3.5-35B-A3B-FP8;format (quantif/BF16);image-text-to-text;2026-02-25;36.0;famille;;1271928;qwen3p5 35b a3b fp8
+Alibaba;Qwen/Qwen3.5-9B-Base;checkpoint base (pré-entraîné);image-text-to-text;2026-02-26;9.7;non;;343473;qwen3p5 9b base
+Alibaba;Qwen/Qwen3.5-9B;modèle (instruct/chat/thinking);image-text-to-text;2026-02-27;9.7;oui;Qwen3.5 9B;8438291;qwen3p5 9b
+Alibaba;Qwen/Qwen3.5-4B;modèle (instruct/chat/thinking);image-text-to-text;2026-02-27;4.7;oui;Qwen3.5 4B;7949203;qwen3p5 4b
+Alibaba;Qwen/Qwen3.5-4B-Base;checkpoint base (pré-entraîné);image-text-to-text;2026-02-27;4.7;non;;708589;qwen3p5 4b base
+Alibaba;Qwen/Qwen3.5-0.8B;modèle (instruct/chat/thinking);image-text-to-text;2026-02-28;0.9;oui;Qwen3.5 0.8B;2754295;qwen3p5 0p8b
+Alibaba;Qwen/Qwen3.5-2B;modèle (instruct/chat/thinking);image-text-to-text;2026-02-28;2.3;oui;Qwen3.5 2B;3133954;qwen3p5 2b
+Alibaba;Qwen/Qwen3.5-0.8B-Base;checkpoint base (pré-entraîné);image-text-to-text;2026-02-28;0.9;non;;489012;qwen3p5 0p8b base
+Alibaba;Qwen/Qwen3.5-2B-Base;checkpoint base (pré-entraîné);image-text-to-text;2026-02-28;2.3;non;;312112;qwen3p5 2b base
+Alibaba;Qwen/Qwen3.5-397B-A17B-GPTQ-Int4;format (quantif/BF16);image-text-to-text;2026-03-03;;non;;3016;qwen3p5 397b a17b gptq int4
+Alibaba;Qwen/Qwen3.5-122B-A10B-GPTQ-Int4;format (quantif/BF16);image-text-to-text;2026-03-03;125.1;non;;346837;qwen3p5 122b a10b gptq int4
+Alibaba;Qwen/Qwen3.5-27B-GPTQ-Int4;format (quantif/BF16);image-text-to-text;2026-03-03;27.8;non;;17604;qwen3p5 27b gptq int4
+Alibaba;Qwen/Qwen3.5-35B-A3B-GPTQ-Int4;format (quantif/BF16);image-text-to-text;2026-03-03;36.0;non;;208761;qwen3p5 35b a3b gptq int4
+Alibaba;Qwen/Qwen3.6-35B-A3B;modèle (instruct/chat/thinking);image-text-to-text;2026-04-15;36.0;oui;Qwen3.6 35B A3B;3649438;qwen3p6 35b a3b
+Alibaba;Qwen/Qwen3.6-35B-A3B-FP8;format (quantif/BF16);image-text-to-text;2026-04-15;36.0;famille;;4126233;qwen3p6 35b a3b fp8
+Alibaba;Qwen/Qwen3.6-27B;modèle (instruct/chat/thinking);image-text-to-text;2026-04-21;27.8;oui;Qwen3.6 27B;2260408;qwen3p6 27b
+Alibaba;Qwen/Qwen3.6-27B-FP8;format (quantif/BF16);image-text-to-text;2026-04-21;27.8;famille;;1424144;qwen3p6 27b fp8
+Alibaba;Qwen/Qwen-Image-Bench;modèle (instruct/chat/thinking);image-text-to-text;2026-05-21;27.4;non;;33327;qwen image bench
+Alibaba;Qwen/Qwen-AgentWorld-35B-A3B;modèle (instruct/chat/thinking);text-generation;2026-06-22;34.7;non;;7495;qwen agentworld 35b a3b
+Alibaba;Qwen/Qwen3.8-27B;modèle (instruct/chat/thinking);image-text-to-text;2026-08-05;27.8;oui;Qwen3.8 27B;7119569;qwen3p8 27b
+Alibaba;Qwen/Qwen3.8-2.4T-A95B;modèle (instruct/chat/thinking);text-generation;2026-08-08;2446.2;oui;Qwen3.8 2.4T A95B;32860;qwen3p8 2p4t a95b
+Alibaba;Qwen/Qwen3.8-2.4T-A95B-FP8;format (quantif/BF16);text-generation;2026-08-08;2446.2;famille;;8308;qwen3p8 2p4t a95b fp8
+Alibaba;Qwen/Qwen3.8-27B-FP8;format (quantif/BF16);image-text-to-text;2026-08-13;27.8;famille;;4489018;qwen3p8 27b fp8
+Alibaba;Qwen/Qwen3.8-Flash-Next;modèle (instruct/chat/thinking);image-text-to-text;2026-08-24;180.0;oui;Qwen3.8-Flash-Next;2065917;qwen3p8 flash next
+Alibaba;Qwen/Qwen3.8-Flash-Next-FP8;format (quantif/BF16);image-text-to-text;2026-08-24;180.0;famille;;228447;qwen3p8 flash next fp8
+Alibaba;Qwen/Qwen-Drive-1.0-4B;modèle (instruct/chat/thinking);image-text-to-text;2026-08-27;4.5;non;;5147;qwen drive 1p0 4b
+Baidu;baidu/ERNIE-4.5-0.3B-Base-PT;checkpoint base (pré-entraîné);text-generation;2025-06-28;0.4;non;;2089;ernie 4p5 0p3b base pt
+Baidu;baidu/ERNIE-4.5-21B-A3B-Base-Paddle;checkpoint base (pré-entraîné);text-generation;2025-06-28;22.1;non;;143;ernie 4p5 21b a3b base paddle
+Baidu;baidu/ERNIE-4.5-300B-A47B-Paddle;modèle (instruct/chat/thinking);text-generation;2025-06-28;300.5;non;;520;ernie 4p5 300b a47b paddle
+Baidu;baidu/ERNIE-4.5-VL-28B-A3B-Paddle;modèle (instruct/chat/thinking);image-text-to-text;2025-06-28;29.4;non;;179;ernie 4p5 vl 28b a3b paddle
+Baidu;baidu/ERNIE-4.5-VL-28B-A3B-Base-Paddle;checkpoint base (pré-entraîné);image-text-to-text;2025-06-28;29.4;non;;169;ernie 4p5 vl 28b a3b base paddle
+Baidu;baidu/ERNIE-4.5-300B-A47B-Base-PT;checkpoint base (pré-entraîné);text-generation;2025-06-28;299.5;non;;400;ernie 4p5 300b a47b base pt
+Baidu;baidu/ERNIE-4.5-300B-A47B-PT;modèle (instruct/chat/thinking);text-generation;2025-06-28;300.5;non;;2967;ernie 4p5 300b a47b pt
+Baidu;baidu/ERNIE-4.5-VL-424B-A47B-Base-PT;checkpoint base (pré-entraîné);image-text-to-text;2025-06-28;423.5;non;;761;ernie 4p5 vl 424b a47b base pt
+Baidu;baidu/ERNIE-4.5-VL-424B-A47B-PT;modèle (instruct/chat/thinking);image-text-to-text;2025-06-28;423.5;non;;753;ernie 4p5 vl 424b a47b pt
+Baidu;baidu/ERNIE-4.5-VL-28B-A3B-PT;modèle (instruct/chat/thinking);image-text-to-text;2025-06-28;29.4;non;;27873;ernie 4p5 vl 28b a3b pt
+Baidu;baidu/ERNIE-4.5-0.3B-PT;modèle (instruct/chat/thinking);text-generation;2025-06-28;0.4;non;;13847;ernie 4p5 0p3b pt
+Baidu;baidu/ERNIE-4.5-21B-A3B-Base-PT;checkpoint base (pré-entraîné);text-generation;2025-06-28;21.8;non;;625;ernie 4p5 21b a3b base pt
+Baidu;baidu/ERNIE-4.5-21B-A3B-PT;modèle (instruct/chat/thinking);text-generation;2025-06-28;21.9;non;;17531;ernie 4p5 21b a3b pt
+Baidu;baidu/ERNIE-4.5-21B-A3B-Paddle;modèle (instruct/chat/thinking);text-generation;2025-06-28;21.9;non;;212;ernie 4p5 21b a3b paddle
+Baidu;baidu/ERNIE-4.5-300B-A47B-Base-Paddle;checkpoint base (pré-entraîné);text-generation;2025-06-28;299.5;non;;175;ernie 4p5 300b a47b base paddle
+Baidu;baidu/ERNIE-4.5-VL-28B-A3B-Base-PT;checkpoint base (pré-entraîné);image-text-to-text;2025-06-28;29.4;non;;233;ernie 4p5 vl 28b a3b base pt
+Baidu;baidu/ERNIE-4.5-300B-A47B-W4A8C8-TP4-Paddle;modèle (instruct/chat/thinking);text-generation;2025-06-28;;non;;148;ernie 4p5 300b a47b w4a8c8 tp4 paddle
+Baidu;baidu/ERNIE-4.5-300B-A47B-FP8-Paddle;format (quantif/BF16);text-generation;2025-06-28;300.5;non;;132;ernie 4p5 300b a47b fp8 paddle
+Baidu;baidu/ERNIE-4.5-300B-A47B-2Bits-Paddle;modèle (instruct/chat/thinking);text-generation;2025-06-28;91.7;non;;205;ernie 4p5 300b a47b 2bits paddle
+Baidu;baidu/ERNIE-4.5-VL-424B-A47B-Paddle;modèle (instruct/chat/thinking);image-text-to-text;2025-06-28;423.5;non;;176;ernie 4p5 vl 424b a47b paddle
+Baidu;baidu/ERNIE-4.5-VL-424B-A47B-Base-Paddle;checkpoint base (pré-entraîné);image-text-to-text;2025-06-28;423.5;non;;158;ernie 4p5 vl 424b a47b base paddle
+Baidu;baidu/ERNIE-4.5-0.3B-Base-Paddle;checkpoint base (pré-entraîné);text-generation;2025-06-29;0.4;non;;182;ernie 4p5 0p3b base paddle
+Baidu;baidu/ERNIE-4.5-0.3B-Paddle;modèle (instruct/chat/thinking);text-generation;2025-06-29;0.4;non;;584;ernie 4p5 0p3b paddle
+Baidu;baidu/ERNIE-4.5-300B-A47B-2Bits-TP2-Paddle;modèle (instruct/chat/thinking);text-generation;2025-07-08;;non;;122;ernie 4p5 300b a47b 2bits tp2 paddle
+Baidu;baidu/ERNIE-4.5-300B-A47B-2Bits-TP4-Paddle;modèle (instruct/chat/thinking);text-generation;2025-07-08;;non;;82;ernie 4p5 300b a47b 2bits tp4 paddle
+Baidu;baidu/ERNIE-4.5-21B-A3B-Thinking;modèle (instruct/chat/thinking);text-generation;2025-09-08;21.8;non;;89211;ernie 4p5 21b a3b
+Baidu;baidu/Qianfan-VL-3B;modèle (instruct/chat/thinking);image-text-to-text;2025-09-16;3.7;non;;222;qianfan vl 3b
+Baidu;baidu/Qianfan-VL-8B;modèle (instruct/chat/thinking);image-text-to-text;2025-09-16;8.8;non;;423;qianfan vl 8b
+Baidu;baidu/Qianfan-VL-70B;modèle (instruct/chat/thinking);image-text-to-text;2025-09-16;71.8;non;;224;qianfan vl 70b
+Baidu;baidu/ERNIE-4.5-VL-28B-A3B-Thinking;modèle (instruct/chat/thinking);image-text-to-text;2025-11-07;29.7;non;;1484;ernie 4p5 vl 28b a3b
+Baidu;baidu/Qianfan-OCR;modèle (instruct/chat/thinking);image-text-to-text;2026-03-18;4.7;non;;40631;qianfan ocr
+Baidu;baidu/Unlimited-OCR;modèle (instruct/chat/thinking);image-text-to-text;2026-06-19;3.3;non;;1175446;unlimited ocr
+ByteDance Seed;ByteDance-Seed/UI-TARS-2B-SFT;modèle (instruct/chat/thinking);image-text-to-text;2025-01-20;2.4;non;;2543;ui tars 2b sft
+ByteDance Seed;ByteDance-Seed/UI-TARS-7B-SFT;modèle (instruct/chat/thinking);image-text-to-text;2025-01-20;8.3;non;;1197;ui tars 7b sft
+ByteDance Seed;ByteDance-Seed/UI-TARS-72B-SFT;modèle (instruct/chat/thinking);image-text-to-text;2025-01-20;73.4;non;;207;ui tars 72b sft
+ByteDance Seed;ByteDance-Seed/UI-TARS-7B-DPO;modèle (instruct/chat/thinking);image-text-to-text;2025-01-22;8.3;non;;1215;ui tars 7b dpo
+ByteDance Seed;ByteDance-Seed/UI-TARS-72B-DPO;modèle (instruct/chat/thinking);image-text-to-text;2025-01-22;73.4;non;;542;ui tars 72b dpo
+ByteDance Seed;ByteDance-Seed/BFS-Prover-V1-7B;dérivé d'un modèle tiers;text-generation;2025-02-23;7.6;non;;211;bfs prover v1 7b
+ByteDance Seed;ByteDance-Seed/academic-ds-9B;modèle (instruct/chat/thinking);text-generation;2025-04-09;9.4;non;;21807;academic ds 9b
+ByteDance Seed;ByteDance-Seed/UI-TARS-1.5-7B;modèle (instruct/chat/thinking);image-text-to-text;2025-04-16;8.3;non;;311056;ui tars 1p5 7b
+ByteDance Seed;ByteDance-Seed/Seed-Coder-8B-Base;checkpoint base (pré-entraîné);text-generation;2025-04-27;8.3;non;;806;seed coder 8b base
+ByteDance Seed;ByteDance-Seed/Seed-Coder-8B-Instruct;modèle (instruct/chat/thinking);text-generation;2025-04-27;8.3;non;;2255;seed coder 8b
+ByteDance Seed;ByteDance-Seed/Seed-Coder-8B-Reasoning;modèle (instruct/chat/thinking);text-generation;2025-04-27;8.3;non;;455;seed coder 8b
+ByteDance Seed;ByteDance-Seed/SAIL-7B;modèle (instruct/chat/thinking);image-text-to-text;2025-05-07;;non;;326;sail 7b
+ByteDance Seed;ByteDance-Seed/Seed-Coder-8B-Reasoning-bf16;format (quantif/BF16);text-generation;2025-05-13;8.3;non;;176;seed coder 8b bf16
+ByteDance Seed;ByteDance-Seed/BAGEL-7B-MoT;dérivé d'un modèle tiers;any-to-any;2025-05-19;14.7;non;;1267;bagel 7b mot
+ByteDance Seed;ByteDance-Seed/Tar-7B;dérivé d'un modèle tiers;any-to-any;2025-07-02;8.7;non;;125;tar 7b
+ByteDance Seed;ByteDance-Seed/Tar-1.5B;dérivé d'un modèle tiers;any-to-any;2025-07-02;2.6;non;;104;tar 1p5b
+ByteDance Seed;ByteDance-Seed/cudaLLM-8B;dérivé d'un modèle tiers;text-generation;2025-08-03;8.2;non;;246;cudallm 8b
+ByteDance Seed;ByteDance-Seed/Seed-OSS-36B-Base;checkpoint base (pré-entraîné);text-generation;2025-08-20;36.2;non;;2607;seed oss 36b base
+ByteDance Seed;ByteDance-Seed/Seed-OSS-36B-Base-woSyn;checkpoint base (pré-entraîné);text-generation;2025-08-20;36.2;non;;694;seed oss 36b base wosyn
+ByteDance Seed;ByteDance-Seed/Seed-OSS-36B-Instruct;modèle (instruct/chat/thinking);text-generation;2025-08-20;36.2;oui;Seed-OSS-36B-Instruct;50498;seed oss 36b
+ByteDance Seed;ByteDance-Seed/BFS-Prover-V2-32B;dérivé d'un modèle tiers;text-generation;2025-09-30;32.8;non;;155;bfs prover v2 32b
+ByteDance Seed;ByteDance-Seed/BFS-Prover-V2-7B;dérivé d'un modèle tiers;text-generation;2025-10-06;7.6;non;;501;bfs prover v2 7b
+ByteDance Seed;ByteDance-Seed/AHN-DN-for-Qwen-2.5-Instruct-3B;dérivé d'un modèle tiers;text-generation;2025-10-08;;non;;142;ahn dn for qwen 2p5 3b
+ByteDance Seed;ByteDance-Seed/AHN-DN-for-Qwen-2.5-Instruct-7B;dérivé d'un modèle tiers;text-generation;2025-10-08;;non;;128;ahn dn for qwen 2p5 7b
+ByteDance Seed;ByteDance-Seed/AHN-DN-for-Qwen-2.5-Instruct-14B;dérivé d'un modèle tiers;text-generation;2025-10-08;0.1;non;;129;ahn dn for qwen 2p5 14b
+ByteDance Seed;ByteDance-Seed/AHN-GDN-for-Qwen-2.5-Instruct-3B;dérivé d'un modèle tiers;text-generation;2025-10-08;;non;;173;ahn gdn for qwen 2p5 3b
+ByteDance Seed;ByteDance-Seed/AHN-GDN-for-Qwen-2.5-Instruct-7B;dérivé d'un modèle tiers;text-generation;2025-10-08;;non;;150;ahn gdn for qwen 2p5 7b
+ByteDance Seed;ByteDance-Seed/AHN-GDN-for-Qwen-2.5-Instruct-14B;dérivé d'un modèle tiers;text-generation;2025-10-08;0.1;non;;126;ahn gdn for qwen 2p5 14b
+ByteDance Seed;ByteDance-Seed/AHN-Mamba2-for-Qwen-2.5-Instruct-3B;dérivé d'un modèle tiers;text-generation;2025-10-08;;non;;161;ahn mamba2 for qwen 2p5 3b
+ByteDance Seed;ByteDance-Seed/AHN-Mamba2-for-Qwen-2.5-Instruct-7B;dérivé d'un modèle tiers;text-generation;2025-10-08;;non;;151;ahn mamba2 for qwen 2p5 7b
+ByteDance Seed;ByteDance-Seed/AHN-Mamba2-for-Qwen-2.5-Instruct-14B;dérivé d'un modèle tiers;text-generation;2025-10-08;0.1;non;;151;ahn mamba2 for qwen 2p5 14b
+ByteDance Seed;ByteDance-Seed/Stable-DiffCoder-8B-Base;checkpoint base (pré-entraîné);text-generation;2026-01-15;8.3;non;;378;stable diffcoder 8b base
+ByteDance Seed;ByteDance-Seed/Stable-DiffCoder-8B-Instruct;modèle (instruct/chat/thinking);text-generation;2026-01-15;8.3;non;;607;stable diffcoder 8b
+ByteDance Seed;ByteDance-Seed/Cola-DLM;modèle (instruct/chat/thinking);text-generation;2026-05-15;;non;;102;cola dlm
+DeepSeek;deepseek-ai/deepseek-coder-6.7b-base;checkpoint base (pré-entraîné);text-generation;2023-10-23;6.7;non;;116165;deepseek coder 6p7b base
+DeepSeek;deepseek-ai/deepseek-coder-1.3b-base;checkpoint base (pré-entraîné);text-generation;2023-10-28;;non;;19897;deepseek coder 1p3b base
+DeepSeek;deepseek-ai/deepseek-coder-33b-base;checkpoint base (pré-entraîné);text-generation;2023-10-28;33.3;non;;1320;deepseek coder 33b base
+DeepSeek;deepseek-ai/deepseek-coder-1.3b-instruct;modèle (instruct/chat/thinking);text-generation;2023-10-29;1.3;non;;39881;deepseek coder 1p3b
+DeepSeek;deepseek-ai/deepseek-coder-6.7b-instruct;modèle (instruct/chat/thinking);text-generation;2023-10-29;6.7;non;;41653;deepseek coder 6p7b
+DeepSeek;deepseek-ai/deepseek-coder-5.7bmqa-base;checkpoint base (pré-entraîné);text-generation;2023-10-31;;non;;956;deepseek coder 5p7bmqa base
+DeepSeek;deepseek-ai/deepseek-coder-33b-instruct;modèle (instruct/chat/thinking);text-generation;2023-11-01;33.3;non;;2836;deepseek coder 33b
+DeepSeek;deepseek-ai/deepseek-llm-7b-base;checkpoint base (pré-entraîné);text-generation;2023-11-29;;non;;24693;deepseek llm 7b base
+DeepSeek;deepseek-ai/deepseek-llm-67b-base;checkpoint base (pré-entraîné);text-generation;2023-11-29;;non;;9360;deepseek llm 67b base
+DeepSeek;deepseek-ai/deepseek-llm-7b-chat;modèle (instruct/chat/thinking);text-generation;2023-11-29;;non;;23587;deepseek llm 7b
+DeepSeek;deepseek-ai/deepseek-llm-67b-chat;modèle (instruct/chat/thinking);text-generation;2023-11-29;;non;DeepSeek LLM 67B Chat;1061;deepseek llm 67b
+DeepSeek;deepseek-ai/deepseek-moe-16b-base;checkpoint base (pré-entraîné);text-generation;2024-01-08;16.4;non;;9694;deepseek moe 16b base
+DeepSeek;deepseek-ai/deepseek-moe-16b-chat;modèle (instruct/chat/thinking);text-generation;2024-01-09;16.4;non;;19923;deepseek moe 16b
+DeepSeek;deepseek-ai/deepseek-coder-7b-base-v1.5;checkpoint base (pré-entraîné);text-generation;2024-01-25;6.9;non;;987;deepseek coder 7b base v1p5
+DeepSeek;deepseek-ai/deepseek-coder-7b-instruct-v1.5;modèle (instruct/chat/thinking);text-generation;2024-01-25;6.9;non;;553939;deepseek coder 7b v1p5
+DeepSeek;deepseek-ai/deepseek-math-7b-base;checkpoint base (pré-entraîné);text-generation;2024-02-05;;non;;3083;deepseek math 7b base
+DeepSeek;deepseek-ai/deepseek-math-7b-rl;modèle (instruct/chat/thinking);text-generation;2024-02-05;6.9;non;;2276;deepseek math 7b rl
+DeepSeek;deepseek-ai/deepseek-math-7b-instruct;modèle (instruct/chat/thinking);text-generation;2024-02-05;;non;;5865;deepseek math 7b
+DeepSeek;deepseek-ai/deepseek-vl-7b-chat;modèle (instruct/chat/thinking);image-text-to-text;2024-03-07;7.3;non;;5467;deepseek vl 7b
+DeepSeek;deepseek-ai/deepseek-vl-1.3b-chat;modèle (instruct/chat/thinking);image-text-to-text;2024-03-07;2.0;non;;6298;deepseek vl 1p3b
+DeepSeek;deepseek-ai/DeepSeek-V2;modèle (instruct/chat/thinking);text-generation;2024-04-22;235.7;oui;DeepSeek-V2-Chat;18553;deepseek v2
+DeepSeek;deepseek-ai/DeepSeek-V2-Chat;modèle (instruct/chat/thinking);text-generation;2024-04-28;235.7;oui;DeepSeek-V2-Chat;22998;deepseek v2
+DeepSeek;deepseek-ai/DeepSeek-V2-Lite;modèle (instruct/chat/thinking);text-generation;2024-05-15;15.7;non;;169411;deepseek v2 lite
+DeepSeek;deepseek-ai/DeepSeek-V2-Lite-Chat;modèle (instruct/chat/thinking);text-generation;2024-05-15;15.7;non;;107601;deepseek v2 lite
+DeepSeek;deepseek-ai/DeepSeek-Coder-V2-Lite-Base;checkpoint base (pré-entraîné);text-generation;2024-06-14;15.7;non;;12549;deepseek coder v2 lite base
+DeepSeek;deepseek-ai/DeepSeek-Coder-V2-Instruct;modèle (instruct/chat/thinking);text-generation;2024-06-14;235.7;oui;DeepSeek-Coder-V2;6791;deepseek coder v2
+DeepSeek;deepseek-ai/DeepSeek-Coder-V2-Base;checkpoint base (pré-entraîné);text-generation;2024-06-14;235.7;non;;2388;deepseek coder v2 base
+DeepSeek;deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct;modèle (instruct/chat/thinking);text-generation;2024-06-14;15.7;oui;DeepSeek Coder V2 Lite Instruct;731256;deepseek coder v2 lite
+DeepSeek;deepseek-ai/ESFT-token-summary-lite;modèle (instruct/chat/thinking);text-generation;2024-07-04;1.2;non;;440;esft token summary lite
+DeepSeek;deepseek-ai/ESFT-gate-math-lite;modèle (instruct/chat/thinking);text-generation;2024-07-04;1.6;non;;311;esft gate math lite
+DeepSeek;deepseek-ai/ESFT-gate-translation-lite;modèle (instruct/chat/thinking);text-generation;2024-07-04;1.1;non;;337;esft gate translation lite
+DeepSeek;deepseek-ai/ESFT-gate-summary-lite;modèle (instruct/chat/thinking);text-generation;2024-07-04;1.7;non;;309;esft gate summary lite
+DeepSeek;deepseek-ai/ESFT-gate-intent-lite;modèle (instruct/chat/thinking);text-generation;2024-07-04;2.1;non;;332;esft gate intent lite
+DeepSeek;deepseek-ai/ESFT-gate-law-lite;modèle (instruct/chat/thinking);text-generation;2024-07-04;1.7;non;;307;esft gate law lite
+DeepSeek;deepseek-ai/ESFT-token-translation-lite;modèle (instruct/chat/thinking);text-generation;2024-07-04;0.9;non;;539;esft token translation lite
+DeepSeek;deepseek-ai/ESFT-vanilla-lite;modèle (instruct/chat/thinking);text-generation;2024-07-04;15.7;non;;407;esft vanilla lite
+DeepSeek;deepseek-ai/ESFT-token-code-lite;modèle (instruct/chat/thinking);text-generation;2024-07-04;1.9;non;;372;esft token code lite
+DeepSeek;deepseek-ai/ESFT-gate-code-lite;modèle (instruct/chat/thinking);text-generation;2024-07-04;2.3;non;;326;esft gate code lite
+DeepSeek;deepseek-ai/ESFT-token-law-lite;modèle (instruct/chat/thinking);text-generation;2024-07-04;1.5;non;;399;esft token law lite
+DeepSeek;deepseek-ai/ESFT-token-math-lite;modèle (instruct/chat/thinking);text-generation;2024-07-04;1.4;non;;389;esft token math lite
+DeepSeek;deepseek-ai/ESFT-token-intent-lite;modèle (instruct/chat/thinking);text-generation;2024-07-04;1.6;non;;384;esft token intent lite
+DeepSeek;deepseek-ai/DeepSeek-V2-Chat-0628;modèle (instruct/chat/thinking);text-generation;2024-07-18;235.7;famille;DeepSeek-V2-Chat;6055;deepseek v2 0628
+DeepSeek;deepseek-ai/DeepSeek-V2.5;modèle (instruct/chat/thinking);text-generation;2024-09-05;235.7;oui;DeepSeek-V2.5;6339;deepseek v2p5
+DeepSeek;deepseek-ai/DeepSeek-Coder-V2-Instruct-0724;modèle (instruct/chat/thinking);text-generation;2024-09-05;235.7;famille;DeepSeek-Coder-V2;731;deepseek coder v2 0724
+DeepSeek;deepseek-ai/Janus-1.3B;modèle (instruct/chat/thinking);any-to-any;2024-10-18;2.1;non;;1992;janus 1p3b
+DeepSeek;deepseek-ai/JanusFlow-1.3B;modèle (instruct/chat/thinking);any-to-any;2024-11-12;2.0;non;;751;janusflow 1p3b
+DeepSeek;deepseek-ai/DeepSeek-V2.5-1210;modèle (instruct/chat/thinking);text-generation;2024-12-10;235.7;famille;DeepSeek-V2.5;2471;deepseek v2p5 1210
+DeepSeek;deepseek-ai/deepseek-vl2;modèle (instruct/chat/thinking);image-text-to-text;2024-12-13;27.5;non;;8489;deepseek vl2
+DeepSeek;deepseek-ai/deepseek-vl2-tiny;modèle (instruct/chat/thinking);image-text-to-text;2024-12-13;3.4;non;;74734;deepseek vl2 tiny
+DeepSeek;deepseek-ai/deepseek-vl2-small;modèle (instruct/chat/thinking);image-text-to-text;2024-12-13;16.1;non;;4897;deepseek vl2 small
+DeepSeek;deepseek-ai/DeepSeek-V3-Base;checkpoint base (pré-entraîné);;2024-12-25;684.5;non;;5257;deepseek v3 base
+DeepSeek;deepseek-ai/DeepSeek-V3;modèle (instruct/chat/thinking);text-generation;2024-12-25;684.5;famille;DeepSeek V3;1476560;deepseek v3
+DeepSeek;deepseek-ai/DeepSeek-R1;modèle (instruct/chat/thinking);text-generation;2025-01-20;684.5;non;DeepSeek R1;1194961;deepseek r1
+DeepSeek;deepseek-ai/DeepSeek-R1-Distill-Qwen-32B;modèle (instruct/chat/thinking);text-generation;2025-01-20;32.8;oui;DeepSeek R1 Distill Qwen 32B;387709;deepseek r1 distill qwen 32b
+DeepSeek;deepseek-ai/DeepSeek-R1-Distill-Qwen-7B;modèle (instruct/chat/thinking);text-generation;2025-01-20;7.6;non;;346084;deepseek r1 distill qwen 7b
+DeepSeek;deepseek-ai/DeepSeek-R1-Distill-Qwen-14B;modèle (instruct/chat/thinking);text-generation;2025-01-20;14.8;oui;DeepSeek R1 Distill Qwen 14B;328763;deepseek r1 distill qwen 14b
+DeepSeek;deepseek-ai/DeepSeek-R1-Distill-Llama-70B;modèle (instruct/chat/thinking);text-generation;2025-01-20;70.6;oui;DeepSeek R1 Distill Llama 70B;52537;deepseek r1 distill llama 70b
+DeepSeek;deepseek-ai/DeepSeek-R1-Zero;modèle (instruct/chat/thinking);text-generation;2025-01-20;684.5;non;;7499;deepseek r1 zero
+DeepSeek;deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B;modèle (instruct/chat/thinking);text-generation;2025-01-20;1.8;oui;DeepSeek R1 Distill Qwen 1.5B;1310983;deepseek r1 distill qwen 1p5b
+DeepSeek;deepseek-ai/DeepSeek-R1-Distill-Llama-8B;modèle (instruct/chat/thinking);text-generation;2025-01-20;8.0;oui;DeepSeek R1 Distill Llama 8B;153758;deepseek r1 distill llama 8b
+DeepSeek;deepseek-ai/Janus-Pro-7B;modèle (instruct/chat/thinking);any-to-any;2025-01-26;;non;;11388;janus pro 7b
+DeepSeek;deepseek-ai/Janus-Pro-1B;modèle (instruct/chat/thinking);any-to-any;2025-01-26;;non;;2997;janus pro 1b
+DeepSeek;deepseek-ai/DeepSeek-V3-0324;modèle (instruct/chat/thinking);text-generation;2025-03-24;684.5;oui;DeepSeek V3 0324;1316981;deepseek v3 0324
+DeepSeek;deepseek-ai/DeepSeek-Prover-V2-671B;modèle (instruct/chat/thinking);text-generation;2025-04-30;684.5;non;;944;deepseek prover v2 671b
+DeepSeek;deepseek-ai/DeepSeek-R1-0528;modèle (instruct/chat/thinking);text-generation;2025-05-28;684.5;non;DeepSeek R1 0528;175864;deepseek r1 0528
+DeepSeek;deepseek-ai/DeepSeek-R1-0528-Qwen3-8B;modèle (instruct/chat/thinking);text-generation;2025-05-29;8.2;oui;DeepSeek R1 0528 Qwen3 8B;558453;deepseek r1 0528 qwen3 8b
+DeepSeek;deepseek-ai/DeepSeek-V3.1-Base;checkpoint base (pré-entraîné);text-generation;2025-08-19;684.5;non;;12176;deepseek v3p1 base
+DeepSeek;deepseek-ai/DeepSeek-V3.1;format (quantif/BF16);text-generation;2025-08-21;684.5;oui;DeepSeek V3.1;358390;deepseek v3p1
+DeepSeek;deepseek-ai/DeepSeek-V3.1-Terminus;format (quantif/BF16);text-generation;2025-09-22;684.5;oui;DeepSeek V3.1 Terminus;18036;deepseek v3p1 terminus
+DeepSeek;deepseek-ai/DeepSeek-V3.2-Exp;modèle (instruct/chat/thinking);text-generation;2025-09-29;685.4;oui;DeepSeek V3.2 Exp;49115;deepseek v3p2 exp
+DeepSeek;deepseek-ai/DeepSeek-V3.2-Exp-Base;checkpoint base (pré-entraîné);text-generation;2025-09-29;685.4;non;;751;deepseek v3p2 exp base
+DeepSeek;deepseek-ai/DeepSeek-OCR;modèle (instruct/chat/thinking);image-text-to-text;2025-10-17;3.3;non;;2043817;deepseek ocr
+DeepSeek;deepseek-ai/DeepSeek-Math-V2;format (quantif/BF16);text-generation;2025-11-27;685.4;non;;656;deepseek math v2
+DeepSeek;deepseek-ai/DeepSeek-V3.2-Speciale;modèle (instruct/chat/thinking);text-generation;2025-11-28;685.4;oui;DeepSeek V3.2 Speciale;3052;deepseek v3p2 speciale
+DeepSeek;deepseek-ai/DeepSeek-V3.2;modèle (instruct/chat/thinking);text-generation;2025-12-01;685.4;oui;DeepSeek V3.2;4779548;deepseek v3p2
+DeepSeek;deepseek-ai/DeepSeek-OCR-2;modèle (instruct/chat/thinking);image-text-to-text;2026-01-27;3.4;non;;673591;deepseek ocr 2
+DeepSeek;deepseek-ai/DeepSeek-V4-Pro;modèle (instruct/chat/thinking);text-generation;2026-04-22;1598.8;famille;DeepSeek V4 Pro 0424;384371;deepseek v4 pro
+DeepSeek;deepseek-ai/DeepSeek-V4-Flash;modèle (instruct/chat/thinking);text-generation;2026-04-22;290.9;famille;DeepSeek V4 Flash 0420;824889;deepseek v4 flash
+DeepSeek;deepseek-ai/DeepSeek-V4-Flash-Base;checkpoint base (pré-entraîné);;2026-04-22;292.0;non;;147478;deepseek v4 flash base
+DeepSeek;deepseek-ai/DeepSeek-V4-Pro-Base;checkpoint base (pré-entraîné);;2026-04-22;1600.8;non;;29025;deepseek v4 pro base
+DeepSeek;deepseek-ai/DeepSeek-V4-Flash-DSpark;tête de décodage spéculatif;text-generation;2026-06-27;165.3;non;;255070;deepseek v4 flash dspark
+DeepSeek;deepseek-ai/DeepSeek-V4-Pro-DSpark;tête de décodage spéculatif;text-generation;2026-06-27;1650.5;non;;3784;deepseek v4 pro dspark
+DeepSeek;deepseek-ai/DeepSeek-V4-Flash-0731;modèle (instruct/chat/thinking);text-generation;2026-07-31;304.2;oui;DeepSeek V4 Flash 0731;4441333;deepseek v4 flash 0731
+DeepSeek;deepseek-ai/DeepSeek-V4-Pro-0813;modèle (instruct/chat/thinking);text-generation;2026-08-13;1650.5;oui;DeepSeek V4 Pro 0813;81171;deepseek v4 pro 0813
+DeepSeek;deepseek-ai/DeepSeek-V4-Flash-Vision-Exp;modèle (instruct/chat/thinking);image-text-to-text;2026-08-31;304.6;famille;DeepSeek V4 Flash 0420;577965;deepseek v4 flash vision exp
+DeepSeek;deepseek-ai/DeepSeek-V4.1-Flash;modèle (instruct/chat/thinking);image-text-to-text;2026-09-10;763.2;oui;DeepSeek V4.1 Flash;1272612;deepseek v4p1 flash
+InclusionAI;inclusionAI/Ling-lite-base;checkpoint base (pré-entraîné);text-generation;2025-02-28;16.8;non;;376;ling lite base
+InclusionAI;inclusionAI/Ling-lite;modèle (instruct/chat/thinking);text-generation;2025-02-28;16.8;non;;1953;ling lite
+InclusionAI;inclusionAI/Ling-plus-base;checkpoint base (pré-entraîné);text-generation;2025-02-28;292.5;non;;273;ling plus base
+InclusionAI;inclusionAI/Ling-plus;modèle (instruct/chat/thinking);text-generation;2025-02-28;292.5;non;;437;ling plus
+InclusionAI;inclusionAI/Ling-Coder-lite;modèle (instruct/chat/thinking);text-generation;2025-03-08;16.8;non;;303;ling coder lite
+InclusionAI;inclusionAI/Ling-Coder-lite-base;checkpoint base (pré-entraîné);text-generation;2025-03-08;16.8;non;;187;ling coder lite base
+InclusionAI;inclusionAI/Ring-lite-distill-preview;modèle (instruct/chat/thinking);text-generation;2025-03-29;16.8;non;;137;ring lite distill preview
+InclusionAI;inclusionAI/Ring-lite-linear-preview;modèle (instruct/chat/thinking);text-generation;2025-04-24;17.1;non;;124;ring lite linear preview
+InclusionAI;inclusionAI/Ming-Lite-Omni;format (quantif/BF16);any-to-any;2025-05-02;19.1;non;;118;ming lite omni
+InclusionAI;inclusionAI/Ming-Lite-Uni;modèle (instruct/chat/thinking);image-text-to-text;2025-05-02;1.6;non;;0;ming lite uni
+InclusionAI;inclusionAI/Ling-lite-1.5;modèle (instruct/chat/thinking);text-generation;2025-05-11;16.8;non;;3286;ling lite 1p5
+InclusionAI;inclusionAI/Ling-lite-base-1.5;checkpoint base (pré-entraîné);text-generation;2025-05-11;16.8;non;;176;ling lite base 1p5
+InclusionAI;inclusionAI/ViLaSR;dérivé d'un modèle tiers;image-text-to-text;2025-06-01;8.3;non;;155;vilasr
+InclusionAI;inclusionAI/AReaL-boba-2-8B-Open;modèle (instruct/chat/thinking);text-generation;2025-06-03;;non;;196;areal boba 2 8b open
+InclusionAI;inclusionAI/AReaL-boba-2-14B-Open;modèle (instruct/chat/thinking);text-generation;2025-06-03;;non;;207;areal boba 2 14b open
+InclusionAI;inclusionAI/AReaL-boba-2-14B;modèle (instruct/chat/thinking);text-generation;2025-06-03;;non;;223;areal boba 2 14b
+InclusionAI;inclusionAI/AReaL-boba-2-8B;modèle (instruct/chat/thinking);text-generation;2025-06-03;;non;;231;areal boba 2 8b
+InclusionAI;inclusionAI/AReaL-boba-2-32B;modèle (instruct/chat/thinking);text-generation;2025-06-03;;non;;200;areal boba 2 32b
+InclusionAI;inclusionAI/Ring-lite;modèle (instruct/chat/thinking);text-generation;2025-06-17;16.8;non;;183;ring lite
+InclusionAI;inclusionAI/Ming-Lite-Omni-1.5;format (quantif/BF16);any-to-any;2025-07-15;18.9;non;;1681;ming lite omni 1p5
+InclusionAI;inclusionAI/Ling-lite-1.5-2506;modèle (instruct/chat/thinking);text-generation;2025-07-23;16.8;non;;155;ling lite 1p5 2506
+InclusionAI;inclusionAI/Ling-lite-1.5-2507;modèle (instruct/chat/thinking);text-generation;2025-08-08;16.8;non;;175;ling lite 1p5 2507
+InclusionAI;inclusionAI/UI-Venus-Ground-7B;modèle (instruct/chat/thinking);image-text-to-text;2025-08-15;8.3;non;;305;ui venus ground 7b
+InclusionAI;inclusionAI/UI-Venus-Ground-72B;modèle (instruct/chat/thinking);image-text-to-text;2025-08-16;73.4;non;;126;ui venus ground 72b
+InclusionAI;inclusionAI/UI-Venus-Navi-7B;modèle (instruct/chat/thinking);image-text-to-text;2025-08-16;8.3;non;;144;ui venus navi 7b
+InclusionAI;inclusionAI/UI-Venus-Navi-72B;modèle (instruct/chat/thinking);image-text-to-text;2025-08-16;73.4;non;;72;ui venus navi 72b
+InclusionAI;inclusionAI/GroveMoE-Inst;modèle (instruct/chat/thinking);text-generation;2025-08-18;32.9;non;;365;grovemoe inst
+InclusionAI;inclusionAI/Rubicon-Preview;modèle (instruct/chat/thinking);text-generation;2025-08-18;30.5;non;;171;rubicon preview
+InclusionAI;inclusionAI/GroveMoE-Base;checkpoint base (pré-entraîné);text-generation;2025-08-18;32.9;non;;83;grovemoe base
+InclusionAI;inclusionAI/Qwen3-32B-AWorld;dérivé d'un modèle tiers;text-generation;2025-08-29;32.8;non;;65;qwen3 32b aworld
+InclusionAI;inclusionAI/Ling-mini-2.0;modèle (instruct/chat/thinking);text-generation;2025-09-08;16.3;oui;Ling-mini-2.0;9711;ling mini 2p0
+InclusionAI;inclusionAI/Ring-mini-2.0;modèle (instruct/chat/thinking);text-generation;2025-09-08;16.3;non;;622;ring mini 2p0
+InclusionAI;inclusionAI/LLaDA-MoE-7B-A1B-Base;checkpoint base (pré-entraîné);text-generation;2025-09-10;7.4;non;;664;llada moe 7b a1b base
+InclusionAI;inclusionAI/Ling-flash-2.0;modèle (instruct/chat/thinking);text-generation;2025-09-17;102.9;oui;Ling-flash-2.0;2178;ling flash 2p0
+InclusionAI;inclusionAI/Ling-flash-base-2.0;checkpoint base (pré-entraîné);text-generation;2025-09-17;106.2;non;;251;ling flash base 2p0
+InclusionAI;inclusionAI/Ring-flash-2.0;modèle (instruct/chat/thinking);text-generation;2025-09-19;102.9;oui;Ring-flash-2.0;700;ring flash 2p0
+InclusionAI;inclusionAI/Ring-mini-linear-2.0;modèle (instruct/chat/thinking);text-generation;2025-09-24;16.4;non;;1140;ring mini linear 2p0
+InclusionAI;inclusionAI/Ring-flash-linear-2.0;modèle (instruct/chat/thinking);text-generation;2025-09-25;104.2;non;;239;ring flash linear 2p0
+InclusionAI;inclusionAI/Ming-UniAudio-16B-A3B;modèle (instruct/chat/thinking);any-to-any;2025-09-29;18.3;non;;144;ming uniaudio 16b a3b
+InclusionAI;inclusionAI/Ming-UniVision-16B-A3B;modèle (instruct/chat/thinking);any-to-any;2025-09-30;18.8;non;;191;ming univision 16b a3b
+InclusionAI;inclusionAI/Ring-mini-linear-2.0-GPTQ-int4;format (quantif/BF16);text-generation;2025-09-30;2.8;non;;95;ring mini linear 2p0 gptq int4
+InclusionAI;inclusionAI/Ring-flash-linear-2.0-GPTQ-int4;format (quantif/BF16);text-generation;2025-09-30;15.4;non;;40;ring flash linear 2p0 gptq int4
+InclusionAI;inclusionAI/Ling-1T;modèle (instruct/chat/thinking);text-generation;2025-10-02;999.7;oui;Ling-1T;2329;ling 1t
+InclusionAI;inclusionAI/Ring-1T;modèle (instruct/chat/thinking);text-generation;2025-10-10;999.7;oui;Ring-1T;764;ring 1t
+InclusionAI;inclusionAI/Ming-flash-omni-Preview;modèle (instruct/chat/thinking);any-to-any;2025-10-14;104.4;non;;2869;ming flash omni preview
+InclusionAI;inclusionAI/Ring-mini-sparse-2.0-exp;modèle (instruct/chat/thinking);text-generation;2025-10-14;16.3;non;;165;ring mini sparse 2p0 exp
+InclusionAI;inclusionAI/LLaDA2.0-mini-preview;modèle (instruct/chat/thinking);text-generation;2025-10-17;16.3;non;;1256;llada2p0 mini preview
+InclusionAI;inclusionAI/Ring-flash-linear-2.0-128k;modèle (instruct/chat/thinking);text-generation;2025-10-21;104.2;non;;146;ring flash linear 2p0 128k
+InclusionAI;inclusionAI/LLaDA2.0-flash-preview;modèle (instruct/chat/thinking);text-generation;2025-10-25;102.9;non;;100;llada2p0 flash preview
+InclusionAI;inclusionAI/LLaDA2.0-mini;modèle (instruct/chat/thinking);text-generation;2025-11-25;16.3;non;;205446;llada2p0 mini
+InclusionAI;inclusionAI/LLaDA2.0-flash;modèle (instruct/chat/thinking);text-generation;2025-11-25;102.9;non;;615;llada2p0 flash
+InclusionAI;inclusionAI/LLaDA2.0-flash-CAP;modèle (instruct/chat/thinking);text-generation;2025-12-10;102.9;non;;122;llada2p0 flash cap
+InclusionAI;inclusionAI/LLaDA2.0-mini-CAP;modèle (instruct/chat/thinking);text-generation;2025-12-10;16.3;non;;318;llada2p0 mini cap
+InclusionAI;inclusionAI/UI-Venus-1.5-2B;modèle (instruct/chat/thinking);image-text-to-text;2026-02-09;2.4;non;;5568;ui venus 1p5 2b
+InclusionAI;inclusionAI/UI-Venus-1.5-8B;modèle (instruct/chat/thinking);image-text-to-text;2026-02-09;8.8;non;;2120;ui venus 1p5 8b
+InclusionAI;inclusionAI/LLaDA2.1-mini;modèle (instruct/chat/thinking);text-generation;2026-02-09;16.3;non;;106706;llada2p1 mini
+InclusionAI;inclusionAI/UI-Venus-1.5-30B-A3B;modèle (instruct/chat/thinking);image-text-to-text;2026-02-09;31.1;non;;1289;ui venus 1p5 30b a3b
+InclusionAI;inclusionAI/LLaDA2.1-flash;modèle (instruct/chat/thinking);text-generation;2026-02-09;102.9;non;;907;llada2p1 flash
+InclusionAI;inclusionAI/Ming-flash-omni-2.0;modèle (instruct/chat/thinking);any-to-any;2026-02-10;104.2;non;;5023;ming flash omni 2p0
+InclusionAI;inclusionAI/Ring-2.5-1T;modèle (instruct/chat/thinking);text-generation;2026-02-10;1012.2;non;;3597;ring 2p5 1t
+InclusionAI;inclusionAI/ZwZ-8B;dérivé d'un modèle tiers;image-text-to-text;2026-02-12;8.8;non;;240;zwz 8b
+InclusionAI;inclusionAI/ZwZ-7B;dérivé d'un modèle tiers;image-text-to-text;2026-02-12;8.3;non;;139;zwz 7b
+InclusionAI;inclusionAI/ZwZ-4B;dérivé d'un modèle tiers;image-text-to-text;2026-02-12;4.8;non;;313;zwz 4b
+InclusionAI;inclusionAI/Ling-2.5-1T;modèle (instruct/chat/thinking);text-generation;2026-02-14;1012.2;non;;854;ling 2p5 1t
+InclusionAI;inclusionAI/AReaL-SEA-235B-A22B;dérivé d'un modèle tiers;text-generation;2026-03-01;235.1;non;;88;areal sea 235b a22b
+InclusionAI;inclusionAI/ZwZ-2B;dérivé d'un modèle tiers;image-text-to-text;2026-03-04;2.4;non;;146;zwz 2b
+InclusionAI;inclusionAI/ZwZ-2B-GGUF;format (quantif/BF16);image-text-to-text;2026-03-05;;non;;176;zwz 2b gguf
+InclusionAI;inclusionAI/ZwZ-4B-GGUF;format (quantif/BF16);image-text-to-text;2026-03-05;;non;;374;zwz 4b gguf
+InclusionAI;inclusionAI/LLaDA2.0-Uni;modèle (instruct/chat/thinking);any-to-any;2026-04-22;16.3;non;;367;llada2p0 uni
+InclusionAI;inclusionAI/Ling-2.6-flash;modèle (instruct/chat/thinking);text-generation;2026-04-28;107.5;oui;Ling 2.6 Flash;8887;ling 2p6 flash
+InclusionAI;inclusionAI/Ling-2.6-1T;modèle (instruct/chat/thinking);text-generation;2026-04-29;1025.4;oui;Ling-2.6-1T;1388;ling 2p6 1t
+InclusionAI;inclusionAI/LLaDA2.0-Uni-FP8;format (quantif/BF16);any-to-any;2026-05-06;16.3;non;;73;llada2p0 uni fp8
+InclusionAI;inclusionAI/Ring-2.6-1T;modèle (instruct/chat/thinking);text-generation;2026-05-14;1025.4;oui;Ring-2.6-1T;1319;ring 2p6 1t
+InclusionAI;inclusionAI/SingGuard-2b;dérivé d'un modèle tiers;image-text-to-text;2026-05-25;2.1;non;;543;singguard 2b
+InclusionAI;inclusionAI/Ling-2.6-flash-base;checkpoint base (pré-entraîné);text-generation;2026-06-02;107.5;non;;343;ling 2p6 flash base
+InclusionAI;inclusionAI/Ling-2.6-1T-base;checkpoint base (pré-entraîné);text-generation;2026-06-02;1025.5;non;;397;ling 2p6 1t base
+InclusionAI;inclusionAI/VISTA-4B;modèle (instruct/chat/thinking);image-text-to-text;2026-06-12;4.5;non;;145;vista 4b
+InclusionAI;inclusionAI/VISTA-9B;modèle (instruct/chat/thinking);image-text-to-text;2026-06-12;9.4;non;;230;vista 9b
+InclusionAI;inclusionAI/SingGuard-NSFA-0.8B;modèle (instruct/chat/thinking);image-text-to-text;2026-07-10;1.1;non;;502;singguard nsfa 0p8b
+InclusionAI;inclusionAI/SingGuard-NSFA-2B;modèle (instruct/chat/thinking);image-text-to-text;2026-07-10;2.7;non;;242;singguard nsfa 2b
+InclusionAI;inclusionAI/SingGuard-NSFA-4B;modèle (instruct/chat/thinking);image-text-to-text;2026-07-10;5.2;non;;215;singguard nsfa 4b
+InclusionAI;inclusionAI/SingGuard-NSFA-9B;modèle (instruct/chat/thinking);image-text-to-text;2026-07-10;9.4;non;;186;singguard nsfa 9b
+InclusionAI;inclusionAI/LLaDA2.2-flash;modèle (instruct/chat/thinking);text-generation;2026-07-16;102.9;non;;614;llada2p2 flash
+InclusionAI;inclusionAI/Ling-3.0-flash;modèle (instruct/chat/thinking);text-generation;2026-08-02;127.5;oui;Ling 3.0 Flash;11547;ling 3p0 flash
+InclusionAI;inclusionAI/Ling-3.0-flash-fp8;format (quantif/BF16);text-generation;2026-08-04;127.5;famille;;1464;ling 3p0 flash fp8
+InclusionAI;inclusionAI/Ling-3.0-flash-int4;format (quantif/BF16);text-generation;2026-08-04;127.5;non;;2754;ling 3p0 flash int4
+InclusionAI;inclusionAI/Ling-3.0-flash-fp4;format (quantif/BF16);text-generation;2026-08-04;65.6;non;;5751;ling 3p0 flash fp4
+InclusionAI;inclusionAI/Ling-3.0-flash-dspark;tête de décodage spéculatif;text-generation;2026-08-09;1.4;non;;2099;ling 3p0 flash dspark
+InclusionAI;inclusionAI/Ling-3.0-tiny;modèle (instruct/chat/thinking);text-generation;2026-08-10;7.9;oui;Ling 3.0 Tiny;14581;ling 3p0 tiny
+InclusionAI;inclusionAI/Ling-3.0-flash-base-midtrain;checkpoint base (pré-entraîné);text-generation;2026-08-11;127.5;non;;311;ling 3p0 flash base midtrain
+InclusionAI;inclusionAI/Ling-3.0-flash-base-30T;checkpoint base (pré-entraîné);text-generation;2026-08-11;127.5;non;;354;ling 3p0 flash base 30t
+InclusionAI;inclusionAI/Ling-3.0-flash-base;checkpoint base (pré-entraîné);text-generation;2026-08-11;127.5;non;;450;ling 3p0 flash base
+InclusionAI;inclusionAI/ArmorOCR;dérivé d'un modèle tiers;image-text-to-text;2026-08-20;8.8;non;;267;armorocr
+InclusionAI;inclusionAI/UI-Venus-2-9B;dérivé d'un modèle tiers;image-text-to-text;2026-08-26;;non;;14941;ui venus 2 9b
+InclusionAI;inclusionAI/Ling-3.0-tiny-GGUF;format (quantif/BF16);text-generation;2026-08-30;;non;;24617;ling 3p0 tiny gguf
+InclusionAI;inclusionAI/Ling-3.0-flash-GGUF;format (quantif/BF16);text-generation;2026-08-31;;non;;7912;ling 3p0 flash gguf
+InclusionAI;inclusionAI/ArmorOCR-GGUF;format (quantif/BF16);image-text-to-text;2026-09-01;;non;;556;armorocr gguf
+InclusionAI;inclusionAI/Ling-3.0-flash-Fin;modèle (instruct/chat/thinking);text-generation;2026-09-03;127.5;oui;Ling-3.0-flash-Fin;2188;ling 3p0 flash fin
+InclusionAI;inclusionAI/Ling-3.0-flash-VL;modèle (instruct/chat/thinking);image-text-to-text;2026-09-04;124.8;oui;Ling-3.0-flash-VL;15103;ling 3p0 flash vl
+InclusionAI;inclusionAI/LLaDA2.2-mini;modèle (instruct/chat/thinking);text-generation;2026-09-05;16.3;non;;1379;llada2p2 mini
+InclusionAI;inclusionAI/LLaDA-UI;modèle (instruct/chat/thinking);image-text-to-text;2026-09-06;16.9;non;;738;llada ui
+InclusionAI;inclusionAI/Ling-3.0-flash-VL-fp8;format (quantif/BF16);image-text-to-text;2026-09-08;124.8;famille;;1006;ling 3p0 flash vl fp8
+InclusionAI;inclusionAI/Ling-3.0-flash-VL-fp4;format (quantif/BF16);image-text-to-text;2026-09-08;64.5;non;;1977;ling 3p0 flash vl fp4
+InclusionAI;inclusionAI/Ling-3.0-flash-VL-int4;format (quantif/BF16);image-text-to-text;2026-09-08;124.8;non;;1081;ling 3p0 flash vl int4
+InclusionAI;inclusionAI/Ling-3.0-flash-Fin-fp8;format (quantif/BF16);text-generation;2026-09-09;127.5;famille;;305;ling 3p0 flash fin fp8
+InclusionAI;inclusionAI/Ling-3.0-flash-Fin-int4;format (quantif/BF16);text-generation;2026-09-09;127.5;non;;272;ling 3p0 flash fin int4
+InclusionAI;inclusionAI/Ling-3.0-flash-Fin-fp4;format (quantif/BF16);text-generation;2026-09-10;65.6;non;;398;ling 3p0 flash fin fp4
+InclusionAI;inclusionAI/Realtime-Venus;modèle (instruct/chat/thinking);any-to-any;2026-09-16;;non;;419;realtime venus
+Kimi;moonshotai/Moonlight-16B-A3B;modèle (instruct/chat/thinking);text-generation;2025-02-22;16.0;non;;17206;moonlight 16b a3b
+Kimi;moonshotai/Moonlight-16B-A3B-Instruct;modèle (instruct/chat/thinking);text-generation;2025-02-22;16.0;non;;30836;moonlight 16b a3b
+Kimi;moonshotai/Kimi-VL-A3B-Thinking;modèle (instruct/chat/thinking);image-text-to-text;2025-04-09;16.4;non;;13624;kimi vl a3b
+Kimi;moonshotai/Kimi-VL-A3B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2025-04-09;16.4;non;;164694;kimi vl a3b
+Kimi;moonshotai/Kimi-Dev-72B;dérivé d'un modèle tiers;text-generation;2025-06-16;72.7;non;;5336;kimi dev 72b
+Kimi;moonshotai/Kimi-VL-A3B-Thinking-2506;modèle (instruct/chat/thinking);image-text-to-text;2025-06-21;16.4;non;;7203;kimi vl a3b 2506
+Kimi;moonshotai/Kimi-K2-Base;checkpoint base (pré-entraîné);text-generation;2025-07-03;1026.5;non;;18662;kimi k2 base
+Kimi;moonshotai/Kimi-K2-Instruct;modèle (instruct/chat/thinking);text-generation;2025-07-11;1026.4;oui;Kimi K2;322418;kimi k2
+Kimi;moonshotai/Kimi-K2-Instruct-0905;modèle (instruct/chat/thinking);text-generation;2025-09-03;1026.5;oui;Kimi K2 0905;59348;kimi k2 0905
+Kimi;moonshotai/Kimi-Linear-48B-A3B-Instruct;modèle (instruct/chat/thinking);text-generation;2025-10-30;49.1;oui;Kimi Linear 48B A3B Instruct;205691;kimi linear 48b a3b
+Kimi;moonshotai/Kimi-Linear-48B-A3B-Base;checkpoint base (pré-entraîné);text-generation;2025-10-30;49.1;non;;124175;kimi linear 48b a3b base
+Kimi;moonshotai/Kimi-K2-Thinking;modèle (instruct/chat/thinking);text-generation;2025-11-04;1026.4;oui;Kimi K2;59763;kimi k2
+Kimi;moonshotai/Kimi-K2.5;modèle (instruct/chat/thinking);image-text-to-text;2026-01-01;1026.9;oui;Kimi K2.5;335725;kimi k2p5
+Kimi;moonshotai/Kimi-K2.6;modèle (instruct/chat/thinking);image-text-to-text;2026-04-14;1026.9;oui;Kimi K2.6;403614;kimi k2p6
+Kimi;moonshotai/Kimi-K2.7-Code;modèle (instruct/chat/thinking);image-text-to-text;2026-06-11;1026.9;oui;Kimi K2.7 Code;114597;kimi k2p7 code
+Kimi;moonshotai/Kimi-K3;modèle (instruct/chat/thinking);image-text-to-text;2026-06-13;2779.9;oui;Kimi K3;1117095;kimi k3
+KwaiKAT;Kwaipilot/KwaiCoder-DS-V2-Lite-Base;checkpoint base (pré-entraîné);text-generation;2024-12-02;15.7;non;;174;kwaicoder ds v2 lite base
+KwaiKAT;Kwaipilot/KwaiCoder-23B-A4B-v1;modèle (instruct/chat/thinking);text-generation;2025-01-22;23.3;non;;262;kwaicoder 23b a4b v1
+KwaiKAT;Kwaipilot/KAT-V1-40B;modèle (instruct/chat/thinking);text-generation;2025-07-20;40.6;non;;151;kat v1 40b
+KwaiKAT;Kwaipilot/KAT-Dev;modèle (instruct/chat/thinking);text-generation;2025-09-15;32.8;non;;548;kat dev
+KwaiKAT;Kwaipilot/HiPO-8B;dérivé d'un modèle tiers;text-generation;2025-09-26;8.2;non;;250;hipo 8b
+KwaiKAT;Kwaipilot/KAT-Dev-72B-Exp;modèle (instruct/chat/thinking);text-generation;2025-10-10;72.7;non;;300;kat dev 72b exp
+KwaiKAT;Kwaipilot/KAT-Dev-FP8;format (quantif/BF16);text-generation;2025-10-10;32.8;non;;40;kat dev fp8
+KwaiKAT;Kwaipilot/KAT-Dev-72B-Exp-FP8;format (quantif/BF16);text-generation;2025-10-10;72.7;non;;35;kat dev 72b exp fp8
+KwaiKAT;Kwaipilot/HiPO-1.7B;dérivé d'un modèle tiers;text-generation;2025-10-31;2.0;non;;138;hipo 1p7b
+KwaiKAT;Kwaipilot/KAT-Coder-V2.5-Dev;modèle (instruct/chat/thinking);text-generation;2026-07-23;34.7;non;;9804;kat coder v2p5 dev
+LongCat;meituan-longcat/LongCat-Flash-Chat;modèle (instruct/chat/thinking);text-generation;2025-08-29;561.9;non;;21238;longcat flash
+LongCat;meituan-longcat/LongCat-Flash-Chat-FP8;format (quantif/BF16);text-generation;2025-08-29;561.9;non;;189;longcat flash fp8
+LongCat;meituan-longcat/LongCat-Flash-Thinking;modèle (instruct/chat/thinking);text-generation;2025-09-21;561.9;non;;303;longcat flash
+LongCat;meituan-longcat/LongCat-Flash-Thinking-FP8;format (quantif/BF16);text-generation;2025-09-21;561.9;non;;80;longcat flash fp8
+LongCat;meituan-longcat/LongCat-Flash-Omni;modèle (instruct/chat/thinking);any-to-any;2025-10-23;560.7;non;;433;longcat flash omni
+LongCat;meituan-longcat/LongCat-Flash-Omni-FP8;format (quantif/BF16);text-generation;2025-10-24;560.7;non;;138;longcat flash omni fp8
+LongCat;meituan-longcat/LongCat-Flash-Thinking-2601;modèle (instruct/chat/thinking);text-generation;2026-01-14;561.9;non;;2129;longcat flash 2601
+LongCat;meituan-longcat/LongCat-HeavyMode-Summary;modèle (instruct/chat/thinking);text-generation;2026-01-14;561.9;non;;201;longcat heavymode summary
+LongCat;meituan-longcat/LongCat-Flash-Thinking-2601-FP8;format (quantif/BF16);text-generation;2026-01-14;561.9;non;;150;longcat flash 2601 fp8
+LongCat;meituan-longcat/LongCat-Flash-Thinking-ZigZag;modèle (instruct/chat/thinking);text-generation;2026-01-23;561.9;non;;262;longcat flash zigzag
+LongCat;meituan-longcat/LongCat-Flash-Lite;modèle (instruct/chat/thinking);text-generation;2026-01-27;69.1;oui;LongCat Flash Lite;3862;longcat flash lite
+LongCat;meituan-longcat/LongCat-Flash-Lite-FP8;format (quantif/BF16);text-generation;2026-02-06;69.1;famille;;5932;longcat flash lite fp8
+LongCat;meituan-longcat/LongCat-Flash-Prover;modèle (instruct/chat/thinking);text-generation;2026-03-20;560.7;non;;243;longcat flash prover
+LongCat;meituan-longcat/LongCat-Next;modèle (instruct/chat/thinking);any-to-any;2026-03-25;74.3;non;;403;longcat next
+LongCat;meituan-longcat/LongCat-2.0-FP8;format (quantif/BF16);text-generation;2026-07-03;1775.7;famille;;920;longcat 2p0 fp8
+LongCat;meituan-longcat/LongCat-2.0-INT8;format (quantif/BF16);text-generation;2026-07-03;1775.9;non;;379;longcat 2p0 int8
+LongCat;meituan-longcat/LongCat-2.0;modèle (instruct/chat/thinking);text-generation;2026-07-05;1775.6;oui;LongCat 2.0;2317;longcat 2p0
+LongCat;meituan-longcat/LongCat-Flash-Lite-Sparse;modèle (instruct/chat/thinking);text-generation;2026-07-31;69.1;non;;960;longcat flash lite sparse
+MiniMax;MiniMaxAI/MiniMax-Text-01;modèle (instruct/chat/thinking);text-generation;2025-01-12;456.1;non;;2620;minimax text 01
+MiniMax;MiniMaxAI/MiniMax-VL-01;modèle (instruct/chat/thinking);image-text-to-text;2025-01-12;456.4;non;;25937;minimax vl 01
+MiniMax;MiniMaxAI/SynLogic-32B;dérivé d'un modèle tiers;text-generation;2025-05-30;32.8;non;;363;synlogic 32b
+MiniMax;MiniMaxAI/SynLogic-Mix-3-32B;dérivé d'un modèle tiers;text-generation;2025-05-30;32.8;non;;311;synlogic mix 3 32b
+MiniMax;MiniMaxAI/SynLogic-7B;dérivé d'un modèle tiers;text-generation;2025-06-03;7.6;non;;711;synlogic 7b
+MiniMax;MiniMaxAI/MiniMax-Text-01-hf;modèle (instruct/chat/thinking);text-generation;2025-06-03;456.1;non;;13313;minimax text 01 hf
+MiniMax;MiniMaxAI/MiniMax-M1-40k;modèle (instruct/chat/thinking);text-generation;2025-06-05;456.1;oui;MiniMax M1 40k;22503;minimax m1 40k
+MiniMax;MiniMaxAI/MiniMax-M1-80k;modèle (instruct/chat/thinking);text-generation;2025-06-13;456.1;oui;MiniMax M1 80k;1673;minimax m1 80k
+MiniMax;MiniMaxAI/MiniMax-M1-80k-hf;modèle (instruct/chat/thinking);text-generation;2025-07-01;456.1;non;MiniMax M1 80k;497;minimax m1 80k hf
+MiniMax;MiniMaxAI/MiniMax-M1-40k-hf;modèle (instruct/chat/thinking);text-generation;2025-07-01;456.1;non;MiniMax M1 40k;447;minimax m1 40k hf
+MiniMax;MiniMaxAI/MiniMax-M2;modèle (instruct/chat/thinking);text-generation;2025-10-22;228.7;oui;MiniMax-M2;218615;minimax m2
+MiniMax;MiniMaxAI/MiniMax-M2.1;modèle (instruct/chat/thinking);text-generation;2025-12-20;228.7;oui;MiniMax-M2.1;9993;minimax m2p1
+MiniMax;MiniMaxAI/MiniMax-M2.5;modèle (instruct/chat/thinking);text-generation;2026-02-12;228.7;oui;MiniMax-M2.5;678392;minimax m2p5
+MiniMax;MiniMaxAI/MiniMax-M2.7;modèle (instruct/chat/thinking);text-generation;2026-04-09;228.7;oui;MiniMax-M2.7;702817;minimax m2p7
+MiniMax;MiniMaxAI/MiniMax-M3;modèle (instruct/chat/thinking);image-text-to-text;2026-06-02;427.0;oui;MiniMax-M3;197786;minimax m3
+MiniMax;MiniMaxAI/MiniMax-M3-MXFP8;format (quantif/BF16);image-text-to-text;2026-06-02;440.3;non;;64236;minimax m3 mxfp8
+Nanbeige;Nanbeige/Nanbeige4-3B-Thinking-2510;modèle (instruct/chat/thinking);text-generation;2025-10-22;;non;;206;nanbeige4 3b 2510
+Nanbeige;Nanbeige/Nanbeige4-3B-Base;checkpoint base (pré-entraîné);text-generation;2025-10-31;3.9;non;;455;nanbeige4 3b base
+Nanbeige;Nanbeige/Nanbeige4-3B-Thinking-2511;modèle (instruct/chat/thinking);text-generation;2025-11-20;3.9;non;;796;nanbeige4 3b 2511
+Nanbeige;Nanbeige/ToolMind-Web-3B;modèle (instruct/chat/thinking);text-generation;2026-01-23;;non;;173;toolmind web 3b
+Nanbeige;Nanbeige/Nanbeige4.1-3B;modèle (instruct/chat/thinking);text-generation;2026-02-10;3.9;oui;Nanbeige4.1-3B;2500;nanbeige4p1 3b
+Nanbeige;Nanbeige/Nanbeige4.2-3B;modèle (instruct/chat/thinking);text-generation;2026-07-21;4.2;non;;113920;nanbeige4p2 3b
+Nanbeige;Nanbeige/Nanbeige4.2-3B-Base;checkpoint base (pré-entraîné);text-generation;2026-07-21;4.2;non;;1199;nanbeige4p2 3b base
+Nanbeige;Nanbeige/Nanbeige4.2-3B-FP8;format (quantif/BF16);text-generation;2026-08-06;4.2;non;;600;nanbeige4p2 3b fp8
+Nanbeige;Nanbeige/Nanbeige4.2-3B-GPTQ-Int8;format (quantif/BF16);text-generation;2026-08-06;1.8;non;;133;nanbeige4p2 3b gptq int8
+Nanbeige;Nanbeige/Nanbeige4.2-3B-DSpark;tête de décodage spéculatif;text-generation;2026-08-31;0.8;non;;597;nanbeige4p2 3b dspark
+Nex AGI;nex-agi/internlm3-8B-Nex-N1;modèle (instruct/chat/thinking);text-generation;2025-11-17;8.8;non;;50;internlm3 8b nex n1
+Nex AGI;nex-agi/Qwen3-32B-Nex-N1;modèle (instruct/chat/thinking);text-generation;2025-11-17;32.8;non;;49;qwen3 32b nex n1
+Nex AGI;nex-agi/DeepSeek-V3.1-Nex-N1;modèle (instruct/chat/thinking);text-generation;2025-11-18;671.1;non;;207;deepseek v3p1 nex n1
+Nex AGI;nex-agi/DeepSeek-V3.1-Nex-N1.1;format (quantif/BF16);text-generation;2026-01-23;682.7;non;;97;deepseek v3p1 nex n1p1
+Nex AGI;nex-agi/Nex-N2-Pro;modèle (instruct/chat/thinking);text-generation;2026-06-03;396.8;non;Nex-N2-Pro;998;nex n2 pro
+Nex AGI;nex-agi/Nex-N2-mini;modèle (instruct/chat/thinking);text-generation;2026-06-04;35.1;non;;885;nex n2 mini
+Nex AGI;nex-agi/Nex-N2-Pro-fp8;format (quantif/BF16);text-generation;2026-06-10;396.8;non;;188;nex n2 pro fp8
+Nex AGI;nex-agi/Nex-N2-Mini-NVFP4;format (quantif/BF16);text-generation;2026-08-12;22.2;non;;184;nex n2 mini nvfp4
+Nex AGI;nex-agi/Nex-N2.5-Max;modèle (instruct/chat/thinking);text-generation;2026-09-07;1600.8;non;;1510;nex n2p5 max
+Nex AGI;nex-agi/Nex-N2.5-mini;modèle (instruct/chat/thinking);text-generation;2026-09-08;35.1;non;;5932;nex n2p5 mini
+Nex AGI;nex-agi/Nex-N2.5-Pro;modèle (instruct/chat/thinking);text-generation;2026-09-08;396.8;non;;3162;nex n2p5 pro
+Nex AGI;nex-agi/Nex-N2.5-Max-DSpark;tête de décodage spéculatif;text-generation;2026-09-28;77.5;non;;119;nex n2p5 max dspark
+Nex AGI;nex-agi/Nex-N2.5-Pro-DFlash;tête de décodage spéculatif;text-generation;2026-09-28;1.3;non;;78;nex n2p5 pro dflash
+OpenBMB;openbmb/cpm-ant-10b;modèle (instruct/chat/thinking);text-generation;2023-01-15;;non;;6554;cpm ant 10b
+OpenBMB;openbmb/cpm-bee-10b;modèle (instruct/chat/thinking);text-generation;2023-05-26;;non;;271;cpm bee 10b
+OpenBMB;openbmb/cpm-bee-5b;modèle (instruct/chat/thinking);text-generation;2023-05-27;;non;;293;cpm bee 5b
+OpenBMB;openbmb/cpm-bee-2b;modèle (instruct/chat/thinking);text-generation;2023-05-27;;non;;336;cpm bee 2b
+OpenBMB;openbmb/cpm-bee-1b;modèle (instruct/chat/thinking);text-generation;2023-05-27;;non;;376;cpm bee 1b
+OpenBMB;openbmb/UltraLM-13b;modèle (instruct/chat/thinking);text-generation;2023-06-26;;non;;182;ultralm 13b
+OpenBMB;openbmb/UltraLM-65b;modèle (instruct/chat/thinking);text-generation;2023-07-18;;non;;423;ultralm 65b
+OpenBMB;openbmb/UltraLM-13b-v2.0;modèle (instruct/chat/thinking);text-generation;2023-09-22;;non;;188;ultralm 13b v2p0
+OpenBMB;openbmb/UltraCM-13b;modèle (instruct/chat/thinking);text-generation;2023-09-22;;non;;165;ultracm 13b
+OpenBMB;openbmb/RLHF-V;modèle (instruct/chat/thinking);text-generation;2023-11-27;;non;;229;rlhf v
+OpenBMB;openbmb/RLHF-V-SFT;modèle (instruct/chat/thinking);text-generation;2023-11-30;;non;;202;rlhf v sft
+OpenBMB;openbmb/MiniCPM-2B-sft-bf16;format (quantif/BF16);text-generation;2024-01-29;;non;;22825;minicpm 2b sft bf16
+OpenBMB;openbmb/MiniCPM-2B-sft-fp32;modèle (instruct/chat/thinking);text-generation;2024-01-30;;non;;380;minicpm 2b sft fp32
+OpenBMB;openbmb/MiniCPM-2B-dpo-bf16;format (quantif/BF16);text-generation;2024-01-30;;non;;605;minicpm 2b dpo bf16
+OpenBMB;openbmb/MiniCPM-2B-dpo-fp32;modèle (instruct/chat/thinking);text-generation;2024-01-30;;non;;235;minicpm 2b dpo fp32
+OpenBMB;openbmb/MiniCPM-2B-dpo-fp16;format (quantif/BF16);text-generation;2024-01-31;;non;;296;minicpm 2b dpo fp16
+OpenBMB;openbmb/MiniCPM-2B-sft-int4;format (quantif/BF16);text-generation;2024-02-01;3.0;non;;187;minicpm 2b sft int4
+OpenBMB;openbmb/MiniCPM-2B-dpo-int4;format (quantif/BF16);text-generation;2024-02-01;3.0;non;;190;minicpm 2b dpo int4
+OpenBMB;openbmb/MiniCPM-2B-dpo-bf16-llama-format;modèle (instruct/chat/thinking);text-generation;2024-02-06;2.7;non;;687;minicpm 2b dpo bf16 llama format
+OpenBMB;openbmb/MiniCPM-2B-sft-fp32-llama-format;modèle (instruct/chat/thinking);text-generation;2024-02-07;;non;;261;minicpm 2b sft fp32 llama format
+OpenBMB;openbmb/MiniCPM-2B-sft-bf16-llama-format;modèle (instruct/chat/thinking);text-generation;2024-02-09;;non;;272;minicpm 2b sft bf16 llama format
+OpenBMB;openbmb/MiniCPM-2B-history;modèle (instruct/chat/thinking);text-generation;2024-03-08;;non;;222;minicpm 2b history
+OpenBMB;openbmb/Eurus-7b-sft;modèle (instruct/chat/thinking);text-generation;2024-04-01;7.2;non;;154;eurus 7b sft
+OpenBMB;openbmb/Eurus-7b-kto;modèle (instruct/chat/thinking);text-generation;2024-04-01;7.2;non;;183;eurus 7b kto
+OpenBMB;openbmb/Eurus-70b-sft;modèle (instruct/chat/thinking);text-generation;2024-04-01;69.0;non;;123;eurus 70b sft
+OpenBMB;openbmb/Eurus-70b-nca;modèle (instruct/chat/thinking);text-generation;2024-04-01;69.0;non;;146;eurus 70b nca
+OpenBMB;openbmb/MiniCPM-MoE-8x2B;modèle (instruct/chat/thinking);text-generation;2024-04-07;;non;;586;minicpm moe 8x2b
+OpenBMB;openbmb/MiniCPM-2B-128k;modèle (instruct/chat/thinking);text-generation;2024-04-09;;non;;530;minicpm 2b 128k
+OpenBMB;openbmb/MiniCPM-1B-sft-bf16;format (quantif/BF16);text-generation;2024-04-10;;non;;3475;minicpm 1b sft bf16
+OpenBMB;openbmb/Eurux-8x22b-nca;modèle (instruct/chat/thinking);text-generation;2024-04-15;140.6;non;;206;eurux 8x22b nca
+OpenBMB;openbmb/Eurux-8x22b-kto;modèle (instruct/chat/thinking);text-generation;2024-04-15;140.6;non;;197;eurux 8x22b kto
+OpenBMB;openbmb/MiniCPM-Llama3-V-2_5;modèle (instruct/chat/thinking);image-text-to-text;2024-05-19;8.5;non;;21168;minicpm llama3 v 2 5
+OpenBMB;openbmb/RLAIF-V-7B;modèle (instruct/chat/thinking);text-generation;2024-05-19;7.1;non;;233;rlaif v 7b
+OpenBMB;openbmb/RLAIF-V-12B;modèle (instruct/chat/thinking);text-generation;2024-05-20;11.6;non;;190;rlaif v 12b
+OpenBMB;openbmb/MiniCPM-S-1B-sft;modèle (instruct/chat/thinking);text-generation;2024-06-03;1.4;non;;403;minicpm s 1b sft
+OpenBMB;openbmb/MiniCPM-S-1B-sft-llama-format;modèle (instruct/chat/thinking);text-generation;2024-06-14;;non;;276;minicpm s 1b sft llama format
+OpenBMB;openbmb/MiniCPM-V-2_6-int4;format (quantif/BF16);image-text-to-text;2024-08-04;8.3;non;;3603;minicpm v 2 6 int4
+OpenBMB;openbmb/MiniCPM-V-2_6;modèle (instruct/chat/thinking);image-text-to-text;2024-08-04;8.1;non;;34853;minicpm v 2 6
+OpenBMB;openbmb/MiniCPM3-4B;modèle (instruct/chat/thinking);text-generation;2024-09-03;;non;;13952;minicpm3 4b
+OpenBMB;openbmb/MiniCPM3-4B-GPTQ-Int4;format (quantif/BF16);text-generation;2024-09-05;4.1;non;;195;minicpm3 4b gptq int4
+OpenBMB;openbmb/MiniCPM-o-2_6;modèle (instruct/chat/thinking);any-to-any;2025-01-12;8.7;non;;150312;minicpm o 2 6
+OpenBMB;openbmb/MiniCPM-o-2_6-gguf;format (quantif/BF16);any-to-any;2025-01-13;;non;;3379;minicpm o 2 6 gguf
+OpenBMB;openbmb/MiniCPM-o-2_6-int4;format (quantif/BF16);any-to-any;2025-01-13;8.7;non;;793;minicpm o 2 6 int4
+OpenBMB;openbmb/AgentCPM-GUI;modèle (instruct/chat/thinking);image-text-to-text;2025-05-08;8.1;non;;269;agentcpm gui
+OpenBMB;openbmb/MiniCPM4-8B;modèle (instruct/chat/thinking);text-generation;2025-06-05;8.2;non;;6937;minicpm4 8b
+OpenBMB;openbmb/MiniCPM4-0.5B;modèle (instruct/chat/thinking);text-generation;2025-06-05;0.4;non;;11088;minicpm4 0p5b
+OpenBMB;openbmb/BitCPM4-0.5B;modèle (instruct/chat/thinking);text-generation;2025-06-05;0.4;non;;317;bitcpm4 0p5b
+OpenBMB;openbmb/MiniCPM4-Survey;modèle (instruct/chat/thinking);text-generation;2025-06-05;8.2;non;;233;minicpm4 survey
+OpenBMB;openbmb/MiniCPM4-MCP;modèle (instruct/chat/thinking);text-generation;2025-06-05;8.2;non;;6164;minicpm4 mcp
+OpenBMB;openbmb/BitCPM4-1B;modèle (instruct/chat/thinking);text-generation;2025-06-05;1.4;non;;248;bitcpm4 1b
+OpenBMB;openbmb/MiniCPM4-8B-Eagle-FRSpec;tête de décodage spéculatif;text-generation;2025-06-05;0.6;non;;189;minicpm4 8b eagle frspec
+OpenBMB;openbmb/MiniCPM4-8B-Eagle-FRSpec-QAT-cpmcu;tête de décodage spéculatif;text-generation;2025-06-05;0.6;non;;303;minicpm4 8b eagle frspec qat cpmcu
+OpenBMB;openbmb/MiniCPM4-8B-Eagle-vLLM;tête de décodage spéculatif;text-generation;2025-06-06;;non;;203;minicpm4 8b eagle vllm
+OpenBMB;openbmb/MiniCPM4-8B-marlin-Eagle-vLLM;tête de décodage spéculatif;text-generation;2025-06-06;;non;;194;minicpm4 8b marlin eagle vllm
+OpenBMB;openbmb/MiniCPM4-8B-marlin-vLLM;tête de décodage spéculatif;text-generation;2025-06-06;8.2;non;;195;minicpm4 8b marlin vllm
+OpenBMB;openbmb/MiniCPM4-8B-marlin-cpmcu;tête de décodage spéculatif;text-generation;2025-06-06;;non;;186;minicpm4 8b marlin cpmcu
+OpenBMB;openbmb/MiniCPM4-8B-mlx;format (quantif/BF16);text-generation;2025-06-07;1.3;non;;122;minicpm4 8b mlx
+OpenBMB;openbmb/MiniCPM4-0.5B-QAT-Int4-unquantized;format (quantif/BF16);text-generation;2025-06-09;0.4;non;;118;minicpm4 0p5b qat int4 unquantized
+OpenBMB;openbmb/MiniCPM4-0.5B-QAT-Int4-GPTQ-format;format (quantif/BF16);text-generation;2025-06-09;0.5;non;;123;minicpm4 0p5b qat int4 gptq format
+OpenBMB;openbmb/MiniCPM4-0.5B-QAT-Int4-GGUF;format (quantif/BF16);text-generation;2025-06-09;;non;;195;minicpm4 0p5b qat int4 gguf
+OpenBMB;openbmb/MiniCPM4-0.5B-mlx;format (quantif/BF16);text-generation;2025-06-09;0.5;non;;216;minicpm4 0p5b mlx
+OpenBMB;openbmb/MiniCPM4-8B-GGUF;format (quantif/BF16);text-generation;2025-06-13;;non;;636;minicpm4 8b gguf
+OpenBMB;openbmb/BitCPM4-0.5B-GGUF;format (quantif/BF16);text-generation;2025-06-13;;non;;88;bitcpm4 0p5b gguf
+OpenBMB;openbmb/BitCPM4-1B-GGUF;format (quantif/BF16);text-generation;2025-06-13;;non;;64;bitcpm4 1b gguf
+OpenBMB;openbmb/RLPR-Gemma2-2B-it;modèle (instruct/chat/thinking);text-generation;2025-06-22;3.2;non;;124;rlpr gemma2 2b
+OpenBMB;openbmb/RLPR-Llama3.1-8B-Inst;modèle (instruct/chat/thinking);text-generation;2025-06-22;8.0;non;;111;rlpr llama3p1 8b inst
+OpenBMB;openbmb/RLPR-Qwen2.5-7B-Base;checkpoint base (pré-entraîné);text-generation;2025-06-22;7.6;non;;175;rlpr qwen2p5 7b base
+OpenBMB;openbmb/MiniCPM-V-4;modèle (instruct/chat/thinking);image-text-to-text;2025-07-12;4.1;non;;43104;minicpm v 4
+OpenBMB;openbmb/MiniCPM-V-4-gguf;format (quantif/BF16);image-text-to-text;2025-07-12;;non;;4483;minicpm v 4 gguf
+OpenBMB;openbmb/MiniCPM-V-4-int4;format (quantif/BF16);image-text-to-text;2025-07-12;4.1;non;;204;minicpm v 4 int4
+OpenBMB;openbmb/MiniCPM-V-4-AWQ;format (quantif/BF16);image-text-to-text;2025-07-14;4.1;non;;171;minicpm v 4 awq
+OpenBMB;openbmb/DensingLaw-ScalingModels;modèle (instruct/chat/thinking);text-generation;2025-07-24;;non;;0;densinglaw scalingmodels
+OpenBMB;openbmb/MiniCPM-V-4_5;modèle (instruct/chat/thinking);image-text-to-text;2025-08-24;8.7;non;;87245;minicpm v 4 5
+OpenBMB;openbmb/MiniCPM-V-4_5-gguf;format (quantif/BF16);image-text-to-text;2025-08-24;;non;;45343;minicpm v 4 5 gguf
+OpenBMB;openbmb/MiniCPM-V-4_5-int4;format (quantif/BF16);image-text-to-text;2025-08-24;8.7;non;;3926;minicpm v 4 5 int4
+OpenBMB;openbmb/MiniCPM-V-4_5-AWQ;format (quantif/BF16);image-text-to-text;2025-08-26;8.7;non;;12796;minicpm v 4 5 awq
+OpenBMB;openbmb/MiniCPM4.1-8B;modèle (instruct/chat/thinking);text-generation;2025-09-02;8.2;non;;6432;minicpm4p1 8b
+OpenBMB;openbmb/MiniCPM4.1-8B-MLX;format (quantif/BF16);text-generation;2025-09-03;1.3;non;;171;minicpm4p1 8b mlx
+OpenBMB;openbmb/MiniCPM4.1-8B-GPTQ;format (quantif/BF16);text-generation;2025-09-04;8.2;non;;367;minicpm4p1 8b gptq
+OpenBMB;openbmb/MiniCPM4.1-8B-AutoAWQ;modèle (instruct/chat/thinking);text-generation;2025-09-04;8.2;non;;207;minicpm4p1 8b autoawq
+OpenBMB;openbmb/MiniCPM4.1-8B-GGUF;format (quantif/BF16);text-generation;2025-09-04;;non;;1300;minicpm4p1 8b gguf
+OpenBMB;openbmb/MiniCPM4.1-8B-Eagle3;tête de décodage spéculatif;text-generation;2025-09-04;;non;;0;minicpm4p1 8b eagle3
+OpenBMB;openbmb/MiniCPM4.1-8B-Marlin;tête de décodage spéculatif;text-generation;2025-09-05;;non;;192;minicpm4p1 8b marlin
+OpenBMB;openbmb/NOSA-8B;modèle (instruct/chat/thinking);text-generation;2026-01-04;8.2;non;;270;nosa 8b
+OpenBMB;openbmb/NOSA-3B;modèle (instruct/chat/thinking);text-generation;2026-01-06;3.6;non;;209;nosa 3b
+OpenBMB;openbmb/AgentCPM-Explore;dérivé d'un modèle tiers;text-generation;2026-01-11;4.0;non;;628;agentcpm explore
+OpenBMB;openbmb/AgentCPM-Report;modèle (instruct/chat/thinking);text-generation;2026-01-19;8.2;non;;272;agentcpm report
+OpenBMB;openbmb/NOSA-1B;modèle (instruct/chat/thinking);text-generation;2026-01-21;;non;;197;nosa 1b
+OpenBMB;openbmb/MiniCPM-o-4_5-gguf;format (quantif/BF16);any-to-any;2026-02-02;;non;;56442;minicpm o 4 5 gguf
+OpenBMB;openbmb/MiniCPM-o-4_5-awq;format (quantif/BF16);any-to-any;2026-02-02;9.4;non;;17507;minicpm o 4 5 awq
+OpenBMB;openbmb/MiniCPM-o-4_5;modèle (instruct/chat/thinking);any-to-any;2026-02-03;9.4;non;;670114;minicpm o 4 5
+OpenBMB;openbmb/MiniCPM-SALA;modèle (instruct/chat/thinking);text-generation;2026-02-11;9.5;non;;3553;minicpm sala
+OpenBMB;openbmb/MiniCPM-V-4.6;modèle (instruct/chat/thinking);image-text-to-text;2026-04-13;1.3;non;;209059;minicpm v 4p6
+OpenBMB;openbmb/SciCore-Mol;modèle (instruct/chat/thinking);text-generation;2026-04-29;8.2;non;;146;scicore mol
+OpenBMB;openbmb/MiniCPM-V-4.6-gguf;format (quantif/BF16);image-text-to-text;2026-05-08;;non;;21911;minicpm v 4p6 gguf
+OpenBMB;openbmb/MiniCPM-V-4.6-Thinking;modèle (instruct/chat/thinking);image-text-to-text;2026-05-08;1.3;non;;70868;minicpm v 4p6
+OpenBMB;openbmb/MiniCPM-V-4_5-GPTQ;format (quantif/BF16);image-text-to-text;2026-05-08;8.7;non;;173;minicpm v 4 5 gptq
+OpenBMB;openbmb/MiniCPM-V-4.6-Thinking-gguf;format (quantif/BF16);image-text-to-text;2026-05-08;;non;;4345;minicpm v 4p6 gguf
+OpenBMB;openbmb/MiniCPM-V-4.6-AWQ;format (quantif/BF16);image-text-to-text;2026-05-09;1.3;non;;20653;minicpm v 4p6 awq
+OpenBMB;openbmb/MiniCPM-V-4.6-BNB;format (quantif/BF16);image-text-to-text;2026-05-09;1.3;non;;39954;minicpm v 4p6 bnb
+OpenBMB;openbmb/MiniCPM-V-4.6-GPTQ;format (quantif/BF16);image-text-to-text;2026-05-09;1.3;non;;36270;minicpm v 4p6 gptq
+OpenBMB;openbmb/MiniCPM-V-4.6-Thinking-GPTQ;format (quantif/BF16);image-text-to-text;2026-05-09;1.3;non;;32560;minicpm v 4p6 gptq
+OpenBMB;openbmb/MiniCPM-V-4.6-Thinking-AWQ;format (quantif/BF16);image-text-to-text;2026-05-09;1.3;non;;26813;minicpm v 4p6 awq
+OpenBMB;openbmb/MiniCPM-V-4.6-Thinking-BNB;format (quantif/BF16);image-text-to-text;2026-05-09;1.3;non;;33879;minicpm v 4p6 bnb
+OpenBMB;openbmb/BitCPM-CANN-0.5B;modèle (instruct/chat/thinking);text-generation;2026-05-15;;non;;2570;bitcpm cann 0p5b
+OpenBMB;openbmb/BitCPM-CANN-1B;modèle (instruct/chat/thinking);text-generation;2026-05-15;;non;;2257;bitcpm cann 1b
+OpenBMB;openbmb/BitCPM-CANN-3B;modèle (instruct/chat/thinking);text-generation;2026-05-15;;non;;2459;bitcpm cann 3b
+OpenBMB;openbmb/BitCPM-CANN-8B;modèle (instruct/chat/thinking);text-generation;2026-05-15;;non;;2579;bitcpm cann 8b
+OpenBMB;openbmb/BitCPM-CANN-3B-gguf;format (quantif/BF16);text-generation;2026-05-16;;non;;300;bitcpm cann 3b gguf
+OpenBMB;openbmb/BitCPM-CANN-8B-gguf;format (quantif/BF16);text-generation;2026-05-16;;non;;404;bitcpm cann 8b gguf
+OpenBMB;openbmb/BitCPM-CANN-0.5B-gguf;format (quantif/BF16);text-generation;2026-05-16;;non;;289;bitcpm cann 0p5b gguf
+OpenBMB;openbmb/BitCPM-CANN-1B-gguf;format (quantif/BF16);text-generation;2026-05-16;;non;;535;bitcpm cann 1b gguf
+OpenBMB;openbmb/BitCPM-CANN-0.5B-unquantized;modèle (instruct/chat/thinking);text-generation;2026-05-18;;non;;2597;bitcpm cann 0p5b unquantized
+OpenBMB;openbmb/BitCPM-CANN-1B-unquantized;modèle (instruct/chat/thinking);text-generation;2026-05-18;;non;;2264;bitcpm cann 1b unquantized
+OpenBMB;openbmb/BitCPM-CANN-3B-unquantized;modèle (instruct/chat/thinking);text-generation;2026-05-18;;non;;2505;bitcpm cann 3b unquantized
+OpenBMB;openbmb/BitCPM-CANN-8B-unquantized;modèle (instruct/chat/thinking);text-generation;2026-05-18;;non;;2682;bitcpm cann 8b unquantized
+OpenBMB;openbmb/MiniCPM5-1B;modèle (instruct/chat/thinking);text-generation;2026-05-21;1.1;oui;MiniCPM5-1B;358350;minicpm5 1b
+OpenBMB;openbmb/MiniCPM5-1B-Base;checkpoint base (pré-entraîné);text-generation;2026-05-21;1.1;non;;6526;minicpm5 1b base
+OpenBMB;openbmb/MiniCPM5-1B-SFT;modèle (instruct/chat/thinking);text-generation;2026-05-21;1.1;non;;5423;minicpm5 1b sft
+OpenBMB;openbmb/MiniCPM5-1B-GGUF;format (quantif/BF16);text-generation;2026-05-24;;non;;45505;minicpm5 1b gguf
+OpenBMB;openbmb/MiniCPM5-1B-MLX;format (quantif/BF16);text-generation;2026-05-24;0.2;non;;42122;minicpm5 1b mlx
+OpenBMB;openbmb/MiniCPM-o-4_5-GPTQ;format (quantif/BF16);any-to-any;2026-06-02;9.4;non;;691;minicpm o 4 5 gptq
+OpenBMB;openbmb/MiniCPM-V-4-GPTQ;format (quantif/BF16);image-text-to-text;2026-06-02;4.1;non;;98;minicpm v 4 gptq
+OpenBMB;openbmb/MiniCPM-o-2_6-GPTQ;format (quantif/BF16);any-to-any;2026-06-03;8.7;non;;94;minicpm o 2 6 gptq
+OpenBMB;openbmb/MiniCPM-V-2_6-GPTQ;format (quantif/BF16);image-text-to-text;2026-06-04;8.1;non;;106;minicpm v 2 6 gptq
+OpenBMB;openbmb/MiniCPM-Llama3-V-2_5-GPTQ;format (quantif/BF16);image-text-to-text;2026-06-04;8.5;non;;101;minicpm llama3 v 2 5 gptq
+OpenBMB;openbmb/UltraX-0.6B-Preview;modèle (instruct/chat/thinking);text-generation;2026-06-10;;non;;0;ultrax 0p6b preview
+OpenBMB;openbmb/MathForm-8B;dérivé d'un modèle tiers;text-generation;2026-08-14;8.2;non;;551;mathform 8b
+OpenBMB;openbmb/MiniCPM5-2B-Base;checkpoint base (pré-entraîné);text-generation;2026-08-27;2.5;non;;11734;minicpm5 2b base
+OpenBMB;openbmb/MiniCPM5-2B-SFT;modèle (instruct/chat/thinking);text-generation;2026-08-27;2.5;non;;5652;minicpm5 2b sft
+OpenBMB;openbmb/MiniCPM5-2B-Midtrain;modèle (instruct/chat/thinking);text-generation;2026-09-01;2.5;non;;4340;minicpm5 2b midtrain
+OpenBMB;openbmb/MiniCPM5-2B-GGUF;format (quantif/BF16);text-generation;2026-09-05;;non;;219159;minicpm5 2b gguf
+OpenBMB;openbmb/MiniCPM5-2B-MLX;format (quantif/BF16);text-generation;2026-09-05;2.5;non;;541460;minicpm5 2b mlx
+OpenBMB;openbmb/MiniCPM5-2B;modèle (instruct/chat/thinking);text-generation;2026-09-06;2.5;oui;MiniCPM5-2B;1265771;minicpm5 2b
+OpenBMB;openbmb/MiniCPM5-2B-DSpark;tête de décodage spéculatif;text-generation;2026-09-06;0.3;non;;1074751;minicpm5 2b dspark
+OpenBMB;openbmb/JustRL-II-base-model;checkpoint base (pré-entraîné);text-generation;2026-09-07;;non;;726;justrl ii base model
+OpenBMB;openbmb/MiniCPM5-2B-GPTQ;format (quantif/BF16);text-generation;2026-09-07;2.5;non;;4015;minicpm5 2b gptq
+OpenBMB;openbmb/MiniCPM5-2B-DSpark-GGUF;format (quantif/BF16);text-generation;2026-09-09;;non;;7288;minicpm5 2b dspark gguf
+OpenBMB;openbmb/MiniCPM-V-4.7-1B;modèle (instruct/chat/thinking);image-text-to-text;2026-10-06;1.6;non;;263;minicpm v 4p7 1b
+OpenBMB;openbmb/MiniCPM-V-4.7-35B-A3B-gguf;format (quantif/BF16);image-text-to-text;2026-10-06;;non;;10080;minicpm v 4p7 35b a3b gguf
+OpenBMB;openbmb/MiniCPM-V-4.7-1B-gguf;format (quantif/BF16);image-text-to-text;2026-10-06;;non;;2064;minicpm v 4p7 1b gguf
+OpenBMB;openbmb/MiniCPM-V-4.7-1B-int4;format (quantif/BF16);image-text-to-text;2026-10-06;1.6;non;;25;minicpm v 4p7 1b int4
+OpenBMB;openbmb/MiniCPM-V-4.7-1B-AWQ;format (quantif/BF16);image-text-to-text;2026-10-06;1.6;non;;24;minicpm v 4p7 1b awq
+OpenBMB;openbmb/MiniCPM-V-4.7-1B-GPTQ;format (quantif/BF16);image-text-to-text;2026-10-06;1.3;non;;34;minicpm v 4p7 1b gptq
+OpenBMB;openbmb/MiniCPM-V-4.7-35B-A3B;modèle (instruct/chat/thinking);image-text-to-text;2026-10-07;35.2;non;;630;minicpm v 4p7 35b a3b
+OpenBMB;openbmb/MiniCPM-V-4.7-1B-DSpark;tête de décodage spéculatif;text-generation;2026-10-08;0.2;non;;48;minicpm v 4p7 1b dspark
+OpenBMB;openbmb/MiniCPM-V-4.7-35B-A3B-DSpark;tête de décodage spéculatif;text-generation;2026-10-08;0.4;non;;165;minicpm v 4p7 35b a3b dspark
+OpenBMB;openbmb/MiniCPM-V-4.7-35B-A3B-FP8;format (quantif/BF16);image-text-to-text;2026-10-08;35.2;non;;316;minicpm v 4p7 35b a3b fp8
+OpenBMB;openbmb/MiniCPM-V-4.7-35B-A3B-GPTQ;format (quantif/BF16);image-text-to-text;2026-10-09;7.3;non;;41;minicpm v 4p7 35b a3b gptq
+OpenBMB;openbmb/MiniCPM-V-4.7-35B-A3B-AWQ;format (quantif/BF16);image-text-to-text;2026-10-09;7.3;non;;82;minicpm v 4p7 35b a3b awq
+OpenBMB;openbmb/MiniCPM-V-4.7-35B-A3B-int4;format (quantif/BF16);image-text-to-text;2026-10-09;7.3;non;;72;minicpm v 4p7 35b a3b int4
+StepFun;stepfun-ai/GOT-OCR2_0;modèle (instruct/chat/thinking);image-text-to-text;2024-09-12;0.7;non;;468748;got ocr2 0
+StepFun;stepfun-ai/GOT-OCR-2.0-hf;modèle (instruct/chat/thinking);image-text-to-text;2024-11-22;0.6;non;;10915;got ocr 2p0 hf
+StepFun;stepfun-ai/Step-Audio-Chat;modèle (instruct/chat/thinking);audio-text-to-text;2025-02-13;131.9;non;;450;step audio
+StepFun;stepfun-ai/step3;modèle (instruct/chat/thinking);image-text-to-text;2025-07-28;321.0;non;;51215;step3
+StepFun;stepfun-ai/step3-fp8;format (quantif/BF16);image-text-to-text;2025-07-31;;non;;257;step3 fp8
+StepFun;stepfun-ai/StepFun-Prover-Preview-7B;dérivé d'un modèle tiers;text-generation;2025-08-13;7.6;non;;219;stepfun prover preview 7b
+StepFun;stepfun-ai/StepFun-Prover-Preview-32B;dérivé d'un modèle tiers;text-generation;2025-08-13;32.8;non;;233;stepfun prover preview 32b
+StepFun;stepfun-ai/StepFun-Formalizer-7B;dérivé d'un modèle tiers;text-generation;2025-08-19;7.6;non;;385;stepfun formalizer 7b
+StepFun;stepfun-ai/StepFun-Formalizer-32B;dérivé d'un modèle tiers;text-generation;2025-08-19;32.8;non;;229;stepfun formalizer 32b
+StepFun;stepfun-ai/Step-Audio-2-mini;modèle (instruct/chat/thinking);any-to-any;2025-08-28;8.3;non;;1734;step audio 2 mini
+StepFun;stepfun-ai/Step-Audio-R1;modèle (instruct/chat/thinking);audio-text-to-text;2025-11-18;33.5;non;;17;step audio r1
+StepFun;stepfun-ai/GELab-Zero-4B-preview;dérivé d'un modèle tiers;image-text-to-text;2025-11-28;4.4;non;;383;gelab zero 4b preview
+StepFun;stepfun-ai/PaCoRe-8B;modèle (instruct/chat/thinking);text-generation;2025-12-09;8.2;non;;296;pacore 8b
+StepFun;stepfun-ai/RLVR-8B-0926;dérivé d'un modèle tiers;text-generation;2025-12-09;8.2;non;;287;rlvr 8b 0926
+StepFun;stepfun-ai/Step3-VL-10B;modèle (instruct/chat/thinking);image-text-to-text;2026-01-13;10.2;oui;Step3 VL 10B;23297;step3 vl 10b
+StepFun;stepfun-ai/Step3-VL-10B-Base;checkpoint base (pré-entraîné);image-text-to-text;2026-01-13;10.2;non;;345;step3 vl 10b base
+StepFun;stepfun-ai/Step-Audio-R1.1;modèle (instruct/chat/thinking);audio-text-to-text;2026-01-14;33.5;non;;922;step audio r1p1
+StepFun;stepfun-ai/Step-3.5-Flash;modèle (instruct/chat/thinking);text-generation;2026-02-01;199.4;oui;Step 3.5 Flash;264837;step 3p5 flash
+StepFun;stepfun-ai/Step-3.5-Flash-FP8;format (quantif/BF16);text-generation;2026-02-01;199.4;famille;;571;step 3p5 flash fp8
+StepFun;stepfun-ai/Step-3.5-Flash-GGUF-Q4_K_S;format (quantif/BF16);text-generation;2026-02-01;;non;;665;step 3p5 flash gguf q4 k s
+StepFun;stepfun-ai/Step3-VL-10B-FP8;format (quantif/BF16);image-text-to-text;2026-02-02;;famille;;808;step3 vl 10b fp8
+StepFun;stepfun-ai/Step-3.5-Flash-Base-Midtrain;checkpoint base (pré-entraîné);text-generation;2026-03-02;197.8;non;;380;step 3p5 flash base midtrain
+StepFun;stepfun-ai/Step-3.5-Flash-Base;checkpoint base (pré-entraîné);text-generation;2026-03-02;197.8;non;;449;step 3p5 flash base
+StepFun;stepfun-ai/Step-3.7-Flash;modèle (instruct/chat/thinking);image-text-to-text;2026-05-23;201.4;oui;Step 3.7 Flash;22442;step 3p7 flash
+StepFun;stepfun-ai/Step-3.7-Flash-FP8;format (quantif/BF16);image-text-to-text;2026-05-23;201.4;famille;;4953;step 3p7 flash fp8
+StepFun;stepfun-ai/Step-3.7-Flash-NVFP4;format (quantif/BF16);image-text-to-text;2026-05-27;103.8;non;;187485;step 3p7 flash nvfp4
+StepFun;stepfun-ai/Step-3.7-Flash-GGUF;format (quantif/BF16);image-text-to-text;2026-05-28;;non;;4722;step 3p7 flash gguf
+Tencent;tencent/Tencent-Hunyuan-Large;modèle (instruct/chat/thinking);text-generation;2024-10-22;;non;;670;tencent hunyuan large
+Tencent;tencent/Hunyuan-7B-Pretrain-0124;modèle (instruct/chat/thinking);text-generation;2025-01-24;;non;;227;hunyuan 7b pretrain 0124
+Tencent;tencent/Hunyuan-7B-Instruct-0124;modèle (instruct/chat/thinking);text-generation;2025-01-24;;non;;333;hunyuan 7b 0124
+Tencent;tencent/Hunyuan-A13B-Instruct;modèle (instruct/chat/thinking);text-generation;2025-06-25;80.4;non;;72865;hunyuan a13b
+Tencent;tencent/Hunyuan-A13B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2025-06-26;80.4;non;;237;hunyuan a13b gptq int4
+Tencent;tencent/Hunyuan-A13B-Instruct-FP8;format (quantif/BF16);text-generation;2025-06-26;80.4;non;;552;hunyuan a13b fp8
+Tencent;tencent/Hunyuan-A13B-Pretrain;modèle (instruct/chat/thinking);text-generation;2025-06-27;80.4;non;;558;hunyuan a13b pretrain
+Tencent;tencent/Hunyuan-0.5B-Pretrain;modèle (instruct/chat/thinking);text-generation;2025-07-28;0.5;non;;638;hunyuan 0p5b pretrain
+Tencent;tencent/Hunyuan-1.8B-Pretrain;modèle (instruct/chat/thinking);text-generation;2025-07-28;1.8;non;;918;hunyuan 1p8b pretrain
+Tencent;tencent/Hunyuan-4B-Pretrain;modèle (instruct/chat/thinking);text-generation;2025-07-28;4.2;non;;673;hunyuan 4b pretrain
+Tencent;tencent/Hunyuan-7B-Pretrain;modèle (instruct/chat/thinking);text-generation;2025-07-28;7.5;non;;368;hunyuan 7b pretrain
+Tencent;tencent/Hunyuan-0.5B-Instruct;modèle (instruct/chat/thinking);text-generation;2025-07-30;0.5;non;;1616;hunyuan 0p5b
+Tencent;tencent/Hunyuan-1.8B-Instruct;modèle (instruct/chat/thinking);text-generation;2025-07-30;1.8;non;;3691;hunyuan 1p8b
+Tencent;tencent/Hunyuan-4B-Instruct;modèle (instruct/chat/thinking);text-generation;2025-07-30;4.2;non;;932;hunyuan 4b
+Tencent;tencent/Hunyuan-7B-Instruct;modèle (instruct/chat/thinking);text-generation;2025-07-30;7.5;non;;20657;hunyuan 7b
+Tencent;tencent/Hunyuan-0.5B-Instruct-FP8;format (quantif/BF16);text-generation;2025-07-30;0.5;non;;97;hunyuan 0p5b fp8
+Tencent;tencent/Hunyuan-1.8B-Instruct-FP8;format (quantif/BF16);text-generation;2025-07-30;1.8;non;;84;hunyuan 1p8b fp8
+Tencent;tencent/Hunyuan-4B-Instruct-FP8;format (quantif/BF16);text-generation;2025-07-30;4.2;non;;94;hunyuan 4b fp8
+Tencent;tencent/Hunyuan-7B-Instruct-FP8;format (quantif/BF16);text-generation;2025-07-30;7.5;non;;114;hunyuan 7b fp8
+Tencent;tencent/Hunyuan-7B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2025-07-30;7.5;non;;126;hunyuan 7b gptq int4
+Tencent;tencent/Hunyuan-4B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2025-07-30;4.2;non;;92;hunyuan 4b gptq int4
+Tencent;tencent/Hunyuan-1.8B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2025-07-30;1.8;non;;95;hunyuan 1p8b gptq int4
+Tencent;tencent/Hunyuan-0.5B-Instruct-GPTQ-Int4;format (quantif/BF16);text-generation;2025-07-30;0.5;non;;83;hunyuan 0p5b gptq int4
+Tencent;tencent/Hunyuan-0.5B-Instruct-AWQ-Int4;format (quantif/BF16);text-generation;2025-07-31;0.5;non;;75;hunyuan 0p5b awq int4
+Tencent;tencent/Hunyuan-1.8B-Instruct-AWQ-Int4;format (quantif/BF16);text-generation;2025-07-31;1.8;non;;71;hunyuan 1p8b awq int4
+Tencent;tencent/Hunyuan-4B-Instruct-AWQ-Int4;format (quantif/BF16);text-generation;2025-07-31;4.2;non;;78;hunyuan 4b awq int4
+Tencent;tencent/Hunyuan-7B-Instruct-AWQ-Int4;format (quantif/BF16);text-generation;2025-07-31;7.5;non;;291;hunyuan 7b awq int4
+Tencent;tencent/POINTS-Reader;modèle (instruct/chat/thinking);image-text-to-text;2025-08-15;4.1;non;;326;points reader
+Tencent;tencent/DeepSeek-V3.1-Terminus-W4AFP8;format (quantif/BF16);text-generation;2025-10-28;349.2;non;;560;deepseek v3p1 terminus w4afp8
+Tencent;tencent/DRIVE-SFT;dérivé d'un modèle tiers;text-generation;2025-11-12;32.8;non;;147;drive sft
+Tencent;tencent/DRIVE-RL;modèle (instruct/chat/thinking);text-generation;2025-11-12;32.8;non;;143;drive rl
+Tencent;tencent/HunyuanOCR;modèle (instruct/chat/thinking);image-text-to-text;2025-11-18;1.1;non;;924411;hunyuanocr
+Tencent;tencent/WeDLM-7B-Base;dérivé d'un modèle tiers;text-generation;2025-12-25;7.6;non;;235;wedlm 7b base
+Tencent;tencent/WeDLM-7B-Instruct;modèle (instruct/chat/thinking);text-generation;2025-12-25;7.6;non;;283;wedlm 7b
+Tencent;tencent/WeDLM-8B-Base;dérivé d'un modèle tiers;text-generation;2025-12-25;8.2;non;;237;wedlm 8b base
+Tencent;tencent/WeDLM-8B-Instruct;modèle (instruct/chat/thinking);text-generation;2025-12-25;8.2;non;;366;wedlm 8b
+Tencent;tencent/Youtu-LLM-2B-Base;checkpoint base (pré-entraîné);text-generation;2025-12-31;2.0;non;;1185;youtu llm 2b base
+Tencent;tencent/Youtu-LLM-2B;modèle (instruct/chat/thinking);text-generation;2025-12-31;2.0;non;;12611;youtu llm 2b
+Tencent;tencent/Youtu-LLM-2B-GGUF;format (quantif/BF16);text-generation;2026-01-05;;non;;1016;youtu llm 2b gguf
+Tencent;tencent/TCAndon-Router;dérivé d'un modèle tiers;text-generation;2026-01-07;4.0;non;;158;tcandon router
+Tencent;tencent/Youtu-Parsing;modèle (instruct/chat/thinking);image-text-to-text;2026-01-23;2.5;non;;492;youtu parsing
+Tencent;tencent/Youtu-VL-4B-Instruct;modèle (instruct/chat/thinking);image-text-to-text;2026-01-23;5.3;non;;1812;youtu vl 4b
+Tencent;tencent/Youtu-VL-4B-Instruct-GGUF;format (quantif/BF16);image-text-to-text;2026-01-23;;non;;1721;youtu vl 4b gguf
+Tencent;tencent/POINTS-GUI-G;dérivé d'un modèle tiers;image-text-to-text;2026-02-03;8.9;non;;453;points gui g
+Tencent;tencent/Penguin-VL-8B;dérivé d'un modèle tiers;text-generation;2026-03-05;8.7;non;;509;penguin vl 8b
+Tencent;tencent/Penguin-VL-2B;dérivé d'un modèle tiers;text-generation;2026-03-05;2.2;non;;719;penguin vl 2b
+Tencent;tencent/POINTS-Seeker;dérivé d'un modèle tiers;text-generation;2026-03-24;8.9;non;;198;points seeker
+Tencent;tencent/Sequential-Hidden-Decoding-8B-n8-Instruct;dérivé d'un modèle tiers;text-generation;2026-03-31;12.5;non;;242;sequential hidden decoding 8b n8
+Tencent;tencent/HY-Embodied-0.5;modèle (instruct/chat/thinking);image-text-to-text;2026-04-02;3.8;non;;352;hy embodied 0p5
+Tencent;tencent/Unified_Audio_Schema;dérivé d'un modèle tiers;audio-text-to-text;2026-04-03;8.3;non;;107;unified audio schema
+Tencent;tencent/Hy3-preview-Base;checkpoint base (pré-entraîné);text-generation;2026-04-13;298.8;non;;390;hy3 preview base
+Tencent;tencent/Hy3-preview;modèle (instruct/chat/thinking);text-generation;2026-04-13;298.8;oui;Hy3;105028;hy3 preview
+Tencent;tencent/HY-Embodied-0.5-X;modèle (instruct/chat/thinking);image-text-to-text;2026-04-23;3.8;non;;487;hy embodied 0p5 x
+Tencent;tencent/Hy3;modèle (instruct/chat/thinking);text-generation;2026-07-02;298.8;oui;Hy3;578301;hy3
+Tencent;tencent/Hy3-FP8;format (quantif/BF16);text-generation;2026-07-04;298.8;famille;;54140;hy3 fp8
+Tencent;tencent/HiLS-Attention-7B;dérivé d'un modèle tiers;text-generation;2026-07-09;7.3;non;;556;hils attention 7b
+Tencent;tencent/Hy-Embodied-RxBrain-1.0;modèle (instruct/chat/thinking);any-to-any;2026-07-14;6.2;non;;412;hy embodied rxbrain 1p0
+Tencent;tencent/Hy-Embodied-VLM-1.0;modèle (instruct/chat/thinking);image-text-to-text;2026-07-14;30.5;non;;654;hy embodied vlm 1p0
+Tencent;tencent/UI-Mate-27B;dérivé d'un modèle tiers;image-text-to-text;2026-08-14;27.4;non;;783;ui mate 27b
+Tencent;tencent/UI-Mate-9B;dérivé d'un modèle tiers;image-text-to-text;2026-08-14;9.4;non;;876;ui mate 9b
+Tencent;tencent/UI-Mate-democua-27B;dérivé d'un modèle tiers;image-text-to-text;2026-08-14;27.4;non;;486;ui mate democua 27b
+Tencent;tencent/Hy4-preview;modèle (instruct/chat/thinking);text-generation;2026-08-27;780.0;non;;25379;hy4 preview
+Tencent;tencent/Hy4-preview-FP8;format (quantif/BF16);text-generation;2026-08-27;803.5;non;;9111;hy4 preview fp8
+Tencent;tencent/ContextPilot-8B;dérivé d'un modèle tiers;text-generation;2026-08-27;8.2;non;;747;contextpilot 8b
+Tencent;tencent/ContextPilot-14B;dérivé d'un modèle tiers;text-generation;2026-08-27;14.8;non;;860;contextpilot 14b
+Tencent;tencent/ContextPilot-E4B;dérivé d'un modèle tiers;text-generation;2026-08-27;7.9;non;;813;contextpilot e4b
+Tencent;tencent/Simple-Attention-Sparsification;dérivé d'un modèle tiers;text-generation;2026-09-14;;non;;0;simple attention sparsification
+Tencent;tencent/Youtu-Parsing-Omni;modèle (instruct/chat/thinking);image-text-to-text;2026-10-09;5.3;non;;966;youtu parsing omni
+Xiaomi;XiaomiMiMo/MiMo-7B-SFT;modèle (instruct/chat/thinking);text-generation;2025-04-29;7.8;non;;992;mimo 7b sft
+Xiaomi;XiaomiMiMo/MiMo-7B-Base;checkpoint base (pré-entraîné);text-generation;2025-04-29;7.8;non;;15602;mimo 7b base
+Xiaomi;XiaomiMiMo/MiMo-7B-RL;modèle (instruct/chat/thinking);text-generation;2025-04-29;7.8;non;;31884;mimo 7b rl
+Xiaomi;XiaomiMiMo/MiMo-7B-RL-Zero;modèle (instruct/chat/thinking);text-generation;2025-04-29;7.8;non;;301;mimo 7b rl zero
+Xiaomi;XiaomiMiMo/MiMo-VL-7B-RL;modèle (instruct/chat/thinking);image-text-to-text;2025-05-30;8.3;non;;1201;mimo vl 7b rl
+Xiaomi;XiaomiMiMo/MiMo-VL-7B-SFT;modèle (instruct/chat/thinking);image-text-to-text;2025-05-30;8.3;non;;488;mimo vl 7b sft
+Xiaomi;XiaomiMiMo/MiMo-7B-RL-0530;modèle (instruct/chat/thinking);text-generation;2025-05-30;7.8;non;;639;mimo 7b rl 0530
+Xiaomi;XiaomiMiMo/MiMo-VL-7B-SFT-2508;modèle (instruct/chat/thinking);image-text-to-text;2025-08-07;8.3;non;;953;mimo vl 7b sft 2508
+Xiaomi;XiaomiMiMo/MiMo-VL-7B-RL-2508;modèle (instruct/chat/thinking);image-text-to-text;2025-08-07;8.3;non;;1679;mimo vl 7b rl 2508
+Xiaomi;XiaomiMiMo/MiMo-Audio-7B-Instruct;modèle (instruct/chat/thinking);any-to-any;2025-09-18;8.0;non;;1753;mimo audio 7b
+Xiaomi;XiaomiMiMo/MiMo-Audio-7B-Base;checkpoint base (pré-entraîné);any-to-any;2025-09-18;8.0;non;;330;mimo audio 7b base
+Xiaomi;XiaomiMiMo/MiMo-Embodied-7B;modèle (instruct/chat/thinking);image-text-to-text;2025-11-19;8.3;non;;893;mimo embodied 7b
+Xiaomi;XiaomiMiMo/MiMo-V2-Flash;modèle (instruct/chat/thinking);text-generation;2025-12-16;309.8;oui;MiMo-V2-Flash;83597;mimo v2 flash
+Xiaomi;XiaomiMiMo/MiMo-V2-Flash-Base;format (quantif/BF16);text-generation;2025-12-16;309.8;non;;674;mimo v2 flash base
+Xiaomi;XiaomiMiMo/MiMo-V2.5-Pro;modèle (instruct/chat/thinking);text-generation;2026-04-27;1023.2;oui;MiMo-V2.5-Pro;20668;mimo v2p5 pro
+Xiaomi;XiaomiMiMo/MiMo-V2.5-Pro-Base;checkpoint base (pré-entraîné);text-generation;2026-04-27;1023.2;non;;821;mimo v2p5 pro base
+Xiaomi;XiaomiMiMo/MiMo-V2.5-Base;checkpoint base (pré-entraîné);text-generation;2026-04-27;310.8;non;;732;mimo v2p5 base
+Xiaomi;XiaomiMiMo/MiMo-V2.5;modèle (instruct/chat/thinking);text-generation;2026-04-27;310.8;oui;MiMo-V2.5;192784;mimo v2p5
+Xiaomi;XiaomiMiMo/MiMo-V2.5-Pro-FP4-DFlash;format (quantif/BF16);text-generation;2026-06-08;1023.2;non;;855;mimo v2p5 pro fp4 dflash
+Xiaomi;XiaomiMiMo/MiMo-V2.6-Pro-RL;modèle (instruct/chat/thinking);text-generation;2026-09-21;1024.2;famille;MiMo-V2.6-Pro;97455;mimo v2p6 pro rl
+Xiaomi;XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B;dérivé d'un modèle tiers;image-text-to-text;2026-09-21;9.4;non;;24322;mimo v2p6 distill qwen 9b
+Xiaomi;XiaomiMiMo/MiMo-V2.6-Flash-RL;modèle (instruct/chat/thinking);text-generation;2026-09-21;310.8;famille;MiMo-V2.6-Flash;68819;mimo v2p6 flash rl
+Xiaomi;XiaomiMiMo/MiMo-V2.6-Flash-MOPD;modèle (instruct/chat/thinking);text-generation;2026-09-27;310.8;famille;MiMo-V2.6-Flash;8186;mimo v2p6 flash mopd
+Xiaomi;XiaomiMiMo/MiMo-V2.6-Pro-MOPD;modèle (instruct/chat/thinking);text-generation;2026-09-27;1024.2;famille;MiMo-V2.6-Pro;5105;mimo v2p6 pro mopd
+Z AI;zai-org/agentlm-13b;modèle (instruct/chat/thinking);text-generation;2023-10-08;13.0;non;;233;agentlm 13b
+Z AI;zai-org/agentlm-70b;modèle (instruct/chat/thinking);text-generation;2023-10-08;69.0;non;;218;agentlm 70b
+Z AI;zai-org/agentlm-7b;modèle (instruct/chat/thinking);text-generation;2023-10-16;6.7;non;;1001;agentlm 7b
+Z AI;zai-org/cogvlm-chat-hf;modèle (instruct/chat/thinking);text-generation;2023-11-16;17.6;non;;886;cogvlm hf
+Z AI;zai-org/cogvlm-base-224-hf;checkpoint base (pré-entraîné);text-generation;2023-11-17;17.6;non;;281;cogvlm base 224 hf
+Z AI;zai-org/cogvlm-base-490-hf;checkpoint base (pré-entraîné);text-generation;2023-11-17;17.6;non;;276;cogvlm base 490 hf
+Z AI;zai-org/cogvlm-grounding-base-hf;checkpoint base (pré-entraîné);text-generation;2023-11-17;17.6;non;;283;cogvlm grounding base hf
+Z AI;zai-org/cogvlm-grounding-generalist-hf;modèle (instruct/chat/thinking);text-generation;2023-11-17;17.6;non;;575;cogvlm grounding generalist hf
+Z AI;zai-org/BPO;modèle (instruct/chat/thinking);text-generation;2023-11-20;;non;;222;bpo
+Z AI;zai-org/cogagent-chat-hf;modèle (instruct/chat/thinking);text-generation;2023-12-15;18.3;non;;669;cogagent hf
+Z AI;zai-org/cogagent-vqa-hf;modèle (instruct/chat/thinking);text-generation;2023-12-16;18.3;non;;446;cogagent vqa hf
+Z AI;zai-org/LongAlign-7B-64k;modèle (instruct/chat/thinking);text-generation;2024-01-29;;non;;211;longalign 7b 64k
+Z AI;zai-org/LongAlign-6B-64k;modèle (instruct/chat/thinking);text-generation;2024-01-29;;non;;266;longalign 6b 64k
+Z AI;zai-org/LongAlign-13B-64k;modèle (instruct/chat/thinking);text-generation;2024-01-29;;non;;230;longalign 13b 64k
+Z AI;zai-org/LongAlign-6B-64k-base;checkpoint base (pré-entraîné);text-generation;2024-01-29;;non;;251;longalign 6b 64k base
+Z AI;zai-org/LongAlign-7B-64k-base;checkpoint base (pré-entraîné);text-generation;2024-01-29;;non;;235;longalign 7b 64k base
+Z AI;zai-org/LongAlign-13B-64k-base;checkpoint base (pré-entraîné);text-generation;2024-01-29;;non;;210;longalign 13b 64k base
+Z AI;zai-org/cogvlm2-llama3-chat-19B;modèle (instruct/chat/thinking);text-generation;2024-05-16;19.5;non;;7285;cogvlm2 llama3 19b
+Z AI;zai-org/cogvlm2-llama3-chinese-chat-19B;modèle (instruct/chat/thinking);text-generation;2024-05-16;19.5;non;;314;cogvlm2 llama3 chinese 19b
+Z AI;zai-org/cogvlm2-llama3-chat-19B-int4;format (quantif/BF16);text-generation;2024-05-24;;non;;227;cogvlm2 llama3 19b int4
+Z AI;zai-org/cogvlm2-llama3-chinese-chat-19B-int4;format (quantif/BF16);text-generation;2024-05-24;;non;;201;cogvlm2 llama3 chinese 19b int4
+Z AI;zai-org/glm-4-9b;modèle (instruct/chat/thinking);text-generation;2024-06-04;9.4;non;;7327;glm 4 9b
+Z AI;zai-org/cogvlm2-llama3-chinese-chat-19B-tgi;modèle (instruct/chat/thinking);text-generation;2024-06-08;;non;;247;cogvlm2 llama3 chinese 19b tgi
+Z AI;zai-org/cogvlm2-llama3-chat-19B-tgi;modèle (instruct/chat/thinking);text-generation;2024-06-08;;non;;235;cogvlm2 llama3 19b tgi
+Z AI;zai-org/cogvlm2-video-llama3-chat;modèle (instruct/chat/thinking);text-generation;2024-07-03;12.5;non;;331;cogvlm2 video llama3
+Z AI;zai-org/cogvlm2-video-llama3-base;checkpoint base (pré-entraîné);text-generation;2024-07-03;12.5;non;;225;cogvlm2 video llama3 base
+Z AI;zai-org/codegeex4-all-9b;modèle (instruct/chat/thinking);text-generation;2024-07-05;9.4;non;;10285;codegeex4 all 9b
+Z AI;zai-org/codegeex4-all-9b-GGUF;format (quantif/BF16);text-generation;2024-07-13;;non;;794;codegeex4 all 9b gguf
+Z AI;zai-org/apar-7b;modèle (instruct/chat/thinking);text-generation;2024-07-22;;non;;175;apar 7b
+Z AI;zai-org/apar-13b;modèle (instruct/chat/thinking);text-generation;2024-07-22;;non;;164;apar 13b
+Z AI;zai-org/LongWriter-llama3.1-8b;modèle (instruct/chat/thinking);text-generation;2024-08-12;8.0;non;;368;longwriter llama3p1 8b
+Z AI;zai-org/LongWriter-glm4-9b;modèle (instruct/chat/thinking);text-generation;2024-08-12;9.4;non;;508;longwriter glm4 9b
+Z AI;zai-org/LongCite-llama3.1-8b;modèle (instruct/chat/thinking);text-generation;2024-09-02;8.0;non;;513;longcite llama3p1 8b
+Z AI;zai-org/LongCite-glm4-9b;modèle (instruct/chat/thinking);text-generation;2024-09-02;10.5;non;;1046;longcite glm4 9b
+Z AI;zai-org/LongReward-llama3.1-8b-DPO;modèle (instruct/chat/thinking);text-generation;2024-10-22;8.0;non;;173;longreward llama3p1 8b dpo
+Z AI;zai-org/glm-4-9b-chat-hf;modèle (instruct/chat/thinking);text-generation;2024-10-23;9.4;non;;6502;glm 4 9b hf
+Z AI;zai-org/glm-4-9b-chat-1m-hf;modèle (instruct/chat/thinking);text-generation;2024-10-24;9.5;non;;708;glm 4 9b 1m hf
+Z AI;zai-org/LongReward-glm4-9b-DPO;modèle (instruct/chat/thinking);text-generation;2024-10-28;9.4;non;;244;longreward glm4 9b dpo
+Z AI;zai-org/glm-edge-1.5b-chat;modèle (instruct/chat/thinking);text-generation;2024-11-20;1.6;non;;1389;glm edge 1p5b
+Z AI;zai-org/glm-edge-4b-chat;modèle (instruct/chat/thinking);text-generation;2024-11-20;4.3;non;;2145;glm edge 4b
+Z AI;zai-org/glm-edge-v-2b;modèle (instruct/chat/thinking);image-text-to-text;2024-11-24;2.1;non;;563;glm edge v 2b
+Z AI;zai-org/glm-edge-v-5b;modèle (instruct/chat/thinking);image-text-to-text;2024-11-24;4.9;non;;362;glm edge v 5b
+Z AI;zai-org/glm-edge-v-5b-gguf;format (quantif/BF16);image-text-to-text;2024-11-27;;non;;1009;glm edge v 5b gguf
+Z AI;zai-org/glm-edge-v-2b-gguf;format (quantif/BF16);image-text-to-text;2024-11-27;;non;;712;glm edge v 2b gguf
+Z AI;zai-org/glm-edge-1.5b-chat-gguf;format (quantif/BF16);text-generation;2024-11-27;;non;;1701;glm edge 1p5b gguf
+Z AI;zai-org/glm-edge-4b-chat-gguf;format (quantif/BF16);text-generation;2024-11-27;;non;;35638;glm edge 4b gguf
+Z AI;zai-org/VisionReward-Video;modèle (instruct/chat/thinking);text-generation;2024-12-10;12.5;non;;1486;visionreward video
+Z AI;zai-org/VisionReward-Image;modèle (instruct/chat/thinking);text-generation;2024-12-11;;non;;0;visionreward image
+Z AI;zai-org/cogagent-9b-20241220;modèle (instruct/chat/thinking);image-text-to-text;2024-12-20;13.9;non;;498;cogagent 9b 20241220
+Z AI;zai-org/glm-4-9b-hf;modèle (instruct/chat/thinking);text-generation;2025-01-16;9.4;non;;2030;glm 4 9b hf
+Z AI;zai-org/VisionReward-Image-bf16;format (quantif/BF16);text-generation;2025-01-20;;non;;0;visionreward image bf16
+Z AI;zai-org/SWE-Dev-32B;dérivé d'un modèle tiers;text-generation;2025-04-06;32.8;non;;262;swe dev 32b
+Z AI;zai-org/GLM-4-32B-Base-0414;checkpoint base (pré-entraîné);text-generation;2025-04-07;32.6;non;;548;glm 4 32b base 0414
+Z AI;zai-org/GLM-4-9B-0414;modèle (instruct/chat/thinking);text-generation;2025-04-07;9.4;non;;11890;glm 4 9b 0414
+Z AI;zai-org/GLM-4-32B-0414;modèle (instruct/chat/thinking);text-generation;2025-04-07;32.6;non;;4726;glm 4 32b 0414
+Z AI;zai-org/GLM-Z1-9B-0414;modèle (instruct/chat/thinking);text-generation;2025-04-08;9.4;non;;1632;glm z1 9b 0414
+Z AI;zai-org/GLM-Z1-32B-0414;modèle (instruct/chat/thinking);text-generation;2025-04-08;32.6;non;;5867;glm z1 32b 0414
+Z AI;zai-org/GLM-Z1-Rumination-32B-0414;modèle (instruct/chat/thinking);text-generation;2025-04-13;33.1;non;;684;glm z1 rumination 32b 0414
+Z AI;zai-org/GLM-4.1V-9B-Base;checkpoint base (pré-entraîné);image-text-to-text;2025-06-28;10.3;non;;706;glm 4p1v 9b base
+Z AI;zai-org/GLM-4.1V-9B-Thinking;modèle (instruct/chat/thinking);image-text-to-text;2025-06-28;10.3;non;;148085;glm 4p1v 9b
+Z AI;zai-org/GLM-4.5;modèle (instruct/chat/thinking);text-generation;2025-07-20;358.3;oui;GLM-4.5;122728;glm 4p5
+Z AI;zai-org/GLM-4.5-Air;modèle (instruct/chat/thinking);text-generation;2025-07-20;110.5;oui;GLM-4.5-Air;638277;glm 4p5 air
+Z AI;zai-org/GLM-4.5-Air-Base;checkpoint base (pré-entraîné);text-generation;2025-07-20;110.5;non;;6140;glm 4p5 air base
+Z AI;zai-org/GLM-4.5-FP8;format (quantif/BF16);text-generation;2025-07-20;358.5;famille;;3974;glm 4p5 fp8
+Z AI;zai-org/GLM-4.5-Air-FP8;format (quantif/BF16);text-generation;2025-07-20;110.5;famille;;28860;glm 4p5 air fp8
+Z AI;zai-org/GLM-4.5-Base;checkpoint base (pré-entraîné);text-generation;2025-07-20;358.3;non;;593;glm 4p5 base
+Z AI;zai-org/GLM-4.5V;modèle (instruct/chat/thinking);image-text-to-text;2025-08-10;107.7;oui;GLM-4.5V;35930;glm 4p5v
+Z AI;zai-org/GLM-4.5V-FP8;format (quantif/BF16);image-text-to-text;2025-08-10;107.8;famille;;2463;glm 4p5v fp8
+Z AI;zai-org/GLM-4.6;modèle (instruct/chat/thinking);text-generation;2025-09-29;356.8;oui;GLM-4.6;18654;glm 4p6
+Z AI;zai-org/GLM-4.6-FP8;format (quantif/BF16);text-generation;2025-09-29;358.5;famille;;6759;glm 4p6 fp8
+Z AI;zai-org/Glyph;modèle (instruct/chat/thinking);image-text-to-text;2025-10-25;10.3;non;;471;glyph
+Z AI;zai-org/UI2Code_N;modèle (instruct/chat/thinking);image-text-to-text;2025-11-11;10.3;non;;414;ui2code n
+Z AI;zai-org/WebVIA-Agent;modèle (instruct/chat/thinking);image-text-to-text;2025-11-12;10.3;non;;303;webvia agent
+Z AI;zai-org/GLM-4.6V-Flash;modèle (instruct/chat/thinking);image-text-to-text;2025-12-07;10.3;non;;106349;glm 4p6v flash
+Z AI;zai-org/GLM-4.6V;modèle (instruct/chat/thinking);image-text-to-text;2025-12-07;107.7;oui;GLM-4.6V;3782;glm 4p6v
+Z AI;zai-org/GLM-4.6V-FP8;format (quantif/BF16);image-text-to-text;2025-12-07;107.8;famille;;1793;glm 4p6v fp8
+Z AI;zai-org/AutoGLM-Phone-9B;modèle (instruct/chat/thinking);image-text-to-text;2025-12-08;;non;;871;autoglm phone 9b
+Z AI;zai-org/AutoGLM-Phone-9B-Multilingual;modèle (instruct/chat/thinking);image-text-to-text;2025-12-09;;non;;1010;autoglm phone 9b multilingual
+Z AI;zai-org/RealVideo;dérivé d'un modèle tiers;any-to-any;2025-12-11;;non;;0;realvideo
+Z AI;zai-org/GLM-4.7;modèle (instruct/chat/thinking);text-generation;2025-12-22;358.3;oui;GLM-4.7;91110;glm 4p7
+Z AI;zai-org/GLM-4.7-FP8;format (quantif/BF16);text-generation;2025-12-22;358.5;famille;;16796;glm 4p7 fp8
+Z AI;zai-org/GLM-4.7-Flash;modèle (instruct/chat/thinking);text-generation;2026-01-19;31.2;oui;GLM-4.7-Flash;1375118;glm 4p7 flash
+Z AI;zai-org/GLM-5;modèle (instruct/chat/thinking);text-generation;2026-02-11;753.9;oui;GLM-5;718973;glm 5
+Z AI;zai-org/GLM-5-FP8;format (quantif/BF16);text-generation;2026-02-11;753.9;famille;;22186;glm 5 fp8
+Z AI;zai-org/GLM-5.1;modèle (instruct/chat/thinking);text-generation;2026-04-03;753.9;oui;GLM-5.1;442556;glm 5p1
+Z AI;zai-org/GLM-5.1-FP8;format (quantif/BF16);text-generation;2026-04-03;753.9;famille;;26390;glm 5p1 fp8
+Z AI;zai-org/GLM-5.2;modèle (instruct/chat/thinking);text-generation;2026-06-16;753.3;oui;GLM-5.2;580588;glm 5p2
+Z AI;zai-org/GLM-5.2-FP8;format (quantif/BF16);text-generation;2026-06-16;753.3;famille;;230199;glm 5p2 fp8
+Z AI;zai-org/GLM-5.3-Flash;modèle (instruct/chat/thinking);image-text-to-text;2026-08-25;321.3;oui;GLM-5.3-Flash;6511401;glm 5p3 flash
+Z AI;zai-org/GLM-5.3;modèle (instruct/chat/thinking);text-generation;2026-08-25;753.3;oui;GLM-5.3;1739432;glm 5p3
+Z AI;zai-org/GLM-5.3-BF16;format (quantif/BF16);text-generation;2026-08-25;753.3;famille;;39285;glm 5p3 bf16
+Z AI;zai-org/GLM-5.3-Flash-BF16;format (quantif/BF16);image-text-to-text;2026-08-25;321.3;famille;;104757;glm 5p3 flash bf16
